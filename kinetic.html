@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KINETIC — Motion Study by Enmanuel Azuaje</title>
+<meta name="description" content="A motion study: kinetic typography, scroll-driven reveals and easing in action. By Enmanuel Azuaje.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#0B0B0F;--ink:#F3F3F7;--mut:#8A8A98;--hot:#FF2E63;--lime:#D8FF3E;--cyan:#2EE6FF;--line:#22222E}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--bg);color:var(--ink);font-family:'Inter',system-ui,sans-serif;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+  .anton{font-family:'Anton',sans-serif;text-transform:uppercase;letter-spacing:-.01em;line-height:.9}
+  .mono{font-family:'JetBrains Mono',monospace}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 26px}
+  .back{position:fixed;top:24px;right:26px;z-index:50;font-size:.76rem;color:var(--mut);mix-blend-mode:difference}
+  .back:hover{color:var(--lime)}
+  .eyebrow{font-family:'JetBrains Mono';font-size:.72rem;letter-spacing:.26em;text-transform:uppercase;color:var(--hot)}
+
+  /* HERO — kinetic marquee */
+  .hero{min-height:100svh;display:flex;flex-direction:column;justify-content:center;overflow:hidden}
+  .marquee{white-space:nowrap;display:flex}
+  .marquee .track{display:inline-flex;animation:scroll 18s linear infinite}
+  .marquee.rev .track{animation-direction:reverse;animation-duration:24s}
+  .marquee span{font-family:'Anton';font-size:clamp(3rem,12vw,8rem);text-transform:uppercase;padding:0 .25em;line-height:.95}
+  .marquee .o{color:transparent;-webkit-text-stroke:1.5px var(--mut)}
+  .marquee .f{color:var(--ink)}
+  .marquee .a{color:var(--lime)}
+  @keyframes scroll{to{transform:translateX(-50%)}}
+  .hero-sub{margin-top:28px}
+  .hero-sub p{color:var(--mut);max-width:44ch}
+
+  /* word reveal */
+  .reveal-words{padding:120px 0}
+  .reveal-words h2{font-family:'Anton';font-size:clamp(2.4rem,7vw,5rem);max-width:16ch}
+  .reveal-words .w{display:inline-block;opacity:0;transform:translateY(40px) rotate(4deg);transition:opacity .6s,transform .6s}
+  .reveal-words.in .w{opacity:1;transform:none}
+
+  /* easing lab */
+  .easing{padding:90px 0;border-top:1px solid var(--line)}
+  .easing h3{font-family:'Anton';font-size:2rem;margin-bottom:8px}
+  .easing .lead{color:var(--mut);margin-bottom:34px}
+  .tracks{display:flex;flex-direction:column;gap:18px}
+  .et{display:grid;grid-template-columns:160px 1fr;gap:16px;align-items:center}
+  .et .lab{font-family:'JetBrains Mono';font-size:.76rem;color:var(--mut)}
+  .et .rail{height:46px;border-radius:23px;background:#15151E;border:1px solid var(--line);position:relative;overflow:hidden}
+  .et .ball{position:absolute;top:7px;left:7px;width:32px;height:32px;border-radius:50%;background:var(--cyan)}
+  .et .ball.run{left:calc(100% - 39px)}
+  .replay{margin-top:24px;font-family:'JetBrains Mono';font-size:.8rem;background:var(--lime);color:#0B0B0F;border:none;padding:10px 20px;border-radius:8px;cursor:pointer;font-weight:600}
+
+  /* hover micro card */
+  .micro{padding:90px 0;border-top:1px solid var(--line)}
+  .mgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px}
+  @media(max-width:760px){.mgrid{grid-template-columns:1fr}.et{grid-template-columns:100px 1fr}}
+  .mcard{background:#13131C;border:1px solid var(--line);border-radius:18px;padding:26px;cursor:pointer;
+    transition:transform .35s cubic-bezier(.2,.9,.2,1),background .35s,box-shadow .35s;position:relative;overflow:hidden}
+  .mcard:hover{transform:translateY(-8px) scale(1.02);box-shadow:0 30px 50px -24px rgba(46,230,255,.4);background:#171722}
+  .mcard .num{font-family:'Anton';font-size:2.6rem;color:var(--hot);transition:transform .35s}
+  .mcard:hover .num{transform:translateX(6px)}
+  .mcard h4{margin:8px 0 6px;font-size:1.05rem}.mcard p{color:var(--mut);font-size:.86rem}
+  .mcard::after{content:"";position:absolute;inset:0;background:radial-gradient(220px circle at var(--mx,50%) var(--my,50%),rgba(216,255,62,.1),transparent 70%);opacity:0;transition:opacity .3s}
+  .mcard:hover::after{opacity:1}
+
+  footer{padding:40px 0;text-align:center;color:var(--mut);font-size:.76rem;border-top:1px solid var(--line)}
+  @media(prefers-reduced-motion:reduce){.marquee .track{animation:none}.reveal-words .w{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<a class="back" href="index.html">← portfolio</a>
+
+<section class="hero">
+  <div class="marquee"><div class="track">
+    <span class="f">Motion</span><span class="o">Motion</span><span class="a">Motion</span><span class="o">Motion</span>
+    <span class="f">Motion</span><span class="o">Motion</span><span class="a">Motion</span><span class="o">Motion</span>
+  </div></div>
+  <div class="marquee rev"><div class="track">
+    <span class="o">In Design</span><span class="f">In Design</span><span class="o">In Design</span><span class="a">In Design</span>
+    <span class="o">In Design</span><span class="f">In Design</span><span class="o">In Design</span><span class="a">In Design</span>
+  </div></div>
+  <div class="wrap hero-sub">
+    <div class="eyebrow">Kinetic · a motion study</div>
+    <p>Animation isn't decoration — it's how an interface explains itself. Scroll down to see reveals, easing and micro-interactions at work.</p>
+  </div>
+</section>
+
+<div class="wrap">
+  <section class="reveal-words" id="rw">
+    <div class="eyebrow" style="margin-bottom:20px">▸ Staggered reveal</div>
+    <h2 id="rwTarget">Good motion guides the eye, sets rhythm, and makes a product feel alive.</h2>
+  </section>
+
+  <section class="easing">
+    <div class="eyebrow" style="margin-bottom:14px">▸ Easing lab</div>
+    <h3>Same distance, different feel</h3>
+    <p class="lead">Easing curves change the entire personality of a movement. Hit replay and watch.</p>
+    <div class="tracks" id="tracks"></div>
+    <button class="replay" id="replay">▶ Replay all</button>
+  </section>
+
+  <section class="micro">
+    <div class="eyebrow" style="margin-bottom:14px">▸ Micro-interactions</div>
+    <h3 class="anton" style="font-size:2rem">Hover the cards</h3>
+    <div class="mgrid" id="mgrid"></div>
+  </section>
+</div>
+<footer>KINETIC · CSS transitions, keyframes & IntersectionObserver · © Enmanuel Azuaje 2026</footer>
+
+<script>
+/* staggered word reveal */
+const target=document.getElementById('rwTarget');
+target.innerHTML=target.textContent.split(' ').map((w,i)=>`<span class="w" style="transition-delay:${i*60}ms">${w}&nbsp;</span>`).join('');
+new IntersectionObserver((es)=>es.forEach(e=>{if(e.isIntersecting)document.getElementById('rw').classList.add('in');}),{threshold:.3}).observe(document.getElementById('rw'));
+
+/* easing lab */
+const EASES=[['linear','linear'],['ease-out','cubic-bezier(.16,1,.3,1)'],['ease-in-out','cubic-bezier(.65,0,.35,1)'],['back-out','cubic-bezier(.34,1.56,.64,1)'],['bounce-ish','cubic-bezier(.68,-.55,.27,1.55)']];
+document.getElementById('tracks').innerHTML=EASES.map(([n,c])=>`
+  <div class="et"><span class="lab">${n}</span><div class="rail"><div class="ball" data-ease="${c}"></div></div></div>`).join('');
+function playEasing(){document.querySelectorAll('.et .ball').forEach(b=>{b.classList.remove('run');
+  void b.offsetWidth;b.style.transition=`left 1.6s ${b.dataset.ease}`;b.classList.add('run');});}
+document.getElementById('replay').onclick=playEasing;
+new IntersectionObserver((es)=>es.forEach(e=>{if(e.isIntersecting){playEasing();}}),{threshold:.5}).observe(document.querySelector('.easing'));
+
+/* micro cards */
+const CARDS=[['01','Spring','Cards lift with a spring curve on hover — momentum that feels physical.'],
+  ['02','Glow','A cursor-tracked radial glow follows your pointer across the surface.'],
+  ['03','Shift','Accent numerals nudge sideways to reward attention.']];
+document.getElementById('mgrid').innerHTML=CARDS.map(([n,t,d])=>`<div class="mcard"><div class="num">${n}</div><h4>${t}</h4><p>${d}</p></div>`).join('');
+document.querySelectorAll('.mcard').forEach(c=>c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();
+  c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px');}));
+</script>
+</body>
+</html>

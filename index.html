@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Enmanuel Azuaje — BI Developer & Data Analyst</title>
+<meta name="description" content="Bilingual BI Developer & Data Analyst. Power BI, DAX, SQL, Python. From the bridge of a ship to the helm of data.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --abyss:#08161F;
+    --depth:#0E2734;
+    --panel:#123445;
+    --current:#1B5267;
+    --aqua:#3FE0C5;
+    --beam:#62A8D6;
+    --sand:#E9D7AC;
+    --foam:#EAF4F2;
+    --mist:#88A8B2;
+    --line:rgba(98,168,214,.16);
+    --maxw:1120px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    background:var(--abyss);
+    color:var(--foam);
+    font-family:'Inter',system-ui,sans-serif;
+    line-height:1.6;
+    overflow-x:hidden;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit;text-decoration:none}
+  ::selection{background:var(--aqua);color:var(--abyss)}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 28px}
+  .mono{font-family:'JetBrains Mono',monospace;letter-spacing:.02em}
+  .eyebrow{
+    font-family:'JetBrains Mono',monospace;font-size:.74rem;letter-spacing:.28em;
+    text-transform:uppercase;color:var(--aqua);display:flex;align-items:center;gap:12px;
+  }
+  .eyebrow::before{content:"";width:34px;height:1px;background:var(--aqua);opacity:.6}
+
+  /* ---------- NAV ---------- */
+  nav{
+    position:fixed;top:0;left:0;right:0;z-index:50;
+    display:flex;align-items:center;justify-content:space-between;
+    padding:18px 28px;backdrop-filter:blur(10px);
+    background:linear-gradient(to bottom,rgba(8,22,31,.85),rgba(8,22,31,0));
+    transition:background .3s,padding .3s;
+  }
+  nav.solid{background:rgba(8,22,31,.92);border-bottom:1px solid var(--line);padding:14px 28px}
+  .brand{font-family:'Space Grotesk';font-weight:700;font-size:1.05rem;letter-spacing:-.01em;display:flex;align-items:center;gap:10px}
+  .brand .dot{width:9px;height:9px;border-radius:50%;background:var(--aqua);box-shadow:0 0 12px var(--aqua)}
+  .navlinks{display:flex;gap:30px;font-size:.86rem}
+  .navlinks a{color:var(--mist);transition:color .2s;position:relative}
+  .navlinks a:hover,.navlinks a:focus-visible{color:var(--foam)}
+  .navlinks a::after{content:"";position:absolute;left:0;bottom:-5px;width:0;height:1px;background:var(--aqua);transition:width .25s}
+  .navlinks a:hover::after{width:100%}
+  .menu-btn{display:none;background:none;border:1px solid var(--line);color:var(--foam);border-radius:8px;padding:8px 12px;font-family:'JetBrains Mono';cursor:pointer}
+
+  /* ---------- HERO ---------- */
+  header{position:relative;min-height:100svh;display:flex;align-items:center;overflow:hidden}
+  #sonar{position:absolute;inset:0;width:100%;height:100%;z-index:0}
+  .hero-grad{position:absolute;inset:0;z-index:1;background:
+    radial-gradient(120% 80% at 80% 10%,rgba(63,224,197,.10),transparent 55%),
+    radial-gradient(100% 90% at 0% 100%,rgba(98,168,214,.10),transparent 50%);
+    pointer-events:none}
+  .hero-inner{position:relative;z-index:2;width:100%}
+  .hero-inner .eyebrow{margin-bottom:26px}
+  h1{
+    font-family:'Space Grotesk';font-weight:700;
+    font-size:clamp(2.6rem,8vw,6rem);line-height:.98;letter-spacing:-.03em;
+    margin-bottom:22px;
+  }
+  h1 .accent{color:var(--aqua)}
+  .tagline{font-size:clamp(1.05rem,2.4vw,1.5rem);color:var(--sand);font-weight:500;max-width:34ch;margin-bottom:14px;font-family:'Space Grotesk'}
+  .lede{color:var(--mist);max-width:56ch;font-size:1.02rem;margin-bottom:38px}
+  .cta-row{display:flex;gap:16px;flex-wrap:wrap;align-items:center}
+  .btn{
+    display:inline-flex;align-items:center;gap:10px;padding:14px 24px;border-radius:10px;
+    font-family:'JetBrains Mono';font-size:.85rem;font-weight:500;letter-spacing:.02em;
+    transition:transform .2s,box-shadow .2s,background .2s;cursor:pointer;border:none;
+  }
+  .btn-primary{background:var(--aqua);color:var(--abyss);font-weight:600}
+  .btn-primary:hover,.btn-primary:focus-visible{transform:translateY(-2px);box-shadow:0 10px 30px -8px rgba(63,224,197,.5)}
+  .btn-ghost{background:transparent;color:var(--foam);border:1px solid var(--current)}
+  .btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--aqua);color:var(--aqua);transform:translateY(-2px)}
+  .scroll-cue{position:absolute;bottom:30px;left:50%;transform:translateX(-50%);z-index:2;color:var(--mist);font-family:'JetBrains Mono';font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;display:flex;flex-direction:column;align-items:center;gap:10px}
+  .scroll-cue .bar{width:1px;height:42px;background:linear-gradient(var(--aqua),transparent);animation:drop 2s infinite}
+  @keyframes drop{0%{opacity:0;transform:scaleY(.3) translateY(-10px)}50%{opacity:1}100%{opacity:0;transform:scaleY(1) translateY(10px)}}
+
+  /* ---------- SECTION SHELL ---------- */
+  section{padding:110px 0;position:relative}
+  .sec-head{margin-bottom:54px;max-width:64ch}
+  .sec-head h2{font-family:'Space Grotesk';font-weight:700;font-size:clamp(1.8rem,4.5vw,2.8rem);letter-spacing:-.02em;margin:18px 0 16px;line-height:1.05}
+  .sec-head p{color:var(--mist);font-size:1.05rem}
+
+  /* depth divider */
+  .depth-rule{height:1px;background:linear-gradient(90deg,transparent,var(--line),transparent)}
+
+  /* ---------- ABOUT ---------- */
+  .about-grid{display:grid;grid-template-columns:1.3fr .9fr;gap:60px;align-items:start}
+  .about-grid p{color:var(--mist);margin-bottom:18px;font-size:1.05rem}
+  .about-grid p strong{color:var(--foam);font-weight:600}
+  .gauges{display:flex;flex-direction:column;gap:18px;border:1px solid var(--line);border-radius:16px;padding:28px;background:linear-gradient(180deg,var(--depth),var(--abyss))}
+  .gauge .glabel{display:flex;justify-content:space-between;font-family:'JetBrains Mono';font-size:.78rem;color:var(--mist);margin-bottom:8px}
+  .gauge .glabel b{color:var(--aqua);font-weight:500}
+  .meter{height:6px;border-radius:6px;background:var(--panel);overflow:hidden}
+  .meter span{display:block;height:100%;border-radius:6px;background:linear-gradient(90deg,var(--beam),var(--aqua));width:0;transition:width 1.3s cubic-bezier(.2,.8,.2,1)}
+
+  /* ---------- SKILLS ---------- */
+  .skill-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .skill-card{border:1px solid var(--line);border-radius:16px;padding:26px;background:var(--depth);transition:transform .25s,border-color .25s}
+  .skill-card:hover{transform:translateY(-4px);border-color:var(--current)}
+  .skill-card .num{font-family:'JetBrains Mono';font-size:.72rem;color:var(--aqua);letter-spacing:.2em}
+  .skill-card h3{font-family:'Space Grotesk';font-size:1.15rem;margin:12px 0 16px;letter-spacing:-.01em}
+  .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .chip{font-family:'JetBrains Mono';font-size:.74rem;padding:6px 11px;border-radius:999px;background:var(--panel);color:var(--foam);border:1px solid transparent;transition:border-color .2s,color .2s}
+  .skill-card:hover .chip{border-color:var(--line)}
+
+  /* ---------- EXPERIENCE ---------- */
+  .timeline{position:relative;margin-left:6px}
+  .timeline::before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:1px;background:linear-gradient(var(--aqua),var(--current),transparent)}
+  .tl-item{position:relative;padding:0 0 44px 44px}
+  .tl-item:last-child{padding-bottom:0}
+  .tl-item .knot{position:absolute;left:0;top:5px;width:15px;height:15px;border-radius:50%;background:var(--abyss);border:2px solid var(--aqua);box-shadow:0 0 0 4px rgba(63,224,197,.08)}
+  .tl-date{font-family:'JetBrains Mono';font-size:.76rem;color:var(--aqua);letter-spacing:.06em}
+  .tl-role{font-family:'Space Grotesk';font-size:1.22rem;font-weight:600;margin:6px 0 2px;letter-spacing:-.01em}
+  .tl-org{color:var(--beam);font-size:.95rem;margin-bottom:12px;font-family:'JetBrains Mono'}
+  .tl-item ul{list-style:none;display:flex;flex-direction:column;gap:8px}
+  .tl-item li{color:var(--mist);padding-left:20px;position:relative;font-size:.98rem}
+  .tl-item li::before{content:"›";position:absolute;left:0;color:var(--aqua)}
+
+  /* ---------- PROJECTS ---------- */
+  .proj-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+  .proj{position:relative;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--depth);transition:transform .3s,border-color .3s;display:flex;flex-direction:column}
+  .proj:hover{transform:translateY(-6px);border-color:var(--aqua)}
+  .proj .thumb{height:180px;position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+  .proj .thumb canvas{width:100%;height:100%;display:block}
+  .proj .body{padding:24px;display:flex;flex-direction:column;flex:1}
+  .proj .tag{font-family:'JetBrains Mono';font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--aqua)}
+  .proj h3{font-family:'Space Grotesk';font-size:1.3rem;margin:10px 0 10px;letter-spacing:-.01em}
+  .proj p{color:var(--mist);font-size:.95rem;flex:1}
+  .proj .stack{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}
+  .proj .stack span{font-family:'JetBrains Mono';font-size:.7rem;color:var(--beam)}
+  .proj .links{display:flex;gap:18px;font-family:'JetBrains Mono';font-size:.82rem}
+  .proj .links a{color:var(--foam);display:inline-flex;align-items:center;gap:6px;transition:color .2s}
+  .proj .links a:hover{color:var(--aqua)}
+  .proj.placeholder{border-style:dashed;justify-content:center;align-items:center;text-align:center;min-height:300px;color:var(--mist)}
+  .proj.placeholder .body{align-items:center}
+  .proj .css-thumb{height:180px;display:grid;place-items:center;position:relative;border-bottom:1px solid var(--line);overflow:hidden}
+  .proj .css-thumb .emblem{font-size:3.2rem;z-index:2;filter:drop-shadow(0 6px 14px rgba(0,0,0,.45))}
+  .proj .css-thumb .gridlines{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);background-size:26px 26px;opacity:.5;z-index:1}
+  .proj .css-thumb .label{position:absolute;bottom:10px;left:12px;z-index:2;font-family:'JetBrains Mono';font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.7)}
+
+  /* ---------- CONTACT ---------- */
+  .contact{text-align:center}
+  .contact h2{font-family:'Space Grotesk';font-size:clamp(2rem,6vw,3.6rem);font-weight:700;letter-spacing:-.02em;margin:18px 0 18px;line-height:1.02}
+  .contact h2 .accent{color:var(--aqua)}
+  .contact p{color:var(--mist);max-width:48ch;margin:0 auto 38px;font-size:1.08rem}
+  .contact-links{display:flex;gap:18px;justify-content:center;flex-wrap:wrap}
+
+  footer{border-top:1px solid var(--line);padding:34px 0;text-align:center;color:var(--mist);font-family:'JetBrains Mono';font-size:.78rem;letter-spacing:.04em}
+
+  /* reveal */
+  .reveal{opacity:0;transform:translateY(26px);transition:opacity .7s,transform .7s}
+  .reveal.in{opacity:1;transform:none}
+
+  @media(max-width:880px){
+    .about-grid{grid-template-columns:1fr;gap:34px}
+    .skill-cols{grid-template-columns:1fr}
+    .proj-grid{grid-template-columns:1fr}
+    .navlinks{display:none}
+    .navlinks.open{display:flex;position:absolute;top:62px;right:18px;flex-direction:column;background:var(--depth);border:1px solid var(--line);border-radius:12px;padding:18px 24px;gap:18px}
+    .menu-btn{display:block}
+  }
+  @media(prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+    .reveal{opacity:1;transform:none}
+  }
+</style>
+</head>
+<body>
+
+<nav id="nav">
+  <a href="#top" class="brand"><span class="dot"></span>Enmanuel Azuaje</a>
+  <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">menu</button>
+  <div class="navlinks" id="navlinks">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#work">Work</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<header id="top">
+  <canvas id="sonar" aria-hidden="true"></canvas>
+  <div class="hero-grad"></div>
+  <div class="wrap hero-inner">
+    <div class="eyebrow">BI Developer · Data Analyst · Barranquilla, CO</div>
+    <h1>Charting a course<br>through <span class="accent">data.</span></h1>
+    <p class="tagline">From the bridge of a ship to the helm of analytics.</p>
+    <p class="lede">I build production dashboards and data pipelines that turn raw numbers into decisions leaders can trust — Power BI, DAX, SQL and Python, in three languages.</p>
+    <div class="cta-row">
+      <a href="#work" class="btn btn-primary">View my work →</a>
+      <a href="#contact" class="btn btn-ghost">Get in touch</a>
+    </div>
+  </div>
+  <div class="scroll-cue"><span>scroll</span><span class="bar"></span></div>
+</header>
+
+<div class="wrap"><div class="depth-rule"></div></div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="wrap">
+    <div class="about-grid reveal">
+      <div>
+        <div class="eyebrow">00 — Bearings</div>
+        <div class="sec-head" style="margin-bottom:24px">
+          <h2>I read instruments for a living. <br>Now the instruments are data.</h2>
+        </div>
+        <p>For five years I navigated the Caribbean as a <strong>merchant marine officer</strong>, where a single misread gauge had real consequences. That training — precision, calm under pressure, trusting the numbers — is exactly what I brought into analytics.</p>
+        <p>Today I'm a <strong>BI Developer and Data Analyst</strong> with 4+ years building reporting that organizations actually run on. I design <strong>Power BI dashboards</strong>, model data with <strong>DAX</strong>, and shape raw tables with <strong>SQL</strong> and <strong>Python</strong> — owning the pipeline end to end, from query to governance to the meeting where the decision gets made.</p>
+        <p>Bilingual at a professional level in <strong>English (C2)</strong> and <strong>Italian (C1)</strong>, native Spanish, and built for remote work across U.S. and European time zones.</p>
+      </div>
+      <div class="gauges" id="gauges">
+        <div class="gauge"><div class="glabel"><span>Power BI / DAX</span><b>Expert</b></div><div class="meter"><span data-w="92%"></span></div></div>
+        <div class="gauge"><div class="glabel"><span>SQL</span><b>Advanced</b></div><div class="meter"><span data-w="88%"></span></div></div>
+        <div class="gauge"><div class="glabel"><span>Python (pandas)</span><b>Proficient</b></div><div class="meter"><span data-w="74%"></span></div></div>
+        <div class="gauge"><div class="glabel"><span>Data Modeling</span><b>Advanced</b></div><div class="meter"><span data-w="85%"></span></div></div>
+        <div class="gauge"><div class="glabel"><span>English / Italian</span><b>C2 / C1</b></div><div class="meter"><span data-w="95%"></span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">01 — Toolkit</div>
+      <h2>What I work with</h2>
+      <p>The stack I reach for to take data from messy source to decision-ready dashboard.</p>
+    </div>
+    <div class="skill-cols">
+      <div class="skill-card reveal">
+        <div class="num">/ BI & REPORTING</div>
+        <h3>Visualization & modeling</h3>
+        <div class="chips">
+          <span class="chip">Power BI</span><span class="chip">DAX measures</span>
+          <span class="chip">Data models</span><span class="chip">KPI reporting</span>
+          <span class="chip">Executive dashboards</span><span class="chip">Star schema</span>
+        </div>
+      </div>
+      <div class="skill-card reveal">
+        <div class="num">/ DATA & QUERYING</div>
+        <h3>Pipelines & quality</h3>
+        <div class="chips">
+          <span class="chip">SQL</span><span class="chip">CTEs</span>
+          <span class="chip">Window functions</span><span class="chip">ETL / data prep</span>
+          <span class="chip">Data validation</span><span class="chip">Governance</span>
+        </div>
+      </div>
+      <div class="skill-card reveal">
+        <div class="num">/ DEV & TOOLS</div>
+        <h3>Code & collaboration</h3>
+        <div class="chips">
+          <span class="chip">Python</span><span class="chip">pandas</span>
+          <span class="chip">HTML/CSS/JS</span><span class="chip">Git / GitHub</span>
+          <span class="chip">JIRA</span><span class="chip">M365 / GWS</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">02 — Logbook</div>
+      <h2>Where I've sailed</h2>
+    </div>
+    <div class="timeline">
+      <div class="tl-item reveal">
+        <span class="knot"></span>
+        <div class="tl-date">MAY 2022 — PRESENT</div>
+        <div class="tl-role">Senior Data Analyst</div>
+        <div class="tl-org">Allied Global</div>
+        <ul>
+          <li>Build and maintain Power BI dashboards used across operations and management for daily decision-making.</li>
+          <li>Design and optimize DAX measures and data models to track business KPIs.</li>
+          <li>Write SQL (CTEs, joins, window functions) to transform raw data into clean reporting models.</li>
+          <li>Implement validation and governance to keep a single source of truth across teams.</li>
+        </ul>
+      </div>
+      <div class="tl-item reveal">
+        <span class="knot"></span>
+        <div class="tl-date">FEB 2020 — APR 2022</div>
+        <div class="tl-role">Data Analyst & Bilingual Instructor</div>
+        <div class="tl-org">CEVAZ</div>
+        <ul>
+          <li>Applied statistical methods to surface trends and patterns in operational data.</li>
+          <li>Built validation checks that improved reporting accuracy and reliability.</li>
+          <li>Produced monthly performance reports supporting leadership decisions.</li>
+        </ul>
+      </div>
+      <div class="tl-item reveal">
+        <span class="knot"></span>
+        <div class="tl-date">SEP 2015 — MAR 2020</div>
+        <div class="tl-role">Merchant Marine Officer</div>
+        <div class="tl-org">PDVSA</div>
+        <ul>
+          <li>Extracted, processed and analyzed operational data for recurring reporting.</li>
+          <li>Managed ship and engine-room operations with a focus on efficiency and cost.</li>
+          <li>Coordinated with government and customs stakeholders for compliant clearance.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WORK -->
+<section id="work">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">03 — Charts plotted</div>
+      <h2>Featured builds</h2>
+      <p>Live, interactive projects — open the demos or read the code on GitHub.</p>
+    </div>
+    <div class="proj-grid">
+      <article class="proj reveal">
+        <div class="thumb"><canvas data-thumb="dash"></canvas></div>
+        <div class="body">
+          <span class="tag">Data Visualization</span>
+          <h3>Port Analytics Dashboard</h3>
+          <p>An interactive maritime-logistics dashboard built from scratch in vanilla JS — KPI cards, animated SVG charts, filters and a sortable data table. No frameworks, no chart libraries.</p>
+          <div class="stack"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>SVG</span></div>
+          <div class="links">
+            <a href="dashboard.html">▸ Live demo</a>
+            <a href="#" data-repo>◇ Code</a>
+          </div>
+        </div>
+      </article>
+      <article class="proj reveal">
+        <div class="thumb"><canvas data-thumb="flow"></canvas></div>
+        <div class="body">
+          <span class="tag">Generative / Creative</span>
+          <h3>Currents — Flow Field</h3>
+          <p>A generative art experience: thousands of particles drifting through a Perlin-style flow field that reacts to your cursor. An ode to ocean currents, rendered as data in motion.</p>
+          <div class="stack"><span>Canvas API</span><span>Vanilla JS</span><span>Noise fields</span></div>
+          <div class="links">
+            <a href="flow.html">▸ Live demo</a>
+            <a href="#" data-repo>◇ Code</a>
+          </div>
+        </div>
+      </article>
+    </div>
+    <div class="proj-grid" style="margin-top:24px">
+      <article class="proj reveal">
+        <div class="thumb"><canvas data-thumb="globe"></canvas></div>
+        <div class="body">
+          <span class="tag">3D / Futuristic</span>
+          <h3>Orbital — Data Globe</h3>
+          <p>A rotating 3D network globe rendered with a hand-written perspective projection — glowing relay nodes, data packets travelling along arcs, full mission-control HUD. Drag to rotate, scroll to zoom.</p>
+          <div class="stack"><span>Canvas API</span><span>3D math</span><span>Vanilla JS</span></div>
+          <div class="links">
+            <a href="orbital.html">▸ Live demo</a>
+            <a href="#" data-repo>◇ Code</a>
+          </div>
+        </div>
+      </article>
+      <article class="proj reveal">
+        <div class="thumb"><canvas data-thumb="hud"></canvas></div>
+        <div class="body">
+          <span class="tag">Sci-Fi Interface</span>
+          <h3>Nexus — Telemetry Deck</h3>
+          <p>A live sci-fi HUD: oscilloscope, radar sweep, subsystem gauges, streaming event log and stacked network waveforms — all animated in real time on canvas, with scanlines and glitch type.</p>
+          <div class="stack"><span>Canvas API</span><span>Animation</span><span>UI design</span></div>
+          <div class="links">
+            <a href="nexus.html">▸ Live demo</a>
+            <a href="#" data-repo>◇ Code</a>
+          </div>
+        </div>
+      </article>
+    </div>
+    <div class="proj-grid" style="margin-top:24px">
+      <article class="proj reveal">
+        <div class="css-thumb" style="background:linear-gradient(135deg,#2A1206,#FF5A1F22,#0F1115)"><div class="gridlines"></div><span class="emblem">🏋️</span><span class="label">Fitness App</span></div>
+        <div class="body">
+          <span class="tag">Web App</span>
+          <h3>FORJA — Workout Guide</h3>
+          <p>An interactive gym coach: tap a muscle on the body map to get targeted exercises with form cues, switch training goals, follow a weekly split and run the built-in rest timer.</p>
+          <div class="stack"><span>JavaScript</span><span>SVG</span><span>UX</span></div>
+          <div class="links"><a href="forja.html">▸ Live demo</a><a href="#" data-repo>◇ Code</a></div>
+        </div>
+      </article>
+      <article class="proj reveal">
+        <div class="css-thumb" style="background:linear-gradient(135deg,#06201A,#7AE7C722,#0B0E14)"><div class="gridlines"></div><span class="emblem">🗄️</span><span class="label">Database</span></div>
+        <div class="body">
+          <span class="tag">Database</span>
+          <h3>Querio — SQL Console</h3>
+          <p>A working SQL engine written from scratch that runs entirely in the browser — SELECT, WHERE, GROUP BY, aggregates and ORDER BY against a sample schema, with a visual ER sidebar.</p>
+          <div class="stack"><span>JavaScript</span><span>SQL parsing</span><span>Data</span></div>
+          <div class="links"><a href="querio.html">▸ Live demo</a><a href="#" data-repo>◇ Code</a></div>
+        </div>
+      </article>
+    </div>
+    <div class="proj-grid" style="margin-top:24px">
+      <article class="proj reveal">
+        <div class="css-thumb" style="background:linear-gradient(135deg,#1A1336,#7C6CFF22,#10121A)"><div class="gridlines"></div><span class="emblem">🎨</span><span class="label">Design System</span></div>
+        <div class="body">
+          <span class="tag">Design</span>
+          <h3>Lumen — Design System</h3>
+          <p>A compact design language: color tokens, a type scale and a component library that re-theme live between light and dark using CSS custom properties and color-mix.</p>
+          <div class="stack"><span>CSS</span><span>Design tokens</span><span>Theming</span></div>
+          <div class="links"><a href="lumen.html">▸ Live demo</a><a href="#" data-repo>◇ Code</a></div>
+        </div>
+      </article>
+      <article class="proj reveal">
+        <div class="css-thumb" style="background:linear-gradient(135deg,#2A0716,#FF2E6322,#0B0B0F)"><div class="gridlines"></div><span class="emblem">⚡</span><span class="label">Motion</span></div>
+        <div class="body">
+          <span class="tag">Real Motion</span>
+          <h3>Kinetic — Motion Study</h3>
+          <p>A motion playground: kinetic typography marquees, staggered scroll reveals, a side-by-side easing lab and cursor-tracked micro-interactions — animation as communication.</p>
+          <div class="stack"><span>CSS animation</span><span>IntersectionObserver</span></div>
+          <div class="links"><a href="kinetic.html">▸ Live demo</a><a href="#" data-repo>◇ Code</a></div>
+        </div>
+      </article>
+    </div>
+    <div class="proj-grid" style="margin-top:24px">
+      <article class="proj reveal">
+        <div class="css-thumb" style="background:linear-gradient(135deg,#0A1442,#4F46E522,#FAFBFF11)"><div class="gridlines"></div><span class="emblem">☁️</span><span class="label">Frontend</span></div>
+        <div class="body">
+          <span class="tag">Frontend</span>
+          <h3>Nimbus — Product Landing</h3>
+          <p>A polished SaaS landing page: animated hero, product mockup with sequenced chart reveal, feature grid, pricing tiers and CTA band. Frontend craft, end to end.</p>
+          <div class="stack"><span>HTML</span><span>CSS</span><span>Responsive</span></div>
+          <div class="links"><a href="nimbus.html">▸ Live demo</a><a href="#" data-repo>◇ Code</a></div>
+        </div>
+      </article>
+      <article class="proj reveal">
+        <div class="css-thumb" style="background:linear-gradient(135deg,#1A1238,#8B7CFF22,#0C0F16)"><div class="gridlines"></div><span class="emblem">🔌</span><span class="label">Backend / API</span></div>
+        <div class="body">
+          <span class="tag">Backend</span>
+          <h3>Relay — API Explorer</h3>
+          <p>An interactive REST API explorer with a mock backend: pick an endpoint and method, send the request, and get realistic status codes and syntax-highlighted JSON responses.</p>
+          <div class="stack"><span>JavaScript</span><span>REST</span><span>API design</span></div>
+          <div class="links"><a href="relay.html">▸ Live demo</a><a href="#" data-repo>◇ Code</a></div>
+        </div>
+      </article>
+    </div>
+    <div class="proj-grid" style="margin-top:24px">
+      <article class="proj reveal">
+        <div class="css-thumb" style="background:linear-gradient(135deg,#150A2E,#B14CFF22,#070512)"><div class="gridlines"></div><span class="emblem">👾</span><span class="label">Game</span></div>
+        <div class="body">
+          <span class="tag">Game</span>
+          <h3>Neon Break — Arcade</h3>
+          <p>A fully playable neon breakout game on canvas: paddle physics with angle control, particle bursts, levels, lives and score. Mouse, keyboard and touch controls.</p>
+          <div class="stack"><span>Canvas API</span><span>Game loop</span><span>Physics</span></div>
+          <div class="links"><a href="arcade.html">▸ Play</a><a href="#" data-repo>◇ Code</a></div>
+        </div>
+      </article>
+      <article class="proj reveal">
+        <div class="css-thumb" style="background:linear-gradient(135deg,#06231E,#34E1C422,#0A0F14)"><div class="gridlines"></div><span class="emblem">🧠</span><span class="label">Machine Learning</span></div>
+        <div class="body">
+          <span class="tag">AI / ML</span>
+          <h3>Insight — k-Means</h3>
+          <p>An interactive machine-learning demo: add your own data points and watch the k-means algorithm assign clusters and converge step by step, with live inertia tracking.</p>
+          <div class="stack"><span>JavaScript</span><span>Clustering</span><span>Canvas</span></div>
+          <div class="links"><a href="insight.html">▸ Live demo</a><a href="#" data-repo>◇ Code</a></div>
+        </div>
+      </article>
+    </div>
+    <div class="proj-grid" style="margin-top:24px">
+      <article class="proj placeholder reveal">
+        <div class="body">
+          <span class="tag">Your next repo</span>
+          <h3>+ Add a project</h3>
+          <p>Drop in your next build — a SQL analysis, a Python notebook, a Power BI case study. Duplicate this card and link the repo.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="wrap contact reveal">
+    <div class="eyebrow" style="justify-content:center">04 — Hail me</div>
+    <h2>Let's build something <span class="accent">that ships.</span></h2>
+    <p>Open to BI Developer, Data Analyst and Analytics Engineer roles — remote across U.S. and European time zones.</p>
+    <div class="contact-links">
+      <a href="mailto:Enmanuelacepeda@gmail.com" class="btn btn-primary">✉ Email me</a>
+      <a href="https://www.linkedin.com/in/enmanuel-azuaje-515a87307" target="_blank" rel="noopener" class="btn btn-ghost">in · LinkedIn</a>
+      <a href="https://github.com/Enmanuelazuaje" target="_blank" rel="noopener" class="btn btn-ghost">◇ GitHub</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">Designed & built by Enmanuel Azuaje · <span class="mono">Barranquilla, Colombia</span> · © 2026</div>
+</footer>
+
+<script>
+/* ---- nav ---- */
+const nav=document.getElementById('nav');
+addEventListener('scroll',()=>nav.classList.toggle('solid',scrollY>40));
+const navlinks=document.getElementById('navlinks');
+document.getElementById('menuBtn').onclick=()=>navlinks.classList.toggle('open');
+navlinks.querySelectorAll('a').forEach(a=>a.onclick=()=>navlinks.classList.remove('open'));
+
+/* ---- reveal on scroll ---- */
+const io=new IntersectionObserver((es)=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+/* ---- gauges ---- */
+const gio=new IntersectionObserver((es)=>es.forEach(e=>{
+  if(e.isIntersecting){e.target.querySelectorAll('.meter span').forEach(s=>s.style.width=s.dataset.w);gio.unobserve(e.target)}
+}),{threshold:.4});
+gio.observe(document.getElementById('gauges'));
+
+/* ---- hero sonar / current animation ---- */
+const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const cv=document.getElementById('sonar'),ctx=cv.getContext('2d');
+let W,H,dpr;
+function size(){dpr=Math.min(devicePixelRatio||1,2);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);}
+size();addEventListener('resize',size);
+const N=70,pts=[];
+for(let i=0;i<N;i++)pts.push({x:Math.random(),y:Math.random(),vx:(Math.random()-.5)*.0006,vy:(Math.random()-.5)*.0006});
+function frame(t){
+  ctx.clearRect(0,0,W,H);
+  // drifting current lines
+  ctx.lineWidth=1;
+  for(let i=0;i<N;i++){
+    const p=pts[i];p.x+=p.vx;p.y+=p.vy;
+    if(p.x<0||p.x>1)p.vx*=-1;if(p.y<0||p.y>1)p.vy*=-1;
+    const px=p.x*W,py=p.y*H;
+    ctx.beginPath();ctx.arc(px,py,1.4,0,7);ctx.fillStyle='rgba(98,168,214,.55)';ctx.fill();
+    for(let j=i+1;j<N;j++){
+      const q=pts[j],dx=(p.x-q.x)*W,dy=(p.y-q.y)*H,d=Math.hypot(dx,dy);
+      if(d<130){ctx.beginPath();ctx.moveTo(px,py);ctx.lineTo(q.x*W,q.y*H);
+        ctx.strokeStyle='rgba(63,224,197,'+(.14*(1-d/130))+')';ctx.stroke();}
+    }
+  }
+  if(!reduce)requestAnimationFrame(frame);
+}
+if(reduce){frame(0);}else requestAnimationFrame(frame);
+
+/* ---- project thumbnail mini-animations ---- */
+document.querySelectorAll('canvas[data-thumb]').forEach(c=>{
+  const x=c.getContext('2d');function rs(){c.width=c.clientWidth;c.height=c.clientHeight;}rs();addEventListener('resize',rs);
+  if(c.dataset.thumb==='dash'){
+    function d(){rs();x.clearRect(0,0,c.width,c.height);
+      const bars=9,bw=c.width/(bars*1.7),gap=bw*.7;
+      for(let i=0;i<bars;i++){const h=(.25+.7*Math.abs(Math.sin(i*1.1+Date.now()/900)))*c.height*.7;
+        const gx=i*(bw+gap)+gap;const g=x.createLinearGradient(0,c.height,0,c.height-h);
+        g.addColorStop(0,'rgba(98,168,214,.5)');g.addColorStop(1,'rgba(63,224,197,.9)');
+        x.fillStyle=g;x.fillRect(gx,c.height-h-14,bw,h);}
+      x.strokeStyle='rgba(233,215,172,.6)';x.lineWidth=2;x.beginPath();
+      for(let i=0;i<=40;i++){const px=i/40*c.width;const py=c.height*.5+Math.sin(i*.4+Date.now()/700)*c.height*.18;
+        i?x.lineTo(px,py):x.moveTo(px,py);}x.stroke();
+      if(!reduce)requestAnimationFrame(d);}
+    d();
+  } else if(c.dataset.thumb==='globe'){
+    let a=0;function gl(){rs();x.clearRect(0,0,c.width,c.height);const cw=c.width,ch=c.height,cx=cw/2,cy=ch/2,R=Math.min(cw,ch)*.32;
+      a+=.012;x.strokeStyle='rgba(61,240,255,.25)';x.lineWidth=1;
+      for(let i=0;i<6;i++){const ph=a+i;x.beginPath();for(let t=0;t<=40;t++){const u=t/40*Math.PI*2;
+        const rx=Math.cos(u),rz=Math.sin(u);const px=cx+rx*R*Math.cos(ph)*1;const py=cy+Math.sin(u)*R*.4+rz*R*.0;
+        t?x.lineTo(px,cy+Math.sin(u)*R*(.3+.2*Math.sin(i))):x.moveTo(px,cy+Math.sin(u)*R*(.3+.2*Math.sin(i)));}x.stroke();}
+      for(let i=0;i<14;i++){const u=a*2+i;const px=cx+Math.cos(u)*R*Math.cos(i),py=cy+Math.sin(i*1.3)*R*.7;
+        x.fillStyle='rgba(61,240,255,.9)';x.fillRect(px,py,2,2);}
+      if(!reduce)requestAnimationFrame(gl);}gl();
+  } else if(c.dataset.thumb==='hud'){
+    let a=0;function hd(){rs();x.clearRect(0,0,c.width,c.height);const cw=c.width,ch=c.height;
+      x.strokeStyle='rgba(157,255,79,.8)';x.lineWidth=1.6;x.beginPath();
+      for(let i=0;i<=cw;i+=3){const y=ch/2+Math.sin(i*.05+a)*ch*.22+Math.sin(i*.13)*ch*.08;i?x.lineTo(i,y):x.moveTo(i,y);}x.stroke();
+      x.strokeStyle='rgba(35,240,230,.2)';for(let i=0;i<ch;i+=3){x.beginPath();x.moveTo(0,i);x.lineTo(cw,i);x.stroke();}
+      a+=.06;if(!reduce)requestAnimationFrame(hd);}hd();
+  } else {
+    function f(){rs();x.clearRect(0,0,c.width,c.height);
+      ps.forEach(p=>{p.a+=.02;p.x+=Math.cos(p.a)*.002;p.y+=Math.sin(p.a)*.002;
+        if(p.x<0)p.x=1;if(p.x>1)p.x=0;if(p.y<0)p.y=1;if(p.y>1)p.y=0;
+        x.fillStyle='rgba(63,224,197,.7)';x.fillRect(p.x*c.width,p.y*c.height,2,2);});
+      if(!reduce)requestAnimationFrame(f);}
+    f();
+  }
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FORJA — Workout Guide by Enmanuel Azuaje</title>
+<meta name="description" content="An interactive gym & workout guide. Pick a muscle, get exercises, build your body. By Enmanuel Azuaje.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#0F1115;--card:#171A21;--card2:#1E222B;--line:#2A2F3A;--ink:#EEF1F6;--mut:#8A93A6;
+    --fire:#FF5A1F;--ember:#FFB020;--volt:#C6FF3D;--cool:#36C5F0}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--bg);color:var(--ink);font-family:'Inter',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  ::selection{background:var(--fire);color:#fff}
+  .cond{font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.02em}
+  .mono{font-family:'JetBrains Mono',monospace}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+
+  header{border-bottom:1px solid var(--line);background:linear-gradient(180deg,#14171D,var(--bg));position:sticky;top:0;z-index:10}
+  .hbar{display:flex;align-items:center;justify-content:space-between;padding:16px 0}
+  .logo{display:flex;align-items:center;gap:12px}
+  .mark{width:40px;height:40px;border-radius:11px;background:linear-gradient(135deg,var(--fire),var(--ember));display:grid;place-items:center;font-family:'Barlow Condensed';font-weight:800;font-size:1.5rem;color:#1a0f00}
+  .logo h1{font-family:'Barlow Condensed';font-weight:800;font-size:1.6rem;letter-spacing:.04em}
+  .logo span{color:var(--fire)}
+  .back{font-size:.78rem;color:var(--mut)}.back:hover{color:var(--fire)}
+
+  .hero{padding:38px 0 26px}
+  .hero h2{font-family:'Barlow Condensed';font-weight:800;font-size:clamp(2rem,6vw,3.4rem);line-height:.95;letter-spacing:.01em}
+  .hero h2 em{color:var(--fire);font-style:normal}
+  .hero p{color:var(--mut);max-width:54ch;margin-top:10px}
+
+  .goals{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0 8px}
+  .goal{font-family:'Barlow Condensed';font-weight:700;font-size:1.05rem;letter-spacing:.04em;text-transform:uppercase;
+    padding:10px 18px;border-radius:11px;border:1px solid var(--line);background:var(--card);color:var(--mut);cursor:pointer;transition:all .18s}
+  .goal:hover{border-color:var(--fire);color:var(--ink)}
+  .goal.active{background:linear-gradient(135deg,var(--fire),var(--ember));color:#1a0f00;border-color:transparent}
+
+  .main{display:grid;grid-template-columns:300px 1fr;gap:22px;padding:14px 0 60px;align-items:start}
+  .panel{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
+  .panel h3{font-family:'Barlow Condensed';font-weight:700;font-size:1.15rem;letter-spacing:.05em;text-transform:uppercase;margin-bottom:14px;display:flex;align-items:center;gap:8px}
+  .panel h3 .tick{width:7px;height:18px;border-radius:3px;background:var(--fire)}
+
+  /* body map */
+  .body-svg{width:100%;height:auto;display:block}
+  .muscle{fill:var(--card2);stroke:var(--line);stroke-width:1.5;cursor:pointer;transition:fill .18s}
+  .muscle:hover{fill:#33404f}
+  .muscle.sel{fill:var(--fire)}
+  .body-base{fill:none;stroke:#39414f;stroke-width:2}
+  .maplabel{text-align:center;color:var(--mut);font-size:.8rem;margin-top:10px}
+  .maplabel b{color:var(--fire)}
+
+  /* exercises */
+  .ex-head{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:6px}
+  .ex-head h2{font-family:'Barlow Condensed';font-weight:800;font-size:2rem;letter-spacing:.02em;text-transform:uppercase}
+  .ex-head h2 em{color:var(--fire);font-style:normal}
+  .ex-meta{color:var(--mut);font-size:.85rem}
+  .ex-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:16px}
+  .ex{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;transition:transform .18s,border-color .18s}
+  .ex:hover{transform:translateY(-3px);border-color:var(--fire)}
+  .ex .top{display:flex;justify-content:space-between;align-items:start;gap:10px}
+  .ex .name{font-family:'Barlow Condensed';font-weight:700;font-size:1.2rem;letter-spacing:.02em}
+  .ex .lvl{font-size:.62rem;font-family:'JetBrains Mono';padding:3px 8px;border-radius:999px;white-space:nowrap}
+  .lvl.beg{background:rgba(198,255,61,.14);color:var(--volt)}
+  .lvl.int{background:rgba(255,176,32,.14);color:var(--ember)}
+  .lvl.adv{background:rgba(255,90,31,.16);color:var(--fire)}
+  .ex .sets{font-family:'JetBrains Mono';font-size:.85rem;color:var(--cool);margin:8px 0}
+  .ex .cue{color:var(--mut);font-size:.86rem;line-height:1.5}
+
+  /* workout + timer */
+  .side-stack{display:flex;flex-direction:column;gap:22px}
+  .wod li{list-style:none;display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px dashed var(--line);font-size:.9rem}
+  .wod li:last-child{border:0}.wod li b{color:var(--cool);font-family:'JetBrains Mono';font-size:.82rem}
+  .timer{text-align:center}
+  .clock{font-family:'Barlow Condensed';font-weight:800;font-size:3.4rem;letter-spacing:.04em;line-height:1}
+  .clock.run{color:var(--volt)}
+  .tbtns{display:flex;gap:8px;justify-content:center;margin-top:14px;flex-wrap:wrap}
+  .tbtns button{font-family:'Barlow Condensed';font-weight:700;letter-spacing:.05em;text-transform:uppercase;font-size:.95rem;
+    padding:9px 16px;border-radius:10px;border:1px solid var(--line);background:var(--card2);color:var(--ink);cursor:pointer;transition:all .15s}
+  .tbtns button:hover{border-color:var(--fire)}
+  .tbtns .go{background:linear-gradient(135deg,var(--fire),var(--ember));color:#1a0f00;border-color:transparent}
+  .presets{display:flex;gap:6px;justify-content:center;margin-top:12px}
+  .presets button{font-family:'JetBrains Mono';font-size:.72rem;padding:5px 10px;border-radius:8px;border:1px solid var(--line);background:transparent;color:var(--mut);cursor:pointer}
+  .presets button:hover{color:var(--volt);border-color:var(--volt)}
+
+  footer{border-top:1px solid var(--line);padding:22px 0;text-align:center;color:var(--mut);font-size:.76rem}
+  @media(max-width:880px){.main{grid-template-columns:1fr}.ex-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="wrap hbar">
+  <div class="logo"><div class="mark">F</div><h1>FOR<span>JA</span></h1></div>
+  <a class="back" href="index.html">← portfolio</a>
+</div></header>
+
+<div class="wrap">
+  <section class="hero">
+    <h2>Build the body.<br><em>Forge the discipline.</em></h2>
+    <p>Pick your goal, tap a muscle group, and get a focused plan with form cues and a built-in rest timer. Train smart — consistency beats intensity.</p>
+    <div class="goals" id="goals">
+      <button class="goal active" data-g="muscle">💪 Build muscle</button>
+      <button class="goal" data-g="fat">🔥 Lose fat</button>
+      <button class="goal" data-g="strength">🏋 Strength</button>
+      <button class="goal" data-g="mobility">🤸 Mobility</button>
+    </div>
+  </section>
+
+  <div class="main">
+    <!-- LEFT: body map -->
+    <aside class="panel">
+      <h3><span class="tick"></span>Target</h3>
+      <svg class="body-svg" viewBox="0 0 200 380" id="bodyMap" role="img" aria-label="Body muscle map">
+        <!-- silhouette base -->
+        <ellipse cx="100" cy="34" rx="20" ry="22" class="body-base"/>
+        <path class="body-base" d="M70 60 Q100 50 130 60 L142 150 Q140 200 130 230 L120 330 Q116 360 108 372 M92 372 Q84 360 80 330 L70 230 Q60 200 58 150 Z"/>
+        <!-- clickable muscles -->
+        <rect class="muscle" data-m="chest" x="78" y="70" width="44" height="26" rx="7"><title>Chest</title></rect>
+        <rect class="muscle" data-m="shoulders" x="60" y="64" width="16" height="20" rx="6"/>
+        <rect class="muscle" data-m="shoulders" x="124" y="64" width="16" height="20" rx="6"><title>Shoulders</title></rect>
+        <rect class="muscle" data-m="arms" x="54" y="92" width="14" height="46" rx="7"/>
+        <rect class="muscle" data-m="arms" x="132" y="92" width="14" height="46" rx="7"><title>Arms</title></rect>
+        <rect class="muscle" data-m="core" x="82" y="102" width="36" height="58" rx="8"><title>Core</title></rect>
+        <rect class="muscle" data-m="back" x="150" y="80" width="20" height="60" rx="8"><title>Back</title></rect>
+        <text x="160" y="76" font-size="7" fill="#8A93A6" font-family="JetBrains Mono">BACK</text>
+        <rect class="muscle" data-m="legs" x="74" y="168" width="22" height="120" rx="10"/>
+        <rect class="muscle" data-m="legs" x="104" y="168" width="22" height="120" rx="10"><title>Legs</title></rect>
+      </svg>
+      <div class="maplabel">Targeting: <b id="targetLabel">Chest</b></div>
+    </aside>
+
+    <!-- CENTER: exercises -->
+    <main>
+      <div class="ex-head">
+        <h2 id="exTitle">CHEST <em>· Push</em></h2>
+        <span class="ex-meta" id="exMeta"></span>
+      </div>
+      <p class="ex-meta" id="goalNote" style="color:var(--mut)"></p>
+      <div class="ex-grid" id="exGrid"></div>
+
+      <div class="side-stack" style="margin-top:22px;display:grid;grid-template-columns:1fr 1fr;gap:22px">
+        <div class="panel wod">
+          <h3><span class="tick"></span>Today's split</h3>
+          <ul id="wod"></ul>
+        </div>
+        <div class="panel timer">
+          <h3><span class="tick"></span>Rest timer</h3>
+          <div class="clock" id="clock">01:00</div>
+          <div class="presets">
+            <button data-s="30">30s</button><button data-s="60">60s</button>
+            <button data-s="90">90s</button><button data-s="120">2m</button>
+          </div>
+          <div class="tbtns">
+            <button class="go" id="startBtn">Start</button>
+            <button id="resetBtn">Reset</button>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+</div>
+<footer><div class="wrap">FORJA · interactive workout guide · built in vanilla JS · © Enmanuel Azuaje 2026 · <span class="mono">not medical advice</span></div></footer>
+
+<script>
+const DATA={
+  chest:{push:'Push',ex:[
+    {n:'Barbell Bench Press',s:'4 × 6–8',l:'int',c:'Shoulder blades pinched, bar to mid-chest, drive through the floor.'},
+    {n:'Incline Dumbbell Press',s:'3 × 8–10',l:'int',c:'30–45° bench, control the descent, squeeze at the top.'},
+    {n:'Push-Up',s:'3 × max',l:'beg',c:'Body in a straight line, elbows ~45°, full range every rep.'},
+    {n:'Cable Fly',s:'3 × 12–15',l:'beg',c:'Slight elbow bend, hug a tree, feel the stretch.'}]},
+  back:{push:'Pull',ex:[
+    {n:'Pull-Up',s:'4 × 5–8',l:'adv',c:'Lead with the chest, drive elbows down, no swinging.'},
+    {n:'Bent-Over Row',s:'4 × 8–10',l:'int',c:'Flat back, pull to the navel, control the eccentric.'},
+    {n:'Lat Pulldown',s:'3 × 10–12',l:'beg',c:'Wide grip, chest up, pull the bar to the collarbone.'},
+    {n:'Seated Cable Row',s:'3 × 12',l:'beg',c:'Squeeze shoulder blades, avoid leaning back excessively.'}]},
+  shoulders:{push:'Push',ex:[
+    {n:'Overhead Press',s:'4 × 6–8',l:'int',c:'Brace the core, bar over mid-foot, full lockout.'},
+    {n:'Lateral Raise',s:'4 × 12–15',l:'beg',c:'Lead with the elbows, no momentum, pour-the-jug.'},
+    {n:'Face Pull',s:'3 × 15',l:'beg',c:'Pull to the forehead, external rotation for healthy shoulders.'},
+    {n:'Arnold Press',s:'3 × 10',l:'int',c:'Rotate palms through the press, smooth and controlled.'}]},
+  arms:{push:'Isolation',ex:[
+    {n:'Barbell Curl',s:'3 × 8–10',l:'beg',c:'Elbows pinned, no swinging, full squeeze at the top.'},
+    {n:'Skull Crusher',s:'3 × 10',l:'int',c:'Elbows fixed, lower to the forehead, extend fully.'},
+    {n:'Hammer Curl',s:'3 × 12',l:'beg',c:'Neutral grip, hits the brachialis and forearms.'},
+    {n:'Rope Pushdown',s:'3 × 12–15',l:'beg',c:'Tuck elbows, spread the rope at the bottom.'}]},
+  core:{push:'Core',ex:[
+    {n:'Plank',s:'3 × 45–60s',l:'beg',c:'Squeeze glutes, neutral spine, don\u2019t let hips sag.'},
+    {n:'Hanging Leg Raise',s:'3 × 10–12',l:'adv',c:'Control the swing, curl the pelvis, no momentum.'},
+    {n:'Cable Crunch',s:'3 × 15',l:'int',c:'Round the spine, crunch with abs not hips.'},
+    {n:'Dead Bug',s:'3 × 10/side',l:'beg',c:'Lower back glued to the floor, slow and deliberate.'}]},
+  legs:{push:'Legs',ex:[
+    {n:'Back Squat',s:'4 × 5–8',l:'adv',c:'Break at hips and knees, depth below parallel, drive up.'},
+    {n:'Romanian Deadlift',s:'4 × 8–10',l:'int',c:'Hinge at hips, soft knees, feel the hamstring stretch.'},
+    {n:'Walking Lunge',s:'3 × 12/leg',l:'beg',c:'Long step, back knee toward floor, torso tall.'},
+    {n:'Leg Press',s:'3 × 12',l:'beg',c:'Feet shoulder-width, don\u2019t lock knees at the top.'}]}
+};
+const SPLITS={
+  muscle:[['Mon','Chest + Triceps'],['Tue','Back + Biceps'],['Wed','Legs'],['Thu','Shoulders + Core'],['Fri','Arms + Pump'],['Sat','Active rest'],['Sun','Rest']],
+  fat:[['Mon','Full body + HIIT'],['Tue','Upper + cardio'],['Wed','Lower + cardio'],['Thu','Conditioning'],['Fri','Full body'],['Sat','Long walk / Zone 2'],['Sun','Rest']],
+  strength:[['Mon','Squat focus'],['Tue','Bench focus'],['Wed','Rest'],['Thu','Deadlift focus'],['Fri','Overhead press'],['Sat','Accessories'],['Sun','Rest']],
+  mobility:[['Mon','Hips + ankles'],['Tue','T-spine + shoulders'],['Wed','Full flow'],['Thu','Hips + hamstrings'],['Fri','Shoulders + wrists'],['Sat','Yoga flow'],['Sun','Rest']]
+};
+const GOALNOTE={
+  muscle:'Hypertrophy mode · 8–12 reps, 1–2 min rest, push close to failure, add weight weekly.',
+  fat:'Fat-loss mode · keep rest short (30–60s), pair lifts with conditioning, protect muscle with heavy compounds.',
+  strength:'Strength mode · 3–6 reps, 2–3 min rest, perfect technique, progressive overload on the big lifts.',
+  mobility:'Mobility mode · controlled tempo, full range, breathe into each position — quality over quantity.'
+};
+
+let goal='muscle', muscle='chest';
+function renderEx(){
+  const d=DATA[muscle];
+  document.getElementById('exTitle').innerHTML=muscle.toUpperCase()+' <em>· '+d.push+'</em>';
+  document.getElementById('exMeta').textContent=d.ex.length+' exercises · tap a muscle to switch';
+  document.getElementById('goalNote').textContent=GOALNOTE[goal];
+  document.getElementById('targetLabel').textContent=muscle[0].toUpperCase()+muscle.slice(1);
+  const lvlClass={beg:'beg',int:'int',adv:'adv'},lvlName={beg:'Beginner',int:'Intermediate',adv:'Advanced'};
+  document.getElementById('exGrid').innerHTML=d.ex.map(e=>`
+    <div class="ex"><div class="top"><div class="name">${e.n}</div><span class="lvl ${e.l}">${lvlName[e.l]}</span></div>
+    <div class="sets">${e.s}</div><div class="cue">${e.c}</div></div>`).join('');
+}
+function renderWod(){document.getElementById('wod').innerHTML=SPLITS[goal].map(([d,w])=>`<li><span>${d}</span><b>${w}</b></li>`).join('');}
+
+document.querySelectorAll('.muscle').forEach(m=>m.addEventListener('click',()=>{
+  muscle=m.dataset.m;
+  document.querySelectorAll('.muscle').forEach(x=>x.classList.toggle('sel',x.dataset.m===muscle));
+  renderEx();}));
+document.querySelectorAll('#goals .goal').forEach(b=>b.onclick=()=>{
+  goal=b.dataset.g;document.querySelectorAll('#goals .goal').forEach(x=>x.classList.remove('active'));b.classList.add('active');
+  renderEx();renderWod();});
+
+/* timer */
+let total=60,left=60,iv=null;
+const clock=document.getElementById('clock');
+function fmt(s){return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');}
+function paint(){clock.textContent=fmt(left);}
+document.querySelectorAll('.presets button').forEach(b=>b.onclick=()=>{total=left=+b.dataset.s;stop();paint();});
+function stop(){clearInterval(iv);iv=null;clock.classList.remove('run');document.getElementById('startBtn').textContent='Start';}
+document.getElementById('startBtn').onclick=()=>{
+  if(iv){stop();return;}
+  clock.classList.add('run');document.getElementById('startBtn').textContent='Pause';
+  iv=setInterval(()=>{left--;paint();if(left<=0){stop();left=total;flash();paint();}},1000);};
+document.getElementById('resetBtn').onclick=()=>{stop();left=total;paint();};
+function flash(){clock.style.color='var(--fire)';setTimeout(()=>clock.style.color='',600);
+  if(navigator.vibrate)navigator.vibrate(200);}
+
+// init: select chest
+document.querySelector('.muscle[data-m="chest"]').classList.add('sel');
+renderEx();renderWod();paint();
+</script>
+</body>
+</html>

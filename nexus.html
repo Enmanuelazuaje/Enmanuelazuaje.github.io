@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NEXUS — Telemetry Deck by Enmanuel Azuaje</title>
+<meta name="description" content="A sci-fi telemetry HUD with live readouts, radar and oscilloscope. By Enmanuel Azuaje.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#060810;--cyan:#23F0E6;--lime:#9DFF4F;--amber:#FFB23D;--mag:#FF3D7F;--ink:#BFE9F0;--dim:#465A6E;--line:rgba(35,240,230,.16)}
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{min-height:100%;background:var(--bg);color:var(--ink);font-family:'JetBrains Mono',monospace;overflow-x:hidden}
+  body{padding:22px;position:relative}
+  ::selection{background:var(--cyan);color:var(--bg)}
+  /* scanlines + grid */
+  body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
+    background:repeating-linear-gradient(0deg,rgba(35,240,230,.035) 0 1px,transparent 1px 3px);opacity:.6}
+  body::after{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
+    background:radial-gradient(circle at 50% 0%,rgba(35,240,230,.06),transparent 60%)}
+  .deck{position:relative;z-index:2;max-width:1200px;margin:0 auto}
+
+  .topline{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:14px;flex-wrap:wrap;gap:10px}
+  .brand{font-family:'Orbitron';font-weight:900;font-size:1.5rem;letter-spacing:.3em;color:#fff;text-shadow:0 0 14px rgba(35,240,230,.6);padding-left:.3em}
+  .brand .glitch{position:relative;display:inline-block}
+  .topmeta{font-size:.66rem;letter-spacing:.14em;color:var(--dim);display:flex;gap:22px}
+  .topmeta b{color:var(--cyan)}
+  .back{font-size:.7rem;color:var(--dim);text-decoration:none;border:1px solid var(--line);padding:7px 13px;border-radius:5px;letter-spacing:.08em;transition:all .2s}
+  .back:hover{color:var(--cyan);border-color:var(--cyan)}
+
+  .grid{display:grid;grid-template-columns:repeat(12,1fr);gap:14px;margin-top:16px}
+  .cell{background:linear-gradient(180deg,rgba(35,240,230,.04),rgba(6,8,16,.4));border:1px solid var(--line);border-radius:10px;padding:14px;position:relative;overflow:hidden}
+  .cell::before{content:"";position:absolute;top:0;left:0;width:18px;height:18px;border-top:2px solid var(--cyan);border-left:2px solid var(--cyan);opacity:.7}
+  .cell h2{font-family:'Orbitron';font-size:.66rem;letter-spacing:.2em;color:var(--cyan);margin-bottom:10px;display:flex;justify-content:space-between}
+  .cell h2 .id{color:var(--dim)}
+  .c3{grid-column:span 3}.c4{grid-column:span 4}.c5{grid-column:span 5}.c6{grid-column:span 6}.c7{grid-column:span 7}.c8{grid-column:span 8}.c12{grid-column:span 12}
+
+  .big{font-family:'Orbitron';font-weight:700;font-size:2.2rem;color:#fff;line-height:1;text-shadow:0 0 12px rgba(35,240,230,.4)}
+  .unit{font-size:.7rem;color:var(--dim);letter-spacing:.1em;margin-top:6px}
+  .stat-row{display:flex;justify-content:space-between;font-size:.72rem;padding:6px 0;border-bottom:1px dashed rgba(70,90,110,.3)}
+  .stat-row:last-child{border:0}
+  .stat-row b{color:var(--cyan);font-weight:500}
+  .ok{color:var(--lime)}.warn{color:var(--amber)}.crit{color:var(--mag)}
+
+  .bar{height:7px;background:rgba(70,90,110,.25);border-radius:5px;overflow:hidden;margin:7px 0 12px}
+  .bar i{display:block;height:100%;border-radius:5px;background:linear-gradient(90deg,var(--cyan),var(--lime));transition:width .4s}
+  .barlabel{display:flex;justify-content:space-between;font-size:.66rem;color:var(--dim);letter-spacing:.06em}
+  .barlabel b{color:var(--ink)}
+
+  canvas{display:block;width:100%}
+  #spark1,#spark2{height:40px}
+  #scope{height:118px}
+  #radar{height:240px}
+  #wave{height:96px}
+  .log{font-size:.66rem;line-height:1.95;color:var(--dim);height:148px;overflow:hidden}
+  .log span{color:var(--cyan)}.log .m{color:var(--mag)}.log .a{color:var(--amber)}
+  .blink{animation:bl 1s steps(2) infinite}@keyframes bl{50%{opacity:.2}}
+
+  @media(max-width:820px){.c3,.c4,.c5,.c7{grid-column:span 6}.c6,.c8{grid-column:span 12}.topmeta{display:none}}
+  @media(max-width:520px){.c3,.c4,.c5,.c6,.c7,.c8{grid-column:span 12}}
+  @media(prefers-reduced-motion:reduce){.blink{animation:none}}
+</style>
+</head>
+<body>
+<div class="deck">
+  <div class="topline">
+    <div class="brand"><span class="glitch" id="glitch">NEXUS</span></div>
+    <div class="topmeta">
+      <span>SECTOR <b>BAQ-07</b></span><span>UTC <b id="clock">00:00:00</b></span>
+      <span>UPLINK <b class="blink" style="color:var(--lime)">●</b></span>
+    </div>
+    <a class="back" href="index.html">← PORTFOLIO</a>
+  </div>
+
+  <div class="grid">
+    <div class="cell c3"><h2>CORE LOAD <span class="id">01</span></h2>
+      <div class="big" id="vLoad">0<span style="font-size:1rem">%</span></div><div class="unit">PROCESSING UNIT</div>
+      <canvas id="spark1" height="40"></canvas></div>
+
+    <div class="cell c3"><h2>THROUGHPUT <span class="id">02</span></h2>
+      <div class="big" id="vThru">0<span style="font-size:1rem">Gb/s</span></div><div class="unit">DATA RELAY</div>
+      <canvas id="spark2" height="40"></canvas></div>
+
+    <div class="cell c6"><h2>SIGNAL OSCILLOSCOPE <span class="id">03</span></h2>
+      <canvas id="scope" height="118"></canvas></div>
+
+    <div class="cell c4"><h2>RADAR SWEEP <span class="id">04</span></h2>
+      <canvas id="radar" height="240"></canvas></div>
+
+    <div class="cell c4"><h2>SUBSYSTEMS <span class="id">05</span></h2>
+      <div id="bars"></div></div>
+
+    <div class="cell c4"><h2>EVENT LOG <span class="id">06</span></h2>
+      <div class="log" id="log"></div></div>
+
+    <div class="cell c4"><h2>VITALS <span class="id">07</span></h2>
+      <div class="stat-row"><span>POWER CELL</span><b class="ok" id="vPow">100%</b></div>
+      <div class="stat-row"><span>THERMAL</span><b id="vTherm">36°C</b></div>
+      <div class="stat-row"><span>SHIELD INTEGRITY</span><b class="ok">98.4%</b></div>
+      <div class="stat-row"><span>NODES ONLINE</span><b id="vNodes">0</b></div>
+      <div class="stat-row"><span>LATENCY</span><b id="vLat">0ms</b></div>
+      <div class="stat-row"><span>PACKETS/S</span><b id="vPps">0</b></div>
+    </div>
+
+    <div class="cell c8"><h2>NETWORK ACTIVITY <span class="id">08</span></h2>
+      <canvas id="wave" height="96"></canvas></div>
+  </div>
+  <div style="font-size:.62rem;color:var(--dim);letter-spacing:.1em;margin-top:16px;text-align:center">
+    BUILT IN VANILLA JS + CANVAS · SIMULATED TELEMETRY · © ENMANUEL AZUAJE 2026</div>
+</div>
+
+<script>
+const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const $=id=>document.getElementById(id);
+function setupCanvas(c){const dpr=Math.min(devicePixelRatio||1,2);
+  const w=Math.max(1,c.clientWidth),h=Math.max(1,c.clientHeight);
+  if(c.width!==w*dpr)c.width=w*dpr;
+  if(c.height!==h*dpr)c.height=h*dpr;
+  const x=c.getContext('2d');x.setTransform(dpr,0,0,dpr,0,0);return {x,w,h};}
+
+/* sparklines */
+function sparkData(n){const a=[];let v=50;for(let i=0;i<n;i++){v+=(Math.random()-.5)*16;v=Math.max(8,Math.min(95,v));a.push(v);}return a;}
+const sp1=sparkData(48),sp2=sparkData(48);
+function drawSpark(c,arr,col){const {x,w,h}=setupCanvas(c);x.clearRect(0,0,w,h);
+  const mn=Math.min(...arr),mx=Math.max(...arr);
+  const pts=arr.map((v,i)=>[i/(arr.length-1)*w, h-2-((v-mn)/((mx-mn)||1))*(h-4)]);
+  x.beginPath();x.moveTo(0,h);pts.forEach(p=>x.lineTo(p[0],p[1]));x.lineTo(w,h);x.closePath();
+  const g=x.createLinearGradient(0,0,0,h);g.addColorStop(0,col+'40');g.addColorStop(1,col+'00');
+  x.fillStyle=g;x.fill();
+  x.beginPath();pts.forEach((p,i)=>i?x.lineTo(p[0],p[1]):x.moveTo(p[0],p[1]));
+  x.strokeStyle=col;x.lineWidth=1.6;x.stroke();}
+
+/* oscilloscope */
+let phase=0;
+function drawScope(){const c=$('scope');const {x,w,h}=setupCanvas(c);x.clearRect(0,0,w,h);
+  // grid
+  x.strokeStyle='rgba(70,90,110,.18)';x.lineWidth=1;
+  for(let i=0;i<=8;i++){x.beginPath();x.moveTo(i/8*w,0);x.lineTo(i/8*w,h);x.stroke();}
+  x.beginPath();x.moveTo(0,h/2);x.lineTo(w,h/2);x.stroke();
+  x.beginPath();
+  for(let i=0;i<=w;i+=2){const t=i/w*Math.PI*8+phase;
+    const y=h/2 + Math.sin(t)*h*0.28*Math.sin(phase*.3+i*.002) + Math.sin(t*2.3)*h*0.08 + (Math.random()-.5)*3;
+    i?x.lineTo(i,y):x.moveTo(i,y);}
+  x.strokeStyle='var(--lime)';x.strokeStyle='#9DFF4F';x.lineWidth=1.8;x.shadowColor='#9DFF4F';x.shadowBlur=6;x.stroke();x.shadowBlur=0;}
+
+/* radar */
+let radarA=0;const blips=[];
+for(let i=0;i<7;i++)blips.push({a:Math.random()*Math.PI*2,r:Math.random()*.85+.1,life:Math.random()});
+function drawRadar(){const c=$('radar');const {x,w,h}=setupCanvas(c);const cx=w/2,cy=h/2,R=Math.min(w,h)/2-6;
+  x.clearRect(0,0,w,h);
+  x.strokeStyle='rgba(35,240,230,.18)';x.lineWidth=1;
+  for(let i=1;i<=3;i++){x.beginPath();x.arc(cx,cy,R*i/3,0,7);x.stroke();}
+  x.beginPath();x.moveTo(cx-R,cy);x.lineTo(cx+R,cy);x.moveTo(cx,cy-R);x.lineTo(cx,cy+R);x.stroke();
+  // sweep
+  const grad=x.createConicGradient?x.createConicGradient(radarA,cx,cy):null;
+  x.save();x.translate(cx,cy);x.rotate(radarA);
+  const g=x.createLinearGradient(0,0,R,0);g.addColorStop(0,'rgba(35,240,230,.45)');g.addColorStop(1,'rgba(35,240,230,0)');
+  x.fillStyle=g;x.beginPath();x.moveTo(0,0);x.arc(0,0,R,-0.5,0);x.closePath();x.fill();
+  x.strokeStyle='rgba(35,240,230,.8)';x.lineWidth=1.5;x.beginPath();x.moveTo(0,0);x.lineTo(R,0);x.stroke();
+  x.restore();
+  // blips
+  blips.forEach(b=>{const bx=cx+Math.cos(b.a)*b.r*R,by=cy+Math.sin(b.a)*b.r*R;
+    const da=((radarA-b.a)%(Math.PI*2)+Math.PI*2)%(Math.PI*2);const fresh=da<1.2?1-da/1.2:0;
+    x.fillStyle=`rgba(157,255,79,${.25+fresh*.75})`;x.beginPath();x.arc(bx,by,2.6+fresh*2,0,7);x.fill();});
+  radarA+=0.025;if(Math.random()<.01){const b=blips[Math.floor(Math.random()*blips.length)];b.a=Math.random()*Math.PI*2;b.r=Math.random()*.85+.1;}}
+
+/* network activity wave (stacked area) */
+let waveT=0;const series=[[],[],[]];
+function drawWave(){const c=$('wave');const {x,w,h}=setupCanvas(c);x.clearRect(0,0,w,h);
+  if(series[0].length===0){for(let s=0;s<3;s++)for(let i=0;i<w;i++)series[s].push(h*(0.2+s*0.05)+Math.abs(Math.sin(i*.06)+Math.sin(i*.018+s))*h*0.15);}
+  const cols=['#23F0E6','#9A6BFF','#FF3D7F'];
+  for(let s=0;s<3;s++){series[s].shift();
+    const base=h*(0.2+s*0.05);series[s].push(base+Math.abs(Math.sin(waveT*(s+1)*.05)+Math.sin(waveT*.13+s))*h*0.18);
+    x.beginPath();x.moveTo(0,h);
+    series[s].forEach((v,i)=>x.lineTo(i,h-v));x.lineTo(w,h);x.closePath();
+    x.fillStyle=cols[s].replace('#','');x.globalAlpha=.16;x.fillStyle=cols[s];x.fill();x.globalAlpha=1;
+    x.beginPath();series[s].forEach((v,i)=>i?x.lineTo(i,h-v):x.moveTo(i,h-v));
+    x.strokeStyle=cols[s];x.lineWidth=1.4;x.stroke();}
+  waveT++;}
+
+/* subsystem bars */
+const SUBS=['CORE','MEMORY','I/O BUS','CRYPTO','RELAY','SENSORS'];
+function renderBars(){$('bars').innerHTML=SUBS.map((s,i)=>{
+  const v=Math.round(45+Math.random()*52);const cls=v>85?'crit':v>70?'warn':'ok';
+  return `<div class="barlabel"><span>${s}</span><b class="${cls}">${v}%</b></div><div class="bar"><i style="width:${v}%"></i></div>`;}).join('');}
+
+/* event log */
+const LOGMSG=[['SYS','handshake complete · node BAQ-07'],['NET','packet burst 4.2k routed'],
+  ['m','WARN thermal spike on relay-3'],['SYS','checksum verified 0xA3F9'],['NET','uplink renegotiated'],
+  ['a','RETRY timeout on sensor array'],['SYS','cache flushed · 128MB'],['NET','new node joined mesh'],
+  ['SYS','encryption keys rotated'],['NET','throughput nominal']];
+const logEl=$('log');let logLines=[];
+function pushLog(){const m=LOGMSG[Math.floor(Math.random()*LOGMSG.length)];
+  const ts=new Date().toISOString().substr(11,8);
+  const cls=m[0]==='m'?'m':m[0]==='a'?'a':'';const tag=m[0]==='m'?'WRN':m[0]==='a'?'ERR':m[0];
+  logLines.unshift(`<div><span>${ts}</span> [<span class="${cls}">${tag}</span>] ${m[1]}</div>`);
+  logLines=logLines.slice(0,7);logEl.innerHTML=logLines.join('');}
+
+/* clock + vitals */
+function tickVitals(){
+  $('clock').textContent=new Date().toISOString().substr(11,8);
+  $('vLoad').innerHTML=Math.round(40+Math.random()*45)+'<span style="font-size:1rem">%</span>';
+  $('vThru').innerHTML=(2+Math.random()*8).toFixed(1)+'<span style="font-size:1rem">Gb/s</span>';
+  $('vTherm').textContent=(34+Math.round(Math.random()*8))+'°C';
+  $('vNodes').textContent=88+Math.floor(Math.random()*6);
+  $('vLat').textContent=(9+Math.round(Math.random()*8))+'ms';
+  $('vPps').textContent=(3200+Math.floor(Math.random()*900)).toLocaleString();
+  $('vPow').textContent=(94+Math.floor(Math.random()*6))+'%';
+  sp1.push(sp1.shift()+(Math.random()-.5)*10);
+  drawSpark($('spark1'),sp1,'#23F0E6');drawSpark($('spark2'),sp2,'#9DFF4F');
+  renderBars();
+}
+
+/* glitch title */
+const glitch=$('glitch');const GT='NEXUS';
+function glitchOnce(){if(reduce)return;const chars='▓▒░#@%&';let s='';for(let i=0;i<GT.length;i++)s+=Math.random()<.4?chars[Math.floor(Math.random()*chars.length)]:GT[i];
+  glitch.textContent=s;setTimeout(()=>glitch.textContent=GT,90);}
+
+/* loops */
+function anim(){drawScope();drawRadar();drawWave();phase+=0.05;if(!reduce)requestAnimationFrame(anim);}
+if(!reduce){requestAnimationFrame(anim);}else{drawScope();drawRadar();drawWave();}
+tickVitals();pushLog();drawSpark($('spark1'),sp1,'#23F0E6');drawSpark($('spark2'),sp2,'#9DFF4F');
+if(!reduce){setInterval(tickVitals,1100);setInterval(pushLog,1700);setInterval(glitchOnce,2600);}
+addEventListener('resize',()=>{drawSpark($('spark1'),sp1,'#23F0E6');drawSpark($('spark2'),sp2,'#9DFF4F');});
+</script>
+</body>
+</html>
