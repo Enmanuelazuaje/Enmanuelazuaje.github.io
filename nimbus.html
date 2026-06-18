@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NIMBUS — Product Landing by Enmanuel Azuaje</title>
+<meta name="description" content="A polished SaaS product landing page demonstrating frontend craft. By Enmanuel Azuaje.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#FAFBFF;--ink:#0E1530;--mut:#5A6480;--brand:#4F46E5;--brand2:#06B6D4;--soft:#EEF1FB;--line:#E4E8F5;--card:#fff}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--bg);color:var(--ink);font-family:'Inter',system-ui,sans-serif;-webkit-font-smoothing:antialiased;line-height:1.6}
+  h1,h2,h3,.sora{font-family:'Sora',sans-serif}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+  ::selection{background:var(--brand);color:#fff}
+
+  nav{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  .nbar{display:flex;align-items:center;justify-content:space-between;padding:15px 24px;max-width:1100px;margin:0 auto}
+  .logo{display:flex;align-items:center;gap:10px;font-family:'Sora';font-weight:700;font-size:1.15rem}
+  .logo .b{width:26px;height:26px;border-radius:8px;background:linear-gradient(135deg,var(--brand),var(--brand2))}
+  .nlinks{display:flex;gap:26px;font-size:.9rem;color:var(--mut)}
+  .nlinks a:hover{color:var(--ink)}
+  .ncta{display:flex;gap:12px;align-items:center}
+  .btn{font-family:'Sora';font-weight:600;font-size:.9rem;padding:10px 18px;border-radius:10px;cursor:pointer;border:1px solid transparent;transition:transform .15s,box-shadow .2s}
+  .btn.primary{background:var(--brand);color:#fff}.btn.primary:hover{transform:translateY(-2px);box-shadow:0 12px 24px -10px rgba(79,70,229,.6)}
+  .btn.line{background:transparent;border-color:var(--line);color:var(--ink)}
+  .btn.line:hover{border-color:var(--brand);color:var(--brand)}
+  .back{font-size:.78rem;color:var(--mut)}.back:hover{color:var(--brand)}
+  @media(max-width:740px){.nlinks{display:none}}
+
+  .hero{text-align:center;padding:80px 0 50px;position:relative;overflow:hidden}
+  .hero::before{content:"";position:absolute;top:-200px;left:50%;transform:translateX(-50%);width:760px;height:500px;
+    background:radial-gradient(closest-side,rgba(79,70,229,.16),transparent 70%);z-index:0}
+  .pill{position:relative;z-index:1;display:inline-flex;align-items:center;gap:8px;font-size:.78rem;color:var(--brand);background:var(--soft);border:1px solid var(--line);padding:6px 14px;border-radius:999px;margin-bottom:24px}
+  .pill .ndot{width:7px;height:7px;border-radius:50%;background:var(--brand2)}
+  .hero h1{position:relative;z-index:1;font-weight:800;font-size:clamp(2.4rem,6.5vw,4.2rem);letter-spacing:-.03em;line-height:1.04;max-width:16ch;margin:0 auto}
+  .hero h1 .grad{background:linear-gradient(120deg,var(--brand),var(--brand2));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .hero p{position:relative;z-index:1;color:var(--mut);font-size:1.15rem;max-width:52ch;margin:20px auto 30px}
+  .hero .cta{position:relative;z-index:1;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+  .trust{position:relative;z-index:1;margin-top:34px;color:var(--mut);font-size:.78rem;letter-spacing:.04em}
+  .logos{display:flex;gap:28px;justify-content:center;flex-wrap:wrap;margin-top:14px;opacity:.55;font-family:'Sora';font-weight:700;font-size:1rem}
+
+  /* product mock */
+  .mock{position:relative;z-index:1;max-width:880px;margin:46px auto 0;background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:0 40px 80px -40px rgba(20,30,80,.35);overflow:hidden}
+  .mock .barbar{display:flex;gap:7px;padding:13px 16px;border-bottom:1px solid var(--line);background:var(--soft)}
+  .mock .barbar i{width:11px;height:11px;border-radius:50%;background:#D5DAEC}
+  .mock .body{display:grid;grid-template-columns:180px 1fr;min-height:230px}
+  .mock .sb{border-right:1px solid var(--line);padding:16px;background:#FBFCFF}
+  .mock .sb .it{height:10px;border-radius:5px;background:var(--soft);margin-bottom:11px}
+  .mock .sb .it.on{background:linear-gradient(90deg,var(--brand),var(--brand2));width:70%}
+  .mock .mn{padding:18px}
+  .mock .kpis{display:flex;gap:12px;margin-bottom:16px}
+  .mock .kpi{flex:1;border:1px solid var(--line);border-radius:11px;padding:12px}
+  .mock .kpi .v{font-family:'Sora';font-weight:700;font-size:1.3rem}
+  .mock .kpi .l{font-size:.66rem;color:var(--mut)}
+  .mock .chart{height:120px;border:1px solid var(--line);border-radius:11px;display:flex;align-items:flex-end;gap:8px;padding:12px}
+  .mock .chart b{flex:1;border-radius:5px 5px 0 0;background:linear-gradient(180deg,var(--brand),var(--brand2));display:block}
+
+  section{padding:74px 0}
+  .center{text-align:center;max-width:60ch;margin:0 auto 46px}
+  .center .eb{font-family:'Sora';font-weight:600;color:var(--brand);font-size:.8rem;letter-spacing:.14em;text-transform:uppercase}
+  .center h2{font-weight:700;font-size:clamp(1.8rem,4.5vw,2.6rem);letter-spacing:-.02em;margin:12px 0}
+  .center p{color:var(--mut)}
+  .features{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  @media(max-width:820px){.features{grid-template-columns:1fr}.mock .body{grid-template-columns:1fr}.mock .sb{display:none}}
+  .feat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;transition:transform .2s,box-shadow .2s}
+  .feat:hover{transform:translateY(-4px);box-shadow:0 20px 40px -24px rgba(20,30,80,.25)}
+  .feat .ic{width:42px;height:42px;border-radius:11px;background:var(--soft);display:grid;place-items:center;font-size:1.2rem;margin-bottom:14px}
+  .feat h3{font-size:1.1rem;margin-bottom:7px}.feat p{color:var(--mut);font-size:.9rem}
+
+  .pricing{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:start}
+  @media(max-width:820px){.pricing{grid-template-columns:1fr}}
+  .plan{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px}
+  .plan.pop{border-color:var(--brand);box-shadow:0 24px 50px -28px rgba(79,70,229,.5);position:relative}
+  .plan.pop::before{content:"Most popular";position:absolute;top:-12px;left:50%;transform:translateX(-50%);background:var(--brand);color:#fff;font-size:.66rem;padding:4px 12px;border-radius:999px;font-weight:600}
+  .plan h3{font-size:1.1rem}.plan .price{font-family:'Sora';font-weight:800;font-size:2.4rem;margin:10px 0}
+  .plan .price span{font-size:.9rem;color:var(--mut);font-weight:500}
+  .plan ul{list-style:none;margin:16px 0;display:flex;flex-direction:column;gap:10px}
+  .plan li{font-size:.88rem;color:var(--mut);display:flex;gap:9px}.plan li::before{content:"✓";color:var(--brand2);font-weight:700}
+  .plan .btn{width:100%;justify-content:center;text-align:center}
+
+  .cta-band{background:linear-gradient(120deg,var(--brand),var(--brand2));border-radius:24px;padding:54px 30px;text-align:center;color:#fff;margin:20px 0}
+  .cta-band h2{font-size:clamp(1.8rem,4.5vw,2.6rem);font-weight:800;letter-spacing:-.02em}
+  .cta-band p{opacity:.9;margin:12px auto 24px;max-width:46ch}
+  .cta-band .btn{background:#fff;color:var(--brand)}
+  footer{border-top:1px solid var(--line);padding:30px 0;text-align:center;color:var(--mut);font-size:.78rem}
+</style>
+</head>
+<body>
+<nav><div class="nbar">
+  <div class="logo"><span class="b"></span>Nimbus</div>
+  <div class="nlinks"><a href="#features">Features</a><a href="#pricing">Pricing</a><a href="#">Docs</a><a href="#">Blog</a></div>
+  <div class="ncta"><a class="back" href="index.html">← portfolio</a><button class="btn primary">Start free</button></div>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+  <div class="pill"><span class="ndot"></span>New · Real-time collaboration is here</div>
+  <h1>Ship analytics your team <span class="grad">actually understands</span></h1>
+  <p>Nimbus turns scattered data into clean, shareable dashboards in minutes — no SQL degree required. Connect a source, pick a template, hit publish.</p>
+  <div class="cta"><button class="btn primary">Start free — no card</button><button class="btn line">▶ Watch 2-min demo</button></div>
+  <div class="trust">Trusted by teams at</div>
+  <div class="logos"><span>Northwind</span><span>Lumio</span><span>Cobalt</span><span>Vega</span><span>Drift</span></div>
+
+  <div class="mock">
+    <div class="barbar"><i></i><i></i><i></i></div>
+    <div class="body">
+      <div class="sb"><div class="it on"></div><div class="it"></div><div class="it"></div><div class="it"></div><div class="it"></div></div>
+      <div class="mn">
+        <div class="kpis"><div class="kpi"><div class="v">$48.2k</div><div class="l">REVENUE</div></div>
+          <div class="kpi"><div class="v">1,204</div><div class="l">USERS</div></div>
+          <div class="kpi"><div class="v">+18%</div><div class="l">GROWTH</div></div></div>
+        <div class="chart" id="chart"></div>
+      </div>
+    </div>
+  </div>
+</div></header>
+
+<section id="features"><div class="wrap">
+  <div class="center"><div class="eb">Why Nimbus</div><h2>Everything you need to go from raw data to decision</h2>
+    <p>Powerful where it counts, simple where it matters.</p></div>
+  <div class="features">
+    <div class="feat"><div class="ic">⚡</div><h3>Instant dashboards</h3><p>Pick a template and Nimbus auto-maps your columns. First chart in under a minute.</p></div>
+    <div class="feat"><div class="ic">🔗</div><h3>40+ connectors</h3><p>Sheets, Postgres, Stripe, and more. Sync on a schedule or in real time.</p></div>
+    <div class="feat"><div class="ic">👥</div><h3>Live collaboration</h3><p>Comment, share and co-edit with your whole team — permissions included.</p></div>
+    <div class="feat"><div class="ic">🛡️</div><h3>Governed by default</h3><p>Single source of truth with row-level access and a full audit trail.</p></div>
+    <div class="feat"><div class="ic">🤖</div><h3>Ask in plain English</h3><p>Type a question, get a chart. Nimbus writes the query for you.</p></div>
+    <div class="feat"><div class="ic">📤</div><h3>Share anywhere</h3><p>Embed, export to PDF, or schedule a Slack digest. Your call.</p></div>
+  </div>
+</div></section>
+
+<section id="pricing"><div class="wrap">
+  <div class="center"><div class="eb">Pricing</div><h2>Simple plans that scale with you</h2></div>
+  <div class="pricing">
+    <div class="plan"><h3>Starter</h3><div class="price">$0<span>/mo</span></div>
+      <ul><li>1 workspace</li><li>3 dashboards</li><li>Community support</li></ul><button class="btn line">Get started</button></div>
+    <div class="plan pop"><h3>Team</h3><div class="price">$24<span>/user/mo</span></div>
+      <ul><li>Unlimited dashboards</li><li>40+ connectors</li><li>Live collaboration</li><li>Priority support</li></ul><button class="btn primary">Start free trial</button></div>
+    <div class="plan"><h3>Enterprise</h3><div class="price">Custom</div>
+      <ul><li>SSO & audit logs</li><li>Dedicated success</li><li>SLA & on-prem option</li></ul><button class="btn line">Talk to sales</button></div>
+  </div>
+</div></section>
+
+<div class="wrap"><div class="cta-band">
+  <h2>Your data is ready. Are you?</h2>
+  <p>Join thousands of teams making faster decisions with Nimbus. Free to start, no credit card.</p>
+  <button class="btn">Create your first dashboard</button>
+</div></div>
+
+<footer>NIMBUS — fictional product landing page · pure HTML/CSS · designed & built by Enmanuel Azuaje 2026</footer>
+
+<script>
+const heights=[40,62,48,80,55,92,70,100,84];
+document.getElementById('chart').innerHTML=heights.map(h=>`<b style="height:0"></b>`).join('');
+setTimeout(()=>document.querySelectorAll('#chart b').forEach((b,i)=>{b.style.transition='height .8s cubic-bezier(.2,.9,.2,1)';b.style.transitionDelay=(i*60)+'ms';b.style.height=heights[i]+'%';}),300);
+</script>
+</body>
+</html>

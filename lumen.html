@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LUMEN — Design System by Enmanuel Azuaje</title>
+<meta name="description" content="A compact design system: tokens, type scale and components, with live light/dark theming. By Enmanuel Azuaje.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+  :root[data-theme="dark"]{--bg:#10121A;--surface:#191C26;--surface2:#222634;--ink:#ECEFF6;--mut:#8A92A6;--line:#2A2F3E;
+    --brand:#7C6CFF;--brand2:#37E0C0;--warn:#FFB454;--danger:#FF6B6B;--ok:#42D392;--shadow:0 18px 40px -20px rgba(0,0,0,.7)}
+  :root[data-theme="light"]{--bg:#F6F7FB;--surface:#FFFFFF;--surface2:#F0F2F8;--ink:#1A1E2A;--mut:#6A7388;--line:#E3E7F0;
+    --brand:#5B4BFF;--brand2:#11B89A;--warn:#E08A12;--danger:#E23D3D;--ok:#16A968;--shadow:0 18px 40px -22px rgba(40,50,90,.25)}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--bg);color:var(--ink);font-family:'Inter',system-ui,sans-serif;transition:background .35s,color .35s;-webkit-font-smoothing:antialiased}
+  .serif{font-family:'Fraunces',serif}.mono{font-family:'JetBrains Mono',monospace}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1060px;margin:0 auto;padding:0 24px}
+  header{position:sticky;top:0;z-index:10;backdrop-filter:blur(10px);background:color-mix(in srgb,var(--bg) 80%,transparent);border-bottom:1px solid var(--line)}
+  .hbar{display:flex;align-items:center;justify-content:space-between;padding:16px 24px;max-width:1060px;margin:0 auto}
+  .brand{font-family:'Fraunces';font-weight:600;font-size:1.3rem;letter-spacing:-.01em;display:flex;align-items:center;gap:10px}
+  .brand .o{width:22px;height:22px;border-radius:50%;background:radial-gradient(circle at 35% 30%,var(--brand2),var(--brand))}
+  .controls{display:flex;align-items:center;gap:16px}
+  .back{font-size:.8rem;color:var(--mut)}.back:hover{color:var(--brand)}
+  .switch{display:inline-flex;align-items:center;gap:8px;font-size:.78rem;color:var(--mut);cursor:pointer;user-select:none}
+  .toggle{width:42px;height:24px;border-radius:999px;background:var(--surface2);border:1px solid var(--line);position:relative;transition:background .3s}
+  .toggle::after{content:"";position:absolute;top:2px;left:2px;width:18px;height:18px;border-radius:50%;background:var(--brand);transition:transform .3s}
+  [data-theme="light"] .toggle::after{transform:translateX(18px)}
+
+  .hero{padding:64px 0 30px;text-align:center}
+  .hero h1{font-family:'Fraunces';font-weight:600;font-size:clamp(2.4rem,7vw,4rem);letter-spacing:-.02em;line-height:1}
+  .hero p{color:var(--mut);max-width:46ch;margin:14px auto 0;font-size:1.05rem}
+  .eyebrow{font-family:'JetBrains Mono';font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;color:var(--brand);margin-bottom:14px}
+
+  section{padding:34px 0;border-top:1px solid var(--line)}
+  .sec-title{font-family:'JetBrains Mono';font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--mut);margin-bottom:22px}
+  .swatches{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:14px}
+  .sw{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--surface)}
+  .sw .chip{height:74px}.sw .meta{padding:11px 13px;font-family:'JetBrains Mono';font-size:.72rem}
+  .sw .meta b{display:block;color:var(--ink);font-weight:500;margin-bottom:3px}.sw .meta span{color:var(--mut)}
+
+  .typescale > div{display:flex;align-items:baseline;gap:18px;padding:12px 0;border-bottom:1px dashed var(--line)}
+  .typescale > div:last-child{border:0}
+  .typescale .tag{font-family:'JetBrains Mono';font-size:.7rem;color:var(--mut);width:80px;flex:none}
+
+  .components{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  @media(max-width:760px){.components{grid-template-columns:1fr}}
+  .demo{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:22px;box-shadow:var(--shadow)}
+  .demo h4{font-family:'JetBrains Mono';font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--mut);margin-bottom:16px}
+  .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:14px}
+  .btn{font-weight:600;font-size:.88rem;padding:10px 18px;border-radius:10px;border:1px solid transparent;cursor:pointer;transition:transform .12s,filter .2s}
+  .btn:hover{transform:translateY(-1px)}
+  .btn.primary{background:var(--brand);color:#fff}
+  .btn.secondary{background:var(--surface2);color:var(--ink);border-color:var(--line)}
+  .btn.ghost{background:transparent;color:var(--brand);border-color:var(--brand)}
+  .btn.success{background:var(--ok);color:#04140c}
+  .input{width:100%;padding:11px 14px;border-radius:10px;border:1px solid var(--line);background:var(--surface2);color:var(--ink);font-size:.9rem;outline:none;margin-bottom:12px}
+  .input:focus{border-color:var(--brand)}
+  .badge{font-family:'JetBrains Mono';font-size:.7rem;padding:4px 10px;border-radius:999px}
+  .badge.b1{background:color-mix(in srgb,var(--brand) 18%,transparent);color:var(--brand)}
+  .badge.b2{background:color-mix(in srgb,var(--ok) 18%,transparent);color:var(--ok)}
+  .badge.b3{background:color-mix(in srgb,var(--warn) 20%,transparent);color:var(--warn)}
+  .badge.b4{background:color-mix(in srgb,var(--danger) 18%,transparent);color:var(--danger)}
+  .card-demo{border:1px solid var(--line);border-radius:13px;padding:16px;background:var(--surface2)}
+  .card-demo .ct{font-weight:600;margin-bottom:5px}.card-demo .cd{color:var(--mut);font-size:.86rem}
+  .toast{display:flex;align-items:center;gap:10px;padding:12px 14px;border-radius:11px;background:var(--surface2);border:1px solid var(--line);font-size:.86rem;margin-bottom:10px}
+  .toast .dot{width:9px;height:9px;border-radius:50%;flex:none}
+  .progress{height:8px;border-radius:6px;background:var(--surface2);overflow:hidden;margin:8px 0 16px}
+  .progress i{display:block;height:100%;width:68%;border-radius:6px;background:linear-gradient(90deg,var(--brand),var(--brand2))}
+  .seg{display:inline-flex;background:var(--surface2);border:1px solid var(--line);border-radius:10px;padding:3px}
+  .seg button{font-size:.8rem;padding:7px 14px;border:none;background:none;color:var(--mut);border-radius:7px;cursor:pointer}
+  .seg button.on{background:var(--brand);color:#fff}
+  footer{padding:30px 0;text-align:center;color:var(--mut);font-size:.76rem;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+<header><div class="hbar">
+  <div class="brand"><span class="o"></span>Lumen</div>
+  <div class="controls">
+    <label class="switch" id="themeToggle"><span class="mono" id="themeLabel">DARK</span><span class="toggle"></span></label>
+    <a class="back" href="index.html">← portfolio</a>
+  </div>
+</div></header>
+
+<div class="wrap">
+  <div class="hero">
+    <div class="eyebrow">Design System · v1.0</div>
+    <h1>Lumen</h1>
+    <p>A small, opinionated design language — tokens, a type scale and components — built to stay consistent in light and dark. Toggle the theme to see every token adapt.</p>
+  </div>
+
+  <section>
+    <div class="sec-title">▸ Color tokens</div>
+    <div class="swatches" id="swatches"></div>
+  </section>
+
+  <section>
+    <div class="sec-title">▸ Type scale · Fraunces / Inter</div>
+    <div class="typescale">
+      <div><span class="tag">Display</span><span class="serif" style="font-size:2.6rem;font-weight:600">Build with light</span></div>
+      <div><span class="tag">Heading</span><span class="serif" style="font-size:1.7rem;font-weight:600">A consistent system</span></div>
+      <div><span class="tag">Title</span><span style="font-size:1.2rem;font-weight:600">Section title</span></div>
+      <div><span class="tag">Body</span><span style="font-size:1rem">The quick brown fox jumps over the lazy dog.</span></div>
+      <div><span class="tag">Caption</span><span class="mono" style="font-size:.78rem;color:var(--mut)">META · 12px monospace caption</span></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-title">▸ Components</div>
+    <div class="components">
+      <div class="demo"><h4>Buttons</h4>
+        <div class="row"><button class="btn primary">Primary</button><button class="btn secondary">Secondary</button><button class="btn ghost">Ghost</button><button class="btn success">Confirm</button></div>
+        <div class="seg"><button class="on">Day</button><button>Week</button><button>Month</button></div>
+      </div>
+      <div class="demo"><h4>Inputs</h4>
+        <input class="input" placeholder="Email address"><input class="input" placeholder="Search…" value="design tokens">
+        <div class="row"><span class="badge b1">Default</span><span class="badge b2">Active</span><span class="badge b3">Pending</span><span class="badge b4">Error</span></div>
+      </div>
+      <div class="demo"><h4>Card</h4>
+        <div class="card-demo"><div class="ct">Monthly report</div><div class="cd">Your dashboards refreshed 4 minutes ago. 12 metrics tracked.</div>
+          <div class="progress"><i></i></div>
+          <button class="btn primary" style="font-size:.8rem;padding:8px 14px">Open</button></div>
+      </div>
+      <div class="demo"><h4>Feedback</h4>
+        <div class="toast"><span class="dot" style="background:var(--ok)"></span>Changes saved successfully.</div>
+        <div class="toast"><span class="dot" style="background:var(--warn)"></span>Sync is taking longer than usual.</div>
+        <div class="toast"><span class="dot" style="background:var(--danger)"></span>Couldn't reach the server.</div>
+      </div>
+    </div>
+  </section>
+</div>
+<footer class="wrap">LUMEN design system · tokens adapt via CSS custom properties + color-mix · © Enmanuel Azuaje 2026</footer>
+
+<script>
+const TOKENS=[['--brand','Brand'],['--brand2','Accent'],['--ink','Ink'],['--mut','Muted'],['--surface','Surface'],['--surface2','Surface 2'],['--ok','Success'],['--warn','Warning'],['--danger','Danger'],['--line','Border']];
+function renderSwatches(){const cs=getComputedStyle(document.documentElement);
+  document.getElementById('swatches').innerHTML=TOKENS.map(([v,n])=>{const val=cs.getPropertyValue(v).trim();
+    return `<div class="sw"><div class="chip" style="background:${val}"></div><div class="meta"><b>${n}</b><span>${v}</span></div></div>`;}).join('');}
+renderSwatches();
+const html=document.documentElement;
+document.getElementById('themeToggle').onclick=()=>{const next=html.dataset.theme==='dark'?'light':'dark';
+  html.dataset.theme=next;document.getElementById('themeLabel').textContent=next.toUpperCase();setTimeout(renderSwatches,40);};
+document.querySelectorAll('.seg button').forEach(b=>b.onclick=()=>{b.parentElement.querySelectorAll('button').forEach(x=>x.classList.remove('on'));b.classList.add('on');});
+</script>
+</body>
+</html>

@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RELAY — REST API Explorer by Enmanuel Azuaje</title>
+<meta name="description" content="An interactive REST API explorer with a mock backend, request builder and live JSON responses. By Enmanuel Azuaje.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#0C0F16;--panel:#141925;--panel2:#10141E;--line:#222A39;--ink:#E7ECF6;--mut:#7E8AA2;
+    --get:#4FD1A5;--post:#FFB454;--put:#5CA8FF;--del:#FF6B6B;--accent:#8B7CFF}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--bg);color:var(--ink);font-family:'Inter',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  .mono{font-family:'JetBrains Mono',monospace}
+  a{color:inherit;text-decoration:none}
+  ::selection{background:var(--accent);color:#0C0F16}
+  header{display:flex;align-items:center;justify-content:space-between;padding:15px 24px;border-bottom:1px solid var(--line);background:var(--panel2)}
+  .brand{display:flex;align-items:center;gap:11px;font-family:'Space Grotesk';font-weight:700;font-size:1.15rem}
+  .brand .d{width:32px;height:32px;border-radius:9px;background:linear-gradient(135deg,var(--accent),var(--put));display:grid;place-items:center;color:#0C0F16;font-weight:700}
+  .back{font-size:.78rem;color:var(--mut)}.back:hover{color:var(--accent)}
+  .layout{display:grid;grid-template-columns:250px 1fr;height:calc(100vh - 65px)}
+  @media(max-width:840px){.layout{grid-template-columns:1fr;height:auto}}
+
+  .endpoints{border-right:1px solid var(--line);overflow-y:auto;padding:16px;background:var(--panel2)}
+  .endpoints h3{font-family:'JetBrains Mono';font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--mut);margin-bottom:12px}
+  .ep{display:flex;align-items:center;gap:9px;padding:9px 10px;border-radius:9px;cursor:pointer;margin-bottom:5px;transition:background .15s;border:1px solid transparent}
+  .ep:hover{background:var(--panel)}.ep.active{background:var(--panel);border-color:var(--line)}
+  .verb{font-family:'JetBrains Mono';font-size:.62rem;font-weight:700;padding:3px 6px;border-radius:5px;width:46px;text-align:center;flex:none}
+  .verb.GET{background:rgba(79,209,165,.15);color:var(--get)}
+  .verb.POST{background:rgba(255,180,84,.15);color:var(--post)}
+  .verb.PUT{background:rgba(92,168,255,.15);color:var(--put)}
+  .verb.DELETE{background:rgba(255,107,107,.15);color:var(--del)}
+  .ep .path{font-family:'JetBrains Mono';font-size:.76rem;color:var(--ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+
+  .main{display:flex;flex-direction:column;min-height:0;overflow:auto}
+  .reqbar{padding:18px 24px;border-bottom:1px solid var(--line)}
+  .urlrow{display:flex;gap:10px;align-items:stretch;flex-wrap:wrap}
+  .method-pill{font-family:'JetBrains Mono';font-weight:700;font-size:.82rem;padding:11px 14px;border-radius:9px;border:1px solid var(--line);background:var(--panel)}
+  .url{flex:1;min-width:200px;font-family:'JetBrains Mono';font-size:.85rem;padding:11px 14px;border-radius:9px;border:1px solid var(--line);background:var(--panel2);color:var(--ink);display:flex;align-items:center;gap:2px;overflow-x:auto;white-space:nowrap}
+  .url .base{color:var(--mut)}.url .pth{color:var(--accent)}
+  .send{font-family:'JetBrains Mono';font-weight:700;font-size:.85rem;padding:0 24px;border-radius:9px;border:none;cursor:pointer;background:linear-gradient(135deg,var(--accent),var(--put));color:#0C0F16;transition:transform .12s}
+  .send:hover{transform:translateY(-1px)}
+  .desc{color:var(--mut);font-size:.85rem;margin-top:12px}
+
+  .body-input{margin-top:14px}
+  .body-input .lbl{font-family:'JetBrains Mono';font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;color:var(--mut);margin-bottom:7px}
+  textarea{width:100%;height:88px;background:var(--panel2);border:1px solid var(--line);border-radius:9px;color:var(--ink);font-family:'JetBrains Mono';font-size:.82rem;padding:11px;outline:none;resize:vertical}
+  textarea:focus{border-color:var(--accent)}
+
+  .response{flex:1;padding:18px 24px}
+  .resp-head{display:flex;align-items:center;gap:14px;margin-bottom:14px;flex-wrap:wrap}
+  .status-chip{font-family:'JetBrains Mono';font-weight:700;font-size:.8rem;padding:6px 12px;border-radius:8px}
+  .status-chip.s2{background:rgba(79,209,165,.15);color:var(--get)}
+  .status-chip.s4{background:rgba(255,107,107,.15);color:var(--del)}
+  .status-chip.s2::before,.status-chip.s4::before{content:"● "}
+  .meta-chip{font-family:'JetBrains Mono';font-size:.74rem;color:var(--mut)}
+  pre{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:18px;overflow:auto;font-family:'JetBrains Mono';font-size:.84rem;line-height:1.65}
+  .k{color:var(--put)}.s{color:var(--get)}.n{color:var(--put)}.b{color:var(--del)}.null{color:var(--mut)}
+  .loading{color:var(--mut);font-family:'JetBrains Mono';font-size:.85rem}
+  .note{padding:0 24px 18px;color:var(--mut);font-size:.68rem;font-family:'JetBrains Mono'}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand"><span class="d">R</span>Relay <span class="mono" style="color:var(--mut);font-weight:400;font-size:.8rem">/ api explorer</span></div>
+  <a class="back" href="index.html">← portfolio</a>
+</header>
+
+<div class="layout">
+  <aside class="endpoints">
+    <h3>Endpoints</h3>
+    <div id="epList"></div>
+  </aside>
+  <section class="main">
+    <div class="reqbar">
+      <div class="urlrow">
+        <span class="method-pill" id="methodPill">GET</span>
+        <div class="url"><span class="base">https://api.relay.dev/v1</span><span class="pth" id="urlPath">/users</span></div>
+        <button class="send" id="sendBtn">SEND ▸</button>
+      </div>
+      <div class="desc" id="epDesc"></div>
+      <div class="body-input" id="bodyWrap" style="display:none">
+        <div class="lbl">Request body · JSON</div>
+        <textarea id="reqBody" spellcheck="false"></textarea>
+      </div>
+    </div>
+    <div class="response">
+      <div class="resp-head" id="respHead"><span class="meta-chip">Send a request to see the response.</span></div>
+      <pre id="respBody">// response will appear here</pre>
+    </div>
+    <div class="note">A simulated REST backend — endpoints, status codes and JSON responses are mocked client-side to demonstrate API design. No real network calls. © Enmanuel Azuaje 2026.</div>
+  </section>
+</div>
+
+<script>
+const NOW=new Date().toISOString();
+const ENDPOINTS=[
+  {m:'GET',p:'/users',desc:'List all users with pagination metadata.',
+    res:{status:200,body:{page:1,per_page:2,total:42,data:[
+      {id:1,name:'Sofía Marín',role:'admin',active:true},
+      {id:2,name:'Liam Carter',role:'member',active:true}]}}},
+  {m:'GET',p:'/users/1',desc:'Fetch a single user by ID.',
+    res:{status:200,body:{id:1,name:'Sofía Marín',email:'sofia@relay.dev',role:'admin',active:true,created_at:'2025-09-12T10:30:00Z'}}},
+  {m:'POST',p:'/users',desc:'Create a new user. Returns the created resource.',
+    body:'{\n  "name": "New User",\n  "email": "new@relay.dev",\n  "role": "member"\n}',
+    res:{status:201,body:{id:43,name:'New User',email:'new@relay.dev',role:'member',active:true,created_at:NOW}}},
+  {m:'PUT',p:'/users/1',desc:'Update an existing user.',
+    body:'{\n  "role": "owner"\n}',
+    res:{status:200,body:{id:1,name:'Sofía Marín',role:'owner',active:true,updated_at:NOW}}},
+  {m:'DELETE',p:'/users/99',desc:'Delete a user that does not exist → 404.',
+    res:{status:404,body:{error:'not_found',message:'User 99 does not exist.'}}},
+  {m:'GET',p:'/metrics',desc:'Aggregate usage metrics for the workspace.',
+    res:{status:200,body:{requests_today:18423,avg_latency_ms:42,error_rate:0.004,uptime:'99.98%'}}}
+];
+
+let current=0;
+const epList=document.getElementById('epList');
+epList.innerHTML=ENDPOINTS.map((e,i)=>`<div class="ep ${i===0?'active':''}" data-i="${i}">
+  <span class="verb ${e.m}">${e.m}</span><span class="path">${e.p}</span></div>`).join('');
+epList.querySelectorAll('.ep').forEach(el=>el.onclick=()=>{current=+el.dataset.i;
+  epList.querySelectorAll('.ep').forEach(x=>x.classList.remove('active'));el.classList.add('active');select();});
+
+function select(){const e=ENDPOINTS[current];
+  document.getElementById('methodPill').textContent=e.m;
+  document.getElementById('methodPill').style.color=getComputedStyle(document.documentElement).getPropertyValue('--'+e.m.toLowerCase());
+  document.getElementById('urlPath').textContent=e.p;
+  document.getElementById('epDesc').textContent=e.desc;
+  const bw=document.getElementById('bodyWrap');
+  if(e.body){bw.style.display='block';document.getElementById('reqBody').value=e.body;}else bw.style.display='none';
+  document.getElementById('respHead').innerHTML='<span class="meta-chip">Press SEND to run this request.</span>';
+  document.getElementById('respBody').textContent='// response will appear here';
+}
+function syntax(obj){
+  const json=JSON.stringify(obj,null,2);
+  return json.replace(/&/g,'&amp;').replace(/</g,'&lt;')
+    .replace(/"(\\.|[^"\\])*"(\s*:)?/g,(m,_,colon)=> colon?`<span class="k">${m}</span>`:`<span class="s">${m}</span>`)
+    .replace(/\b(true|false)\b/g,'<span class="b">$1</span>')
+    .replace(/\b(null)\b/g,'<span class="null">$1</span>')
+    .replace(/: (-?\d+\.?\d*)/g,': <span class="n">$1</span>');
+}
+function send(){
+  const e=ENDPOINTS[current];
+  document.getElementById('respHead').innerHTML='<span class="loading">⟳ sending request…</span>';
+  document.getElementById('respBody').textContent='';
+  const t0=performance.now();
+  setTimeout(()=>{
+    const ms=Math.round(80+Math.random()*120);
+    const s=e.res.status;const cls=s<400?'s2':'s4';
+    const txt=s===200?'OK':s===201?'Created':s===404?'Not Found':'';
+    document.getElementById('respHead').innerHTML=
+      `<span class="status-chip ${cls}">${s} ${txt}</span>
+       <span class="meta-chip">time: ${ms} ms</span>
+       <span class="meta-chip">size: ${JSON.stringify(e.res.body).length} B</span>
+       <span class="meta-chip">content-type: application/json</span>`;
+    document.getElementById('respBody').innerHTML=syntax(e.res.body);
+  },360);
+}
+document.getElementById('sendBtn').onclick=send;
+select();
+</script>
+</body>
+</html>

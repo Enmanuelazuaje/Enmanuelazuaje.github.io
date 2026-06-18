@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>INSIGHT — k-Means Clustering by Enmanuel Azuaje</title>
+<meta name="description" content="An interactive machine-learning demo: watch k-means clustering converge step by step. By Enmanuel Azuaje.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#0A0F14;--panel:#111923;--panel2:#0D141C;--line:#1E2A38;--ink:#E9F1F8;--mut:#7B8CA0;--accent:#34E1C4;--accent2:#5BA8FF}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--bg);color:var(--ink);font-family:'Inter',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  .grotesk{font-family:'Space Grotesk',sans-serif}.mono{font-family:'JetBrains Mono',monospace}
+  a{color:inherit;text-decoration:none}
+  ::selection{background:var(--accent);color:#04140f}
+  header{display:flex;align-items:center;justify-content:space-between;padding:16px 26px;border-bottom:1px solid var(--line);background:var(--panel2)}
+  .brand{font-family:'Space Grotesk';font-weight:700;font-size:1.2rem;display:flex;align-items:center;gap:10px}
+  .brand .o{width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,var(--accent),var(--accent2));display:grid;place-items:center;color:#04140f;font-weight:700}
+  .back{font-size:.78rem;color:var(--mut)}.back:hover{color:var(--accent)}
+  .wrap{max-width:1080px;margin:0 auto;padding:24px}
+  .intro{margin-bottom:18px}
+  .intro .eb{font-family:'JetBrains Mono';font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--accent)}
+  .intro h1{font-family:'Space Grotesk';font-weight:700;font-size:clamp(1.6rem,4vw,2.4rem);letter-spacing:-.01em;margin:8px 0}
+  .intro p{color:var(--mut);max-width:64ch}
+  .layout{display:grid;grid-template-columns:1fr 260px;gap:20px;align-items:start}
+  @media(max-width:840px){.layout{grid-template-columns:1fr}}
+  .canvas-card{background:var(--panel2);border:1px solid var(--line);border-radius:16px;padding:8px;position:relative}
+  canvas{display:block;width:100%;border-radius:12px;cursor:crosshair;touch-action:none}
+  .ctrls{display:flex;flex-direction:column;gap:16px}
+  .panel{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px}
+  .panel h3{font-family:'JetBrains Mono';font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);margin-bottom:14px}
+  .krow{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}
+  .krow label{font-size:.85rem;color:var(--mut)}
+  .stepper{display:flex;align-items:center;gap:10px}
+  .stepper button{width:28px;height:28px;border-radius:7px;border:1px solid var(--line);background:var(--panel2);color:var(--ink);cursor:pointer;font-size:1rem}
+  .stepper button:hover{border-color:var(--accent)}
+  .stepper b{font-family:'Space Grotesk';font-size:1.2rem;width:20px;text-align:center}
+  .btn{display:block;width:100%;font-family:'JetBrains Mono';font-weight:500;font-size:.82rem;padding:11px;border-radius:9px;cursor:pointer;border:1px solid var(--line);background:var(--panel2);color:var(--ink);margin-bottom:9px;transition:all .15s}
+  .btn:hover{border-color:var(--accent)}
+  .btn.primary{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#04140f;border:none;font-weight:700}
+  .stat{display:flex;justify-content:space-between;font-family:'JetBrains Mono';font-size:.78rem;padding:6px 0;border-bottom:1px dashed var(--line)}
+  .stat:last-child{border:0}.stat b{color:var(--accent)}
+  .hint{font-size:.74rem;color:var(--mut);line-height:1.6}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand"><span class="o">∴</span>Insight <span class="mono" style="color:var(--mut);font-weight:400;font-size:.8rem">/ k-means</span></div>
+  <a class="back" href="index.html">← portfolio</a>
+</header>
+
+<div class="wrap">
+  <div class="intro">
+    <div class="eb">Machine Learning · Unsupervised</div>
+    <h1>Watch k-means find the clusters</h1>
+    <p>k-means groups data by repeatedly (1) assigning each point to its nearest centroid, then (2) moving each centroid to the mean of its points. Add your own points, then step through the algorithm or let it run.</p>
+  </div>
+
+  <div class="layout">
+    <div class="canvas-card"><canvas id="c" width="760" height="460"></canvas></div>
+    <div class="ctrls">
+      <div class="panel">
+        <h3>Parameters</h3>
+        <div class="krow"><label>Clusters (k)</label>
+          <div class="stepper"><button id="kdown">−</button><b id="kval">3</b><button id="kup">+</button></div></div>
+        <button class="btn primary" id="stepBtn">▸ Step once</button>
+        <button class="btn" id="runBtn">⟳ Run to convergence</button>
+        <button class="btn" id="seedBtn">✦ New random data</button>
+        <button class="btn" id="clearBtn">✕ Clear</button>
+      </div>
+      <div class="panel">
+        <h3>State</h3>
+        <div class="stat"><span>Points</span><b id="sPoints">0</b></div>
+        <div class="stat"><span>Iteration</span><b id="sIter">0</b></div>
+        <div class="stat"><span>Inertia</span><b id="sInertia">—</b></div>
+        <div class="stat"><span>Status</span><b id="sStatus">idle</b></div>
+      </div>
+      <div class="panel"><h3>Tip</h3>
+        <p class="hint">Click anywhere on the canvas to drop a point. Centroids are the large rings; each step recolors points by their nearest centroid.</p></div>
+    </div>
+  </div>
+</div>
+
+<script>
+const cv=document.getElementById('c'),ctx=cv.getContext('2d');
+const COLORS=['#34E1C4','#5BA8FF','#FF6BA8','#FFC857','#A98BFF','#5BE08A'];
+let W,H,dpr;
+function size(){dpr=Math.min(devicePixelRatio||1,2);W=cv.clientWidth;H=460;cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);}
+let K=3,points=[],centroids=[],iter=0,converged=false;
+
+function seedBlobs(){points=[];const blobs=K;for(let b=0;b<blobs;b++){const cx=80+Math.random()*(W-160),cy=60+Math.random()*(H-120);
+  const n=18+Math.floor(Math.random()*14);for(let i=0;i<n;i++)points.push({x:cx+(Math.random()-.5)*110,y:cy+(Math.random()-.5)*110,c:-1});}
+  initCentroids();render();}
+function initCentroids(){centroids=[];for(let i=0;i<K;i++){
+  const p=points.length?points[Math.floor(Math.random()*points.length)]:{x:W/2,y:H/2};
+  centroids.push({x:p.x+(Math.random()-.5)*40,y:p.y+(Math.random()-.5)*40,col:COLORS[i%COLORS.length]});}
+  iter=0;converged=false;points.forEach(p=>p.c=-1);updateStats('ready');}
+function assign(){let changed=false;points.forEach(p=>{let best=0,bd=1e9;
+  centroids.forEach((c,i)=>{const d=(p.x-c.x)**2+(p.y-c.y)**2;if(d<bd){bd=d;best=i;}});
+  if(p.c!==best){changed=true;p.c=best;}});return changed;}
+function move(){centroids.forEach((c,i)=>{const cl=points.filter(p=>p.c===i);
+  if(cl.length){c.x=cl.reduce((s,p)=>s+p.x,0)/cl.length;c.y=cl.reduce((s,p)=>s+p.y,0)/cl.length;}});}
+function inertia(){return Math.round(points.reduce((s,p)=>{const c=centroids[p.c]||centroids[0];return s+((p.x-c.x)**2+(p.y-c.y)**2);},0));}
+function step(){if(!points.length||converged)return;const changed=assign();move();iter++;
+  if(!changed){converged=true;updateStats('converged ✓');}else updateStats('running');render();}
+function run(){if(converged||!points.length)return;let guard=0;const tick=()=>{step();guard++;
+  if(!converged&&guard<60)setTimeout(tick,260);};tick();}
+
+function updateStats(status){document.getElementById('sPoints').textContent=points.length;
+  document.getElementById('sIter').textContent=iter;
+  document.getElementById('sInertia').textContent=points.length&&centroids.length?inertia().toLocaleString():'—';
+  document.getElementById('sStatus').textContent=status;}
+
+function render(){ctx.clearRect(0,0,W,H);
+  // connections to centroid
+  ctx.lineWidth=1;points.forEach(p=>{if(p.c>=0){const c=centroids[p.c];
+    ctx.strokeStyle=c.col+'22';ctx.beginPath();ctx.moveTo(p.x,p.y);ctx.lineTo(c.x,c.y);ctx.stroke();}});
+  // points
+  points.forEach(p=>{ctx.fillStyle=p.c>=0?centroids[p.c].col:'#5C6B7E';
+    ctx.beginPath();ctx.arc(p.x,p.y,4.5,0,7);ctx.fill();});
+  // centroids
+  centroids.forEach(c=>{ctx.strokeStyle=c.col;ctx.lineWidth=3;ctx.shadowColor=c.col;ctx.shadowBlur=12;
+    ctx.beginPath();ctx.arc(c.x,c.y,12,0,7);ctx.stroke();ctx.shadowBlur=0;
+    ctx.fillStyle=c.col;ctx.beginPath();ctx.arc(c.x,c.y,4,0,7);ctx.fill();
+    ctx.strokeStyle=c.col+'55';ctx.lineWidth=1;ctx.beginPath();ctx.arc(c.x,c.y,18,0,7);ctx.stroke();});
+}
+
+cv.addEventListener('click',e=>{const r=cv.getBoundingClientRect();
+  points.push({x:(e.clientX-r.left)*(W/r.width),y:(e.clientY-r.top)*(H/r.height),c:-1});
+  if(centroids.length===0)initCentroids();else updateStats('edited');render();});
+
+document.getElementById('kup').onclick=()=>{if(K<6){K++;document.getElementById('kval').textContent=K;initCentroids();render();}};
+document.getElementById('kdown').onclick=()=>{if(K>1){K--;document.getElementById('kval').textContent=K;initCentroids();render();}};
+document.getElementById('stepBtn').onclick=step;
+document.getElementById('runBtn').onclick=run;
+document.getElementById('seedBtn').onclick=()=>{size();seedBlobs();};
+document.getElementById('clearBtn').onclick=()=>{points=[];centroids=[];iter=0;converged=false;updateStats('idle');render();};
+
+addEventListener('resize',()=>{size();render();});
+size();seedBlobs();
+</script>
+</body>
+</html>

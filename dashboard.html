@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Port Analytics — Interactive Dashboard by Enmanuel Azuaje</title>
+<meta name="description" content="An interactive maritime logistics dashboard built in vanilla JavaScript & SVG. By Enmanuel Azuaje.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --abyss:#08161F;--depth:#0E2734;--panel:#123445;--panel2:#0C2230;
+    --current:#1B5267;--aqua:#3FE0C5;--beam:#62A8D6;--sand:#E9D7AC;
+    --foam:#EAF4F2;--mist:#88A8B2;--line:rgba(98,168,214,.16);
+    --good:#3FE0C5;--warn:#E9C46A;--bad:#E86F6F;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--abyss);color:var(--foam);font-family:'Inter',system-ui,sans-serif;-webkit-font-smoothing:antialiased;line-height:1.5}
+  ::selection{background:var(--aqua);color:var(--abyss)}
+  .mono{font-family:'JetBrains Mono',monospace}
+  a{color:var(--aqua);text-decoration:none}
+
+  .topbar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;
+    padding:20px 30px;border-bottom:1px solid var(--line);background:linear-gradient(180deg,var(--depth),var(--abyss))}
+  .title-blk{display:flex;align-items:center;gap:16px}
+  .logo{width:42px;height:42px;border-radius:11px;background:radial-gradient(circle at 30% 30%,var(--aqua),var(--current));position:relative;flex:none}
+  .logo::after{content:"";position:absolute;inset:13px;border:2px solid var(--abyss);border-radius:50%;border-top-color:transparent;animation:spin 4s linear infinite}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  .title-blk h1{font-family:'Space Grotesk';font-size:1.3rem;font-weight:700;letter-spacing:-.01em}
+  .title-blk .sub{font-family:'JetBrains Mono';font-size:.72rem;color:var(--mist);letter-spacing:.05em}
+  .topbar .back{font-family:'JetBrains Mono';font-size:.8rem;color:var(--mist);transition:color .2s}
+  .topbar .back:hover{color:var(--aqua)}
+
+  .controls{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:18px 30px;border-bottom:1px solid var(--line);background:var(--panel2)}
+  .seg{display:inline-flex;background:var(--depth);border:1px solid var(--line);border-radius:10px;padding:4px;gap:2px}
+  .seg button{font-family:'JetBrains Mono';font-size:.78rem;color:var(--mist);background:none;border:none;padding:7px 14px;border-radius:7px;cursor:pointer;transition:all .2s}
+  .seg button.active{background:var(--aqua);color:var(--abyss);font-weight:700}
+  .seg button:hover:not(.active){color:var(--foam)}
+  .ctrl-label{font-family:'JetBrains Mono';font-size:.7rem;color:var(--mist);letter-spacing:.12em;text-transform:uppercase;margin-right:2px}
+  .spacer{flex:1}
+  .badge{font-family:'JetBrains Mono';font-size:.68rem;color:var(--sand);border:1px solid var(--line);border-radius:999px;padding:5px 12px}
+
+  .grid{display:grid;gap:18px;padding:24px 30px;grid-template-columns:repeat(12,1fr);max-width:1500px;margin:0 auto}
+  .card{background:var(--depth);border:1px solid var(--line);border-radius:16px;padding:20px;position:relative;overflow:hidden}
+  .card h2{font-family:'Space Grotesk';font-size:.95rem;font-weight:600;margin-bottom:2px}
+  .card .desc{font-family:'JetBrains Mono';font-size:.68rem;color:var(--mist);margin-bottom:14px;letter-spacing:.03em}
+  .kpi{grid-column:span 3}
+  .kpi .val{font-family:'Space Grotesk';font-size:2.1rem;font-weight:700;letter-spacing:-.02em;line-height:1}
+  .kpi .lab{font-family:'JetBrains Mono';font-size:.7rem;color:var(--mist);text-transform:uppercase;letter-spacing:.1em;margin-bottom:12px}
+  .kpi .delta{font-family:'JetBrains Mono';font-size:.78rem;margin-top:10px;display:inline-flex;gap:5px;align-items:center}
+  .delta.up{color:var(--good)}.delta.down{color:var(--bad)}
+  .kpi .spark{position:absolute;right:14px;bottom:14px;opacity:.5}
+  .col-8{grid-column:span 8}.col-4{grid-column:span 4}.col-6{grid-column:span 6}.col-12{grid-column:span 12}
+
+  .legend{display:flex;gap:16px;flex-wrap:wrap;font-family:'JetBrains Mono';font-size:.72rem;color:var(--mist);margin-top:12px}
+  .legend span{display:inline-flex;align-items:center;gap:6px}
+  .legend i{width:10px;height:10px;border-radius:3px;display:inline-block}
+
+  svg text{font-family:'JetBrains Mono',monospace;fill:var(--mist)}
+  .axis-line{stroke:var(--line)}
+  .bar-rect{cursor:pointer;transition:opacity .2s}
+  .bar-rect:hover{opacity:.78}
+
+  table{width:100%;border-collapse:collapse;font-size:.84rem}
+  th,td{text-align:left;padding:11px 12px;border-bottom:1px solid var(--line)}
+  th{font-family:'JetBrains Mono';font-size:.7rem;text-transform:uppercase;letter-spacing:.08em;color:var(--mist);cursor:pointer;user-select:none;white-space:nowrap}
+  th:hover{color:var(--aqua)}
+  th .arr{opacity:.5;font-size:.7em}
+  td.num{font-family:'JetBrains Mono';text-align:right}
+  tbody tr{transition:background .15s}
+  tbody tr:hover{background:var(--panel2)}
+  .pill{font-family:'JetBrains Mono';font-size:.7rem;padding:3px 9px;border-radius:999px}
+  .pill.on{background:rgba(63,224,197,.14);color:var(--good)}
+  .pill.mid{background:rgba(233,196,106,.14);color:var(--warn)}
+  .pill.low{background:rgba(232,111,111,.14);color:var(--bad)}
+
+  .tooltip{position:fixed;pointer-events:none;background:var(--panel);border:1px solid var(--current);border-radius:8px;padding:8px 11px;font-family:'JetBrains Mono';font-size:.74rem;color:var(--foam);opacity:0;transition:opacity .12s;z-index:99;white-space:nowrap}
+  .note{padding:6px 30px 30px;font-family:'JetBrains Mono';font-size:.7rem;color:var(--mist);max-width:1500px;margin:0 auto}
+
+  @media(max-width:1000px){.kpi{grid-column:span 6}.col-8,.col-4,.col-6{grid-column:span 12}}
+  @media(max-width:560px){.kpi{grid-column:span 12}.grid{padding:16px}.controls{padding:14px 16px}.topbar{padding:16px}}
+  @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="title-blk">
+    <div class="logo"></div>
+    <div>
+      <h1>Port of Barranquilla — Operations</h1>
+      <div class="sub">MARITIME LOGISTICS · LIVE ANALYTICS DEMO</div>
+    </div>
+  </div>
+  <a class="back" href="index.html">← back to portfolio</a>
+</div>
+
+<div class="controls">
+  <span class="ctrl-label">Period</span>
+  <div class="seg" id="periodSeg">
+    <button data-p="6">6M</button>
+    <button data-p="12" class="active">12M</button>
+    <button data-p="24">24M</button>
+  </div>
+  <span class="ctrl-label" style="margin-left:10px">Cargo</span>
+  <div class="seg" id="cargoSeg">
+    <button data-c="all" class="active">All</button>
+    <button data-c="Containers">Containers</button>
+    <button data-c="Bulk">Bulk</button>
+    <button data-c="Liquid">Liquid</button>
+  </div>
+  <div class="spacer"></div>
+  <span class="badge">⬡ sample data · regenerates on reload</span>
+</div>
+
+<div class="grid" id="grid">
+  <!-- KPI cards -->
+  <div class="card kpi"><div class="lab">Total Throughput</div><div class="val" id="k1">—</div><div class="delta" id="d1"></div><svg class="spark" id="s1" width="74" height="34"></svg></div>
+  <div class="card kpi"><div class="lab">Vessels Handled</div><div class="val" id="k2">—</div><div class="delta" id="d2"></div><svg class="spark" id="s2" width="74" height="34"></svg></div>
+  <div class="card kpi"><div class="lab">On-Time Berthing</div><div class="val" id="k3">—</div><div class="delta" id="d3"></div><svg class="spark" id="s3" width="74" height="34"></svg></div>
+  <div class="card kpi"><div class="lab">Avg. Dwell Time</div><div class="val" id="k4">—</div><div class="delta" id="d4"></div><svg class="spark" id="s4" width="74" height="34"></svg></div>
+
+  <!-- main trend -->
+  <div class="card col-8">
+    <h2>Throughput trend</h2>
+    <div class="desc">Tons handled per month (000s)</div>
+    <svg id="line" viewBox="0 0 760 300" preserveAspectRatio="none" style="width:100%;height:300px"></svg>
+    <div class="legend"><span><i style="background:var(--aqua)"></i>Throughput</span><span><i style="background:var(--beam)"></i>Capacity</span></div>
+  </div>
+
+  <!-- donut -->
+  <div class="card col-4">
+    <h2>Cargo mix</h2>
+    <div class="desc">Share of total volume</div>
+    <svg id="donut" viewBox="0 0 240 240" style="width:100%;height:240px"></svg>
+    <div class="legend" id="donutLeg"></div>
+  </div>
+
+  <!-- bar -->
+  <div class="card col-6">
+    <h2>Volume by terminal</h2>
+    <div class="desc">Tons handled (000s) · click a bar to highlight</div>
+    <svg id="bar" viewBox="0 0 520 280" style="width:100%;height:280px"></svg>
+  </div>
+
+  <!-- radial / efficiency -->
+  <div class="card col-6">
+    <h2>Berth utilization</h2>
+    <div class="desc">% of available berth-hours used</div>
+    <svg id="gauge" viewBox="0 0 520 280" style="width:100%;height:280px"></svg>
+  </div>
+
+  <!-- table -->
+  <div class="card col-12">
+    <h2>Vessel calls</h2>
+    <div class="desc">Most recent port calls · click a column header to sort</div>
+    <div style="overflow-x:auto">
+      <table id="tbl">
+        <thead><tr>
+          <th data-k="vessel">Vessel <span class="arr"></span></th>
+          <th data-k="flag">Flag <span class="arr"></span></th>
+          <th data-k="cargo">Cargo <span class="arr"></span></th>
+          <th data-k="tons" class="num">Tons <span class="arr"></span></th>
+          <th data-k="dwell" class="num">Dwell (h) <span class="arr"></span></th>
+          <th data-k="status">Status <span class="arr"></span></th>
+        </tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </div>
+</div>
+<div class="note">Built from scratch with vanilla JavaScript & SVG — no chart library, no framework. Data is synthetic and for demonstration only. © Enmanuel Azuaje 2026.</div>
+<div class="tooltip" id="tip"></div>
+
+<script>
+/* ============ synthetic but believable data ============ */
+const rnd=(a,b)=>a+Math.random()*(b-a);
+const pick=a=>a[Math.floor(Math.random()*a.length)];
+const MONTHS=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const CARGOS=['Containers','Bulk','Liquid'];
+const TERMINALS=['North Quay','South Quay','Bulk Pier','Liquid Jetty','Container Hub'];
+const FLAGS=['🇵🇦 PAN','🇱🇷 LBR','🇲🇭 MHL','🇸🇬 SGP','🇨🇴 COL','🇬🇷 GRC','🇮🇹 ITA'];
+const VPRE=['MV','MSC','Maersk','CMA','Hapag','MT','Star'];
+const VNAME=['Caribe','Magdalena','Atlántico','Bolívar','Sirena','Orinoco','Tramontana','Andes','Galeón','Corriente'];
+
+let RAW=null;
+function genData(){
+  const months=[];const now=new Date();
+  for(let i=23;i>=0;i--){
+    const d=new Date(now.getFullYear(),now.getMonth()-i,1);
+    const base=320+Math.sin(i/3)*55+(23-i)*4+rnd(-25,25);
+    const mix={Containers:rnd(.42,.52),Bulk:rnd(.28,.36),Liquid:0};
+    mix.Liquid=1-mix.Containers-mix.Bulk;
+    months.push({
+      label:MONTHS[d.getMonth()]+" '"+String(d.getFullYear()).slice(2),
+      throughput:Math.round(base),
+      capacity:Math.round(base*rnd(1.12,1.3)),
+      vessels:Math.round(base/7+rnd(-3,3)),
+      ontime:Math.round(rnd(78,95)),
+      dwell:+(rnd(28,46)).toFixed(1),
+      mix
+    });
+  }
+  const terminals=TERMINALS.map(t=>({name:t,tons:Math.round(rnd(380,1150)),util:Math.round(rnd(58,93))}));
+  const calls=[];
+  for(let i=0;i<24;i++){
+    const tons=Math.round(rnd(8,72))*1000;const dwell=+(rnd(18,58)).toFixed(1);
+    const st=dwell<30?'on':dwell<44?'mid':'low';
+    calls.push({vessel:pick(VPRE)+' '+pick(VNAME),flag:pick(FLAGS),cargo:pick(CARGOS),tons,dwell,status:st});
+  }
+  return {months,terminals,calls};
+}
+
+/* ============ state ============ */
+let period=12, cargo='all', sortKey='tons', sortDir=-1, barSel=-1;
+const tip=document.getElementById('tip');
+function showTip(e,html){tip.innerHTML=html;tip.style.opacity=1;tip.style.left=(e.clientX+14)+'px';tip.style.top=(e.clientY-10)+'px';}
+function hideTip(){tip.style.opacity=0;}
+
+function activeMonths(){return RAW.months.slice(-period);}
+function cargoFactor(m){return cargo==='all'?1:(m.mix[cargo]||0);}
+
+/* ============ KPIs ============ */
+function fmt(n){return n>=1000?(n/1000).toFixed(1)+'M':Math.round(n)+'k';}
+function renderKPIs(){
+  const ms=activeMonths();
+  const tp=ms.reduce((s,m)=>s+m.throughput*cargoFactor(m),0);
+  const half=Math.floor(ms.length/2);
+  const prevTp=ms.slice(0,half).reduce((s,m)=>s+m.throughput*cargoFactor(m),0)/Math.max(half,1);
+  const lastTp=ms.slice(half).reduce((s,m)=>s+m.throughput*cargoFactor(m),0)/Math.max(ms.length-half,1);
+  const tpDelta=((lastTp-prevTp)/prevTp*100);
+  const ves=Math.round(ms.reduce((s,m)=>s+m.vessels*cargoFactor(m),0));
+  const ot=Math.round(ms.reduce((s,m)=>s+m.ontime,0)/ms.length);
+  const dw=(ms.reduce((s,m)=>s+m.dwell,0)/ms.length).toFixed(1);
+  set('k1',(tp/1000).toFixed(2)+'M t'); set('k2',ves.toLocaleString());
+  set('k3',ot+'%'); set('k4',dw+' h');
+  delta('d1',tpDelta); delta('d2',rnd(2,9)); delta('d3',rnd(-3,5)); delta('d4',-rnd(1,7));
+  spark('s1',ms.map(m=>m.throughput*cargoFactor(m)));
+  spark('s2',ms.map(m=>m.vessels));
+  spark('s3',ms.map(m=>m.ontime));
+  spark('s4',ms.map(m=>m.dwell));
+}
+function set(id,v){document.getElementById(id).textContent=v;}
+function delta(id,v){const el=document.getElementById(id);const up=v>=0;el.className='delta '+(up?'up':'down');
+  el.innerHTML=(up?'▲':'▼')+' '+Math.abs(v).toFixed(1)+'% vs prior';}
+function spark(id,arr){const s=document.getElementById(id);const w=74,h=34,mn=Math.min(...arr),mx=Math.max(...arr);
+  const pts=arr.map((v,i)=>[i/(arr.length-1)*w,h-2-((v-mn)/((mx-mn)||1))*(h-4)]);
+  s.innerHTML=`<polyline fill="none" stroke="var(--aqua)" stroke-width="1.6" points="${pts.map(p=>p.join(',')).join(' ')}"/>`;}
+
+/* ============ line/area chart ============ */
+function renderLine(){
+  const ms=activeMonths(),svg=document.getElementById('line');
+  const W=760,H=300,pl=42,pr=14,pt=14,pb=34;
+  const data=ms.map(m=>m.throughput*cargoFactor(m));
+  const cap=ms.map(m=>m.capacity*cargoFactor(m));
+  const mx=Math.max(...cap)*1.05,mn=0;
+  const X=i=>pl+i/(ms.length-1)*(W-pl-pr);
+  const Y=v=>pt+(1-(v-mn)/(mx-mn))*(H-pt-pb);
+  let g='';
+  for(let i=0;i<=4;i++){const yv=mx*i/4,y=Y(yv);
+    g+=`<line class="axis-line" x1="${pl}" y1="${y}" x2="${W-pr}" y2="${y}"/>`+
+       `<text x="${pl-8}" y="${y+4}" text-anchor="end" font-size="10">${Math.round(yv)}</text>`;}
+  const step=Math.ceil(ms.length/12);
+  ms.forEach((m,i)=>{if(i%step===0||i===ms.length-1){
+    const anc=i===0?'start':(i>=ms.length-2?'end':'middle');
+    g+=`<text x="${X(i)}" y="${H-12}" text-anchor="${anc}" font-size="9.5">${m.label}</text>`;}});
+  const areaPts=data.map((v,i)=>`${X(i)},${Y(v)}`).join(' ');
+  const area=`${pl},${Y(0)} ${areaPts} ${X(ms.length-1)},${Y(0)}`;
+  const capLine=cap.map((v,i)=>`${X(i)},${Y(v)}`).join(' ');
+  const dataLine=data.map((v,i)=>`${X(i)},${Y(v)}`).join(' ');
+  let dots='';
+  data.forEach((v,i)=>{dots+=`<circle cx="${X(i)}" cy="${Y(v)}" r="9" fill="transparent"
+     onmousemove="showTip(event,'${ms[i].label}<br><b style=color:var(--aqua)>${Math.round(v)}k t</b>')" onmouseleave="hideTip()"/>
+     <circle cx="${X(i)}" cy="${Y(v)}" r="2.6" fill="var(--aqua)"/>`;});
+  svg.innerHTML=`<defs><linearGradient id="ag" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="var(--aqua)" stop-opacity=".34"/><stop offset="1" stop-color="var(--aqua)" stop-opacity="0"/></linearGradient></defs>
+    ${g}<polygon points="${area}" fill="url(#ag)"/>
+    <polyline points="${capLine}" fill="none" stroke="var(--beam)" stroke-width="1.6" stroke-dasharray="5 4" opacity=".75"/>
+    <polyline points="${dataLine}" fill="none" stroke="var(--aqua)" stroke-width="2.6" style="stroke-dasharray:2000;stroke-dashoffset:2000;animation:draw 1.4s ease forwards"/>
+    ${dots}`;
+}
+
+/* ============ donut ============ */
+function renderDonut(){
+  const ms=activeMonths();const tot={Containers:0,Bulk:0,Liquid:0};
+  ms.forEach(m=>CARGOS.forEach(c=>tot[c]+=m.throughput*m.mix[c]));
+  const sum=tot.Containers+tot.Bulk+tot.Liquid;
+  const colors={Containers:'var(--aqua)',Bulk:'var(--beam)',Liquid:'var(--sand)'};
+  const cx=120,cy=120,r=78,rin=50;let a0=-Math.PI/2,seg='';
+  CARGOS.forEach(c=>{const frac=tot[c]/sum,a1=a0+frac*Math.PI*2;
+    const x0=cx+Math.cos(a0)*r,y0=cy+Math.sin(a0)*r,x1=cx+Math.cos(a1)*r,y1=cy+Math.sin(a1)*r;
+    const xi1=cx+Math.cos(a1)*rin,yi1=cy+Math.sin(a1)*rin,xi0=cx+Math.cos(a0)*rin,yi0=cy+Math.sin(a0)*rin;
+    const large=frac>.5?1:0;
+    seg+=`<path d="M${x0},${y0} A${r},${r} 0 ${large} 1 ${x1},${y1} L${xi1},${yi1} A${rin},${rin} 0 ${large} 0 ${xi0},${yi0} Z"
+      fill="${colors[c]}" opacity="${cargo==='all'||cargo===c?1:.25}"
+      onmousemove="showTip(event,'${c}<br><b>${(frac*100).toFixed(1)}%</b>')" onmouseleave="hideTip()"
+      style="transition:opacity .3s;cursor:pointer"/>`;a0=a1;});
+  document.getElementById('donut').innerHTML=seg+
+    `<text x="120" y="115" text-anchor="middle" font-size="13" fill="var(--foam)" font-family="'Space Grotesk'">${(sum/1000).toFixed(1)}M</text>
+     <text x="120" y="134" text-anchor="middle" font-size="9">total tons</text>`;
+  document.getElementById('donutLeg').innerHTML=CARGOS.map(c=>`<span><i style="background:${colors[c]}"></i>${c}</span>`).join('');
+}
+
+/* ============ bar chart ============ */
+function renderBar(){
+  const svg=document.getElementById('bar'),W=520,H=280,pl=40,pr=12,pt=14,pb=44;
+  const ts=RAW.terminals,mx=Math.max(...ts.map(t=>t.tons))*1.1;
+  const bw=(W-pl-pr)/ts.length*.6,gap=(W-pl-pr)/ts.length;
+  const Y=v=>pt+(1-v/mx)*(H-pt-pb);let g='';
+  for(let i=0;i<=4;i++){const yv=mx*i/4,y=Y(yv);
+    g+=`<line class="axis-line" x1="${pl}" y1="${y}" x2="${W-pr}" y2="${y}"/><text x="${pl-7}" y="${y+4}" text-anchor="end" font-size="9.5">${Math.round(yv)}</text>`;}
+  ts.forEach((t,i)=>{const x=pl+i*gap+(gap-bw)/2,y=Y(t.tons),h=H-pb-y;
+    const on=barSel===-1||barSel===i;
+    g+=`<rect class="bar-rect" x="${x}" y="${y}" width="${bw}" height="${h}" rx="5"
+        fill="${on?'var(--aqua)':'var(--current)'}" opacity="${on?1:.5}"
+        onclick="barSel=barSel===${i}?-1:${i};renderBar();"
+        onmousemove="showTip(event,'${t.name}<br><b>${t.tons}k t</b> · ${t.util}% util')" onmouseleave="hideTip()"/>`;
+    g+=`<text x="${x+bw/2}" y="${H-26}" text-anchor="middle" font-size="9" transform="rotate(0 ${x+bw/2} ${H-26})">${t.name.split(' ')[0]}</text>`;
+    g+=`<text x="${x+bw/2}" y="${H-14}" text-anchor="middle" font-size="8.5">${t.name.split(' ')[1]||''}</text>`;});
+  svg.innerHTML=g;
+}
+
+/* ============ utilization gauge (radial bars) ============ */
+function renderGauge(){
+  const svg=document.getElementById('gauge'),cx=300,cy=235,W=520;let g='';
+  const ts=RAW.terminals;const maxR=160,minR=66,step=(maxR-minR)/ts.length;
+  ts.forEach((t,i)=>{const r=maxR-i*step;const frac=t.util/100;const a1=-Math.PI+frac*Math.PI;
+    const bg=`M${cx-r},${cy} A${r},${r} 0 0 1 ${cx+r},${cy}`;
+    const x1=cx+Math.cos(a1)*r,y1=cy+Math.sin(a1)*r;const large=frac>.5?1:0;
+    const fg=`M${cx-r},${cy} A${r},${r} 0 ${large} 1 ${x1},${y1}`;
+    const col=t.util>80?'var(--good)':t.util>68?'var(--warn)':'var(--bad)';
+    g+=`<path d="${bg}" fill="none" stroke="var(--panel)" stroke-width="9" stroke-linecap="round"/>
+        <path d="${fg}" fill="none" stroke="${col}" stroke-width="9" stroke-linecap="round"
+          onmousemove="showTip(event,'${t.name}<br><b>${t.util}%</b> utilization')" onmouseleave="hideTip()"/>`;
+    // clean stacked legend on the left
+    const ly=70+i*22;
+    g+=`<rect x="12" y="${ly-9}" width="9" height="9" rx="2" fill="${col}"/>
+        <text x="26" y="${ly}" font-size="9.5" text-anchor="start">${t.name}</text>
+        <text x="150" y="${ly}" font-size="9.5" text-anchor="end" fill="var(--foam)">${t.util}%</text>`;});
+  g+=`<text x="${cx}" y="${cy-14}" text-anchor="middle" font-size="14" fill="var(--foam)" font-family="'Space Grotesk'">${Math.round(ts.reduce((s,t)=>s+t.util,0)/ts.length)}%</text>
+      <text x="${cx}" y="${cy+2}" text-anchor="middle" font-size="9">avg utilization</text>`;
+  svg.innerHTML=g;
+}
+
+/* ============ table ============ */
+function renderTable(){
+  const tb=document.querySelector('#tbl tbody');
+  let rows=RAW.calls.filter(c=>cargo==='all'||c.cargo===cargo);
+  rows.sort((a,b)=>{const x=a[sortKey],y=b[sortKey];
+    return (typeof x==='number'?x-y:String(x).localeCompare(String(y)))*sortDir;});
+  const stMap={on:['on','On time'],mid:['mid','Delayed'],low:['low','Critical']};
+  tb.innerHTML=rows.map(r=>`<tr>
+    <td>${r.vessel}</td><td class="mono">${r.flag}</td><td>${r.cargo}</td>
+    <td class="num">${r.tons.toLocaleString()}</td><td class="num">${r.dwell}</td>
+    <td><span class="pill ${stMap[r.status][0]}">${stMap[r.status][1]}</span></td></tr>`).join('');
+  document.querySelectorAll('#tbl th').forEach(th=>{const a=th.querySelector('.arr');
+    a.textContent=th.dataset.k===sortKey?(sortDir>0?'▲':'▼'):'';});
+}
+document.querySelectorAll('#tbl th').forEach(th=>th.onclick=()=>{
+  const k=th.dataset.k;if(sortKey===k)sortDir*=-1;else{sortKey=k;sortDir=-1;}renderTable();});
+
+/* ============ controls ============ */
+document.querySelectorAll('#periodSeg button').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('#periodSeg button').forEach(x=>x.classList.remove('active'));
+  b.classList.add('active');period=+b.dataset.p;renderAll();});
+document.querySelectorAll('#cargoSeg button').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('#cargoSeg button').forEach(x=>x.classList.remove('active'));
+  b.classList.add('active');cargo=b.dataset.c;renderAll();});
+
+function renderAll(){renderKPIs();renderLine();renderDonut();renderBar();renderGauge();renderTable();}
+RAW=genData();renderAll();
+
+/* draw animation keyframe injected */
+const st=document.createElement('style');st.textContent='@keyframes draw{to{stroke-dashoffset:0}}';document.head.appendChild(st);
+</script>
+</body>
+</html>

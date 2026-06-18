@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NEON BREAK — Arcade Game by Enmanuel Azuaje</title>
+<meta name="description" content="A playable neon breakout game built in vanilla canvas. By Enmanuel Azuaje.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#070512;--ink:#EDE9FF;--mut:#8A82B8;--p1:#FF2D95;--p2:#2DE2FF;--p3:#B14CFF;--p4:#39FF88;--p5:#FFD23F}
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{height:100%;background:radial-gradient(circle at 50% 0%,#150A2E,var(--bg));color:var(--ink);font-family:'JetBrains Mono',monospace;overflow:hidden}
+  .pixel{font-family:'Press Start 2P',monospace}
+  a{color:inherit;text-decoration:none}
+  .stage{position:relative;height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px}
+  .back{position:fixed;top:22px;right:24px;font-size:.74rem;color:var(--mut);z-index:10}.back:hover{color:var(--p2)}
+  .hud{display:flex;gap:30px;align-items:center;font-size:.72rem;letter-spacing:.05em}
+  .hud .pixel{font-size:.62rem}
+  .hud b{color:var(--p2)}.hud .lives b{color:var(--p1)}
+  .frame{position:relative;border:1px solid rgba(141,130,255,.3);border-radius:10px;box-shadow:0 0 50px -10px rgba(177,76,255,.4);overflow:hidden}
+  canvas{display:block;background:rgba(7,5,18,.6)}
+  .overlay{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;
+    background:rgba(7,5,18,.82);backdrop-filter:blur(3px);text-align:center;padding:20px}
+  .overlay.hidden{display:none}
+  .overlay h1{font-size:1.1rem;color:var(--p1);text-shadow:0 0 16px var(--p1);line-height:1.6}
+  .overlay h2{font-size:.85rem;color:var(--p2)}
+  .overlay p{font-size:.66rem;color:var(--mut);max-width:40ch;line-height:1.9}
+  .play{font-family:'Press Start 2P';font-size:.7rem;padding:14px 22px;border:none;border-radius:8px;cursor:pointer;
+    background:linear-gradient(135deg,var(--p1),var(--p3));color:#fff;text-shadow:0 0 8px rgba(255,45,149,.8);transition:transform .15s}
+  .play:hover{transform:scale(1.05)}
+  .hint{font-size:.62rem;color:var(--mut);letter-spacing:.08em}
+</style>
+</head>
+<body>
+<a class="back" href="index.html">← portfolio</a>
+<div class="stage">
+  <div class="hud">
+    <span class="pixel">NEON BREAK</span>
+    <span>SCORE <b id="score">0</b></span>
+    <span>LEVEL <b id="level">1</b></span>
+    <span class="lives">LIVES <b id="lives">3</b></span>
+  </div>
+  <div class="frame">
+    <canvas id="game" width="560" height="420"></canvas>
+    <div class="overlay" id="overlay">
+      <h1 class="pixel">NEON BREAK</h1>
+      <p>Clear every brick. Move the paddle with your <b style="color:var(--p2)">mouse</b> or <b style="color:var(--p2)">← →</b> keys. Don't let the ball fall.</p>
+      <button class="play" id="playBtn">▶ PLAY</button>
+    </div>
+  </div>
+  <div class="hint">mouse / arrow keys to move · space to launch</div>
+</div>
+
+<script>
+const cv=document.getElementById('game'),ctx=cv.getContext('2d');
+const W=cv.width,H=cv.height;
+const COLORS=['#FF2D95','#FFD23F','#39FF88','#2DE2FF','#B14CFF'];
+let paddle,ball,bricks,score,lives,level,running,launched,keys={};
+const S=()=>document.getElementById('score'),L=()=>document.getElementById('lives'),LV=()=>document.getElementById('level');
+
+function makeBricks(lv){
+  const rows=3+Math.min(lv,4),cols=9,bw=W/cols,bh=20,top=44,pad=4;
+  const arr=[];
+  for(let r=0;r<rows;r++)for(let c=0;c<cols;c++)
+    arr.push({x:c*bw+pad/2,y:top+r*(bh+pad),w:bw-pad,h:bh,c:COLORS[r%COLORS.length],alive:true});
+  return arr;
+}
+function reset(full){
+  if(full){score=0;lives=3;level=1;}
+  paddle={x:W/2-46,y:H-26,w:92,h:11,sp:7};
+  ball={x:W/2,y:H-40,r:7,vx:0,vy:0,sp:4.4+level*0.3};
+  bricks=makeBricks(level);launched=false;
+  S().textContent=score;L().textContent=lives;LV().textContent=level;
+}
+function launch(){if(launched)return;launched=true;ball.vx=(Math.random()<.5?-1:1)*ball.sp*.7;ball.vy=-ball.sp;}
+
+function update(){
+  if(keys['ArrowLeft']||keys['a'])paddle.x-=paddle.sp;
+  if(keys['ArrowRight']||keys['d'])paddle.x+=paddle.sp;
+  paddle.x=Math.max(0,Math.min(W-paddle.w,paddle.x));
+  if(!launched){ball.x=paddle.x+paddle.w/2;ball.y=paddle.y-ball.r-1;return;}
+  ball.x+=ball.vx;ball.y+=ball.vy;
+  if(ball.x<ball.r||ball.x>W-ball.r)ball.vx*=-1;
+  if(ball.y<ball.r)ball.vy*=-1;
+  // paddle collision
+  if(ball.y+ball.r>=paddle.y&&ball.y<paddle.y+paddle.h&&ball.x>paddle.x&&ball.x<paddle.x+paddle.w&&ball.vy>0){
+    const hit=(ball.x-(paddle.x+paddle.w/2))/(paddle.w/2);
+    const ang=hit*1.05;const sp=Math.hypot(ball.vx,ball.vy);
+    ball.vx=sp*Math.sin(ang);ball.vy=-Math.abs(sp*Math.cos(ang));
+  }
+  // brick collision
+  for(const b of bricks){if(!b.alive)continue;
+    if(ball.x>b.x&&ball.x<b.x+b.w&&ball.y-ball.r<b.y+b.h&&ball.y+ball.r>b.y){
+      b.alive=false;score+=10;S().textContent=score;
+      // bounce direction by overlap
+      const overlapX=Math.min(ball.x-b.x,b.x+b.w-ball.x);
+      const overlapY=Math.min(ball.y-b.y,b.y+b.h-ball.y);
+      if(overlapX<overlapY)ball.vx*=-1;else ball.vy*=-1;
+      spawnBurst(ball.x,ball.y,b.c);break;
+    }}
+  // lose ball
+  if(ball.y>H+20){lives--;L().textContent=lives;
+    if(lives<=0){return gameOver();}
+    launched=false;ball.x=paddle.x+paddle.w/2;ball.y=paddle.y-ball.r-1;ball.vx=ball.vy=0;}
+  // win level
+  if(bricks.every(b=>!b.alive)){level++;reset(false);showMsg('LEVEL '+level,'Cleared! Get ready…',true);}
+}
+
+/* particles */
+let parts=[];
+function spawnBurst(x,y,c){for(let i=0;i<8;i++)parts.push({x,y,vx:(Math.random()-.5)*4,vy:(Math.random()-.5)*4,life:1,c});}
+function drawParts(){parts=parts.filter(p=>p.life>0);parts.forEach(p=>{p.x+=p.vx;p.y+=p.vy;p.life-=.04;
+  ctx.globalAlpha=p.life;ctx.fillStyle=p.c;ctx.fillRect(p.x,p.y,3,3);ctx.globalAlpha=1;});}
+
+function draw(){
+  ctx.clearRect(0,0,W,H);
+  // bricks
+  bricks.forEach(b=>{if(!b.alive)return;ctx.fillStyle=b.c;ctx.shadowColor=b.c;ctx.shadowBlur=10;
+    roundRect(b.x,b.y,b.w,b.h,4);ctx.fill();ctx.shadowBlur=0;});
+  drawParts();
+  // paddle
+  ctx.fillStyle='#2DE2FF';ctx.shadowColor='#2DE2FF';ctx.shadowBlur=14;roundRect(paddle.x,paddle.y,paddle.w,paddle.h,6);ctx.fill();ctx.shadowBlur=0;
+  // ball
+  ctx.fillStyle='#FFF';ctx.shadowColor='#FF2D95';ctx.shadowBlur=16;ctx.beginPath();ctx.arc(ball.x,ball.y,ball.r,0,7);ctx.fill();ctx.shadowBlur=0;
+}
+function roundRect(x,y,w,h,r){ctx.beginPath();ctx.moveTo(x+r,y);ctx.arcTo(x+w,y,x+w,y+h,r);ctx.arcTo(x+w,y+h,x,y+h,r);ctx.arcTo(x,y+h,x,y,r);ctx.arcTo(x,y,x+w,y,r);ctx.closePath();}
+
+function loop(){if(running){update();draw();requestAnimationFrame(loop);}}
+function start(){reset(true);running=true;document.getElementById('overlay').classList.add('hidden');loop();}
+function gameOver(){running=false;showMsg('GAME OVER','Score: '+score+' · nice run.',false);}
+function showMsg(title,sub,auto){
+  const ov=document.getElementById('overlay');
+  ov.innerHTML=`<h1 class="pixel">${title}</h1><p>${sub}</p>`+(auto?'':`<button class="play" id="playBtn">▶ PLAY AGAIN</button>`);
+  ov.classList.remove('hidden');
+  if(auto){running=true;setTimeout(()=>{ov.classList.add('hidden');loop();},1100);}
+  else document.getElementById('playBtn').onclick=start;
+}
+document.getElementById('playBtn').onclick=start;
+
+/* controls */
+addEventListener('keydown',e=>{keys[e.key]=true;if(e.key===' '){e.preventDefault();launch();}});
+addEventListener('keyup',e=>keys[e.key]=false);
+cv.addEventListener('mousemove',e=>{const r=cv.getBoundingClientRect();const x=(e.clientX-r.left)*(W/r.width);
+  if(paddle)paddle.x=Math.max(0,Math.min(W-paddle.w,x-paddle.w/2));});
+cv.addEventListener('click',launch);
+cv.addEventListener('touchmove',e=>{const r=cv.getBoundingClientRect();const x=(e.touches[0].clientX-r.left)*(W/r.width);
+  if(paddle)paddle.x=Math.max(0,Math.min(W-paddle.w,x-paddle.w/2));launch();},{passive:true});
+</script>
+</body>
+</html>

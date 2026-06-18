@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>QUERIO — In-Browser SQL Console by Enmanuel Azuaje</title>
+<meta name="description" content="A working SQL console with a sample schema, running entirely in the browser. By Enmanuel Azuaje.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#0B0E14;--card:#121722;--card2:#0E1320;--line:#1F2735;--ink:#E6ECF5;--mut:#7C89A0;
+    --sql:#7AE7C7;--key:#C792EA;--num:#F78C6C;--str:#ECC48D;--accent:#5CC7FF}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--bg);color:var(--ink);font-family:'Inter',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  .mono{font-family:'JetBrains Mono',monospace}
+  a{color:inherit;text-decoration:none}
+  ::selection{background:var(--accent);color:#04121a}
+  header{display:flex;align-items:center;justify-content:space-between;padding:16px 26px;border-bottom:1px solid var(--line);background:var(--card2)}
+  .brand{display:flex;align-items:center;gap:12px;font-family:'Space Grotesk';font-weight:700;font-size:1.2rem;letter-spacing:.02em}
+  .brand .db{width:34px;height:34px;border-radius:9px;background:linear-gradient(135deg,var(--sql),var(--accent));display:grid;place-items:center;color:#04121a;font-weight:700}
+  .back{font-size:.78rem;color:var(--mut)}.back:hover{color:var(--sql)}
+  .layout{display:grid;grid-template-columns:280px 1fr;gap:0;height:calc(100vh - 67px)}
+  @media(max-width:860px){.layout{grid-template-columns:1fr;height:auto}}
+
+  .sidebar{border-right:1px solid var(--line);padding:20px;overflow-y:auto;background:var(--card2)}
+  .sidebar h3{font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--mut);margin:0 0 12px;font-family:'JetBrains Mono'}
+  .table-card{background:var(--card);border:1px solid var(--line);border-radius:11px;padding:12px;margin-bottom:12px}
+  .table-card .tname{font-family:'JetBrains Mono';font-weight:700;color:var(--sql);font-size:.86rem;display:flex;align-items:center;gap:7px;margin-bottom:8px}
+  .table-card .tname::before{content:"▦";opacity:.6}
+  .col{display:flex;justify-content:space-between;font-family:'JetBrains Mono';font-size:.74rem;padding:3px 0;color:var(--ink)}
+  .col .ty{color:var(--mut)}
+  .col.pk .cn::after{content:" 🔑";font-size:.7em}
+  .col.fk .cn::after{content:" ↗";color:var(--accent)}
+  .examples h3{margin-top:18px}
+  .ex-q{font-family:'JetBrains Mono';font-size:.72rem;color:var(--mut);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin-bottom:7px;cursor:pointer;transition:all .15s;line-height:1.4}
+  .ex-q:hover{border-color:var(--sql);color:var(--ink)}
+
+  .editor{display:flex;flex-direction:column;min-height:0}
+  .ed-top{padding:16px 22px;border-bottom:1px solid var(--line)}
+  .ed-label{font-family:'JetBrains Mono';font-size:.7rem;color:var(--mut);letter-spacing:.1em;text-transform:uppercase;margin-bottom:8px}
+  textarea{width:100%;height:96px;resize:vertical;background:var(--card2);border:1px solid var(--line);border-radius:10px;
+    color:var(--ink);font-family:'JetBrains Mono';font-size:.92rem;padding:12px;line-height:1.6;outline:none}
+  textarea:focus{border-color:var(--accent)}
+  .runbar{display:flex;align-items:center;gap:12px;margin-top:12px}
+  .run{font-family:'JetBrains Mono';font-weight:700;font-size:.82rem;letter-spacing:.04em;padding:10px 20px;border-radius:9px;
+    background:linear-gradient(135deg,var(--sql),var(--accent));color:#04121a;border:none;cursor:pointer;transition:transform .15s}
+  .run:hover{transform:translateY(-1px)}
+  .run .kbd{opacity:.6;font-weight:400;margin-left:6px}
+  .status{font-family:'JetBrains Mono';font-size:.76rem;color:var(--mut)}
+  .status.err{color:#FF6B6B}.status.ok{color:var(--sql)}
+
+  .results{flex:1;overflow:auto;padding:18px 22px}
+  table{border-collapse:collapse;width:100%;font-family:'JetBrains Mono';font-size:.82rem}
+  th{text-align:left;padding:9px 14px;background:var(--card);color:var(--accent);position:sticky;top:0;border-bottom:2px solid var(--line);white-space:nowrap}
+  td{padding:8px 14px;border-bottom:1px solid var(--line);white-space:nowrap}
+  tbody tr:hover{background:var(--card)}
+  td.n{color:var(--num)}td.s{color:var(--str)}
+  .empty{color:var(--mut);font-family:'JetBrains Mono';font-size:.82rem;padding:20px}
+  .note{padding:0 22px 18px;color:var(--mut);font-size:.7rem;font-family:'JetBrains Mono'}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand"><span class="db">Q</span>Querio<span style="color:var(--mut);font-weight:400;font-size:.8rem;margin-left:4px" class="mono">/ sql console</span></div>
+  <a class="back" href="index.html">← portfolio</a>
+</header>
+
+<div class="layout">
+  <aside class="sidebar">
+    <h3>Schema · shop.db</h3>
+    <div id="schema"></div>
+    <div class="examples">
+      <h3>Example queries</h3>
+      <div id="examples"></div>
+    </div>
+  </aside>
+
+  <section class="editor">
+    <div class="ed-top">
+      <div class="ed-label">SQL query</div>
+      <textarea id="sql" spellcheck="false">SELECT name, country, total_spent
+FROM customers
+WHERE total_spent > 500
+ORDER BY total_spent DESC
+LIMIT 5;</textarea>
+      <div class="runbar">
+        <button class="run" id="runBtn">▶ Run<span class="kbd">⌘/Ctrl + Enter</span></button>
+        <span class="status" id="status">ready</span>
+      </div>
+    </div>
+    <div class="results" id="results"></div>
+    <div class="note">A hand-written SQL engine (SELECT · WHERE · AND/OR · ORDER BY · LIMIT · COUNT/SUM/AVG · GROUP BY) running 100% in your browser. No server, no database file. © Enmanuel Azuaje 2026.</div>
+  </section>
+</div>
+
+<script>
+/* ---------------- sample database ---------------- */
+const DB={
+  customers:{cols:[['id','INT','pk'],['name','TEXT'],['country','TEXT'],['total_spent','REAL'],['orders','INT']],
+    rows:[
+    [1,'Sofía Marín','Colombia',1240.5,8],[2,'Liam Carter','USA',430.0,3],[3,'Giulia Rossi','Italy',2110.75,14],
+    [4,'Noah Becker','Germany',880.2,6],[5,'Valentina Cruz','Mexico',150.0,2],[6,'Mateo Díaz','Colombia',1925.0,11],
+    [7,'Emma Laurent','France',620.4,5],[8,'Hiro Tanaka','Japan',3050.9,19],[9,'Olivia Brown','USA',310.0,3],
+    [10,'Lucas Silva','Brazil',745.6,7]]},
+  products:{cols:[['id','INT','pk'],['name','TEXT'],['category','TEXT'],['price','REAL'],['stock','INT']],
+    rows:[
+    [1,'Wireless Mouse','Peripherals',24.99,140],[2,'Mechanical Keyboard','Peripherals',89.0,60],
+    [3,'4K Monitor','Displays',329.0,25],[4,'USB-C Hub','Accessories',39.5,200],
+    [5,'Laptop Stand','Accessories',45.0,80],[6,'Webcam HD','Peripherals',59.9,40],
+    [7,'Noise-Cancel Headset','Audio',199.0,33],[8,'Desk Lamp','Accessories',29.0,120]]},
+  orders:{cols:[['id','INT','pk'],['customer_id','INT','fk'],['product_id','INT','fk'],['qty','INT'],['status','TEXT']],
+    rows:[
+    [101,3,7,1,'shipped'],[102,8,3,2,'delivered'],[103,1,2,1,'shipped'],[104,6,3,1,'pending'],
+    [105,8,7,1,'delivered'],[106,3,1,3,'delivered'],[107,4,5,2,'shipped'],[108,10,4,1,'pending'],
+    [109,6,2,1,'delivered'],[110,7,8,4,'shipped']]}
+};
+
+/* schema render */
+document.getElementById('schema').innerHTML=Object.entries(DB).map(([t,d])=>`
+  <div class="table-card"><div class="tname">${t}</div>
+  ${d.cols.map(c=>`<div class="col ${c[2]||''}"><span class="cn">${c[0]}</span><span class="ty">${c[1]}</span></div>`).join('')}</div>`).join('');
+
+const EXAMPLES=[
+  'SELECT * FROM products WHERE category = "Peripherals" ORDER BY price DESC;',
+  'SELECT country, COUNT(*), AVG(total_spent) FROM customers GROUP BY country;',
+  'SELECT name, orders FROM customers WHERE orders >= 7 ORDER BY orders DESC;',
+  'SELECT category, SUM(stock) FROM products GROUP BY category;',
+  'SELECT status, COUNT(*) FROM orders GROUP BY status;'
+];
+document.getElementById('examples').innerHTML=EXAMPLES.map(q=>`<div class="ex-q">${q}</div>`).join('');
+document.querySelectorAll('.ex-q').forEach(e=>e.onclick=()=>{document.getElementById('sql').value=e.textContent;run();});
+
+/* ---------------- tiny SQL engine ---------------- */
+function parseValue(v){v=v.trim();if(/^["'].*["']$/.test(v))return v.slice(1,-1);
+  if(/^-?\d+\.?\d*$/.test(v))return parseFloat(v);return v;}
+function applyOp(a,op,b){switch(op){case'=':return a==b;case'!=':case'<>':return a!=b;
+  case'>':return a>b;case'<':return a<b;case'>=':return a>=b;case'<=':return a<=b;
+  case'like':return String(a).toLowerCase().includes(String(b).toLowerCase().replace(/%/g,''));}return false;}
+
+function runSQL(sql){
+  sql=sql.trim().replace(/;$/,'').replace(/\s+/g,' ');
+  const m=/^select (.+?) from (\w+)(?: where (.+?))?(?: group by (.+?))?(?: order by (.+?))?(?: limit (\d+))?$/i.exec(sql);
+  if(!m)throw new Error('Syntax: SELECT cols FROM table [WHERE ...] [GROUP BY ...] [ORDER BY ...] [LIMIT n]');
+  const [,selRaw,tbl,whereRaw,groupRaw,orderRaw,limitRaw]=m;
+  const t=DB[tbl.toLowerCase()];if(!t)throw new Error('Unknown table: '+tbl);
+  const colNames=t.cols.map(c=>c[0]);
+  let rows=t.rows.map(r=>Object.fromEntries(colNames.map((c,i)=>[c,r[i]])));
+
+  // WHERE
+  if(whereRaw){
+    const orParts=whereRaw.split(/ or /i);
+    rows=rows.filter(row=>orParts.some(orp=>orp.split(/ and /i).every(cond=>{
+      const cm=/(\w+)\s*(>=|<=|!=|<>|=|>|<|like)\s*(.+)/i.exec(cond.trim());
+      if(!cm)throw new Error('Bad condition: '+cond);
+      const [,col,op,valRaw]=cm;if(!(col in row))throw new Error('Unknown column: '+col);
+      return applyOp(row[col],op.toLowerCase(),parseValue(valRaw));})));
+  }
+
+  // aggregates / GROUP BY
+  const aggRe=/(count|sum|avg|min|max)\s*\(\s*(\*|\w+)\s*\)/i;
+  const selItems=selRaw.split(',').map(s=>s.trim());
+  const hasAgg=selItems.some(s=>aggRe.test(s));
+  let out;
+  if(groupRaw||hasAgg){
+    const groupCols=groupRaw?groupRaw.split(',').map(s=>s.trim()):[];
+    const buckets=new Map();
+    rows.forEach(row=>{const key=groupCols.map(c=>row[c]).join('|§|');
+      if(!buckets.has(key))buckets.set(key,[]);buckets.get(key).push(row);});
+    out=[...buckets.values()].map(group=>{const o={};
+      selItems.forEach(item=>{const am=aggRe.exec(item);
+        if(am){const fn=am[1].toLowerCase(),col=am[2];
+          const vals=col==='*'?group.map(()=>1):group.map(r=>r[col]).filter(v=>v!=null);
+          let val;if(fn==='count')val=col==='*'?group.length:vals.length;
+          else if(fn==='sum')val=vals.reduce((a,b)=>a+b,0);
+          else if(fn==='avg')val=+(vals.reduce((a,b)=>a+b,0)/vals.length).toFixed(2);
+          else if(fn==='min')val=Math.min(...vals);else val=Math.max(...vals);
+          o[item]=val;
+        } else {o[item]=group[0][item];}});
+      return o;});
+  } else {
+    const cols=selItems.includes('*')?colNames:selItems;
+    out=rows.map(row=>{const o={};cols.forEach(c=>{if(!(c in row)&&c!=='*')throw new Error('Unknown column: '+c);o[c]=row[c];});return o;});
+  }
+
+  // ORDER BY
+  if(orderRaw){const om=/(\w+)\s*(asc|desc)?/i.exec(orderRaw.trim());const oc=om[1],dir=(om[2]||'asc').toLowerCase()==='desc'?-1:1;
+    out.sort((a,b)=>{const x=a[oc]??Object.values(a)[0],y=b[oc]??Object.values(b)[0];
+      return (typeof x==='number'?x-y:String(x).localeCompare(String(y)))*dir;});}
+  // LIMIT
+  if(limitRaw)out=out.slice(0,+limitRaw);
+  return out;
+}
+
+function run(){
+  const sql=document.getElementById('sql').value;const st=document.getElementById('status');const res=document.getElementById('results');
+  const t0=performance.now();
+  try{
+    const rows=runSQL(sql);const ms=(performance.now()-t0).toFixed(1);
+    if(!rows.length){res.innerHTML='<div class="empty">0 rows returned.</div>';st.className='status ok';st.textContent='0 rows · '+ms+'ms';return;}
+    const cols=Object.keys(rows[0]);
+    res.innerHTML='<table><thead><tr>'+cols.map(c=>`<th>${c}</th>`).join('')+'</tr></thead><tbody>'+
+      rows.map(r=>'<tr>'+cols.map(c=>{const v=r[c];const cls=typeof v==='number'?'n':typeof v==='string'?'s':'';
+        return `<td class="${cls}">${v==null?'NULL':v}</td>`;}).join('')+'</tr>').join('')+'</tbody></table>';
+    st.className='status ok';st.textContent=rows.length+' row'+(rows.length>1?'s':'')+' · '+ms+'ms';
+  }catch(e){res.innerHTML=`<div class="empty" style="color:#FF6B6B">⚠ ${e.message}</div>`;st.className='status err';st.textContent='error';}
+}
+document.getElementById('runBtn').onclick=run;
+document.getElementById('sql').addEventListener('keydown',e=>{if((e.metaKey||e.ctrlKey)&&e.key==='Enter')run();});
+run();
+</script>
+</body>
+</html>
