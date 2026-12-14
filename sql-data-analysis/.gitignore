@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Rebuilt from data/ by `py build.py` — a build artifact, not source
+warehouse.duckdb
+warehouse.duckdb.wal

@@ -1,0 +1,61 @@
+customer_id,customer_name,segment,region,country,signup_date
+CU-1001,Beatriz Castillo,SMB,South,Mexico,2021-07-28
+CU-1002,Andrea Benitez,Retail,West,Colombia,2023-09-11
+CU-1003,Patricia Fuentes,Retail,East,Spain,2021-11-30
+CU-1004,Fabiola Fuentes,Retail,East,Spain,2022-06-06
+CU-1005,William Escobar,SMB,East,Spain,2022-11-30
+CU-1006,Oscar Trujillo,SMB,East,Spain,2021-03-30
+CU-1007,Tatiana Herrera,Retail,South,Mexico,2023-01-26
+CU-1008,Ulises Lozano,Retail,South,Mexico,2023-04-16
+CU-1009,Rebeca Alvarez,Enterprise,East,Spain,2023-07-29
+CU-1010,William Fuentes,Enterprise,South,Mexico,2021-02-11
+CU-1011,Carlos Lozano,Retail,South,Mexico,2022-11-12
+CU-1012,Kevin Benitez,Retail,West,Colombia,2021-06-25
+CU-1013,Carlos Benitez,SMB,North,United States,2023-05-10
+CU-1014,Natalia Medina,SMB,South,Mexico,2022-06-01
+CU-1015,Natalia Ibarra,Enterprise,East,Spain,2022-12-11
+CU-1016,Patricia Ortega,SMB,East,Spain,2023-05-10
+CU-1017,Camila Trujillo,Enterprise,West,Colombia,2022-12-18
+CU-1018,Patricia Navarro,SMB,East,Spain,2022-12-18
+CU-1019,Lorena Jimenez,Retail,South,Mexico,2022-06-09
+CU-1020,Julia Cordero,Enterprise,South,Mexico,2023-04-26
+CU-1021,Daniela Medina,Enterprise,North,United States,2021-04-16
+CU-1022,Carlos Alvarez,Retail,South,Mexico,2021-02-25
+CU-1023,Beatriz Herrera,Enterprise,West,Colombia,2023-03-26
+CU-1024,Quentin Acosta,SMB,West,Colombia,2023-09-08
+CU-1025,Zacarias Lozano,Enterprise,South,Mexico,2022-04-07
+CU-1026,Valeria Vargas,Enterprise,East,Spain,2022-04-12
+CU-1027,Helena Medina,Enterprise,North,United States,2021-05-08
+CU-1028,Andrea Navarro,SMB,North,United States,2023-06-26
+CU-1029,Gabriel Trujillo,Retail,West,Colombia,2021-06-25
+CU-1030,Yolanda Zambrano,SMB,South,Mexico,2023-01-15
+CU-1031,Ignacio Escobar,Retail,East,Spain,2021-12-27
+CU-1032,Fabiola Kaufman,Retail,East,Spain,2021-07-27
+CU-1033,Yolanda Jimenez,SMB,East,Spain,2023-10-01
+CU-1034,Carlos Duarte,Retail,West,Colombia,2022-07-30
+CU-1035,Julia Lozano,SMB,South,Mexico,2023-07-17
+CU-1036,Eduardo Esquivel,Retail,East,Spain,2021-04-21
+CU-1037,Daniela Jimenez,SMB,East,Spain,2021-02-21
+CU-1038,Valeria Delgado,Retail,North,United States,2022-11-12
+CU-1039,Valeria Guerrero,Retail,South,Mexico,2022-06-25
+CU-1040,Tatiana Benitez,Retail,West,Colombia,2023-01-19
+CU-1041,Ximena Lozano,SMB,South,Mexico,2023-09-21
+CU-1042,Valeria Urbina,SMB,South,Mexico,2021-01-03
+CU-1043,Daniela Ybarra,Enterprise,West,Colombia,2022-04-21
+CU-1044,Carlos Bermudez,SMB,South,Mexico,2023-02-26
+CU-1045,Valeria Quintero,Retail,West,Colombia,2023-06-30
+CU-1046,Ignacio Vargas,Retail,South,Mexico,2022-04-09
+CU-1047,Camila Ybarra,SMB,South,Mexico,2023-03-26
+CU-1048,Carlos Trujillo,Retail,North,United States,2022-07-08
+CU-1049,Patricia Zambrano,SMB,East,Spain,2023-06-18
+CU-1050,Lorena Duarte,SMB,North,United States,2021-04-02
+CU-1051,Quentin Quintero,SMB,South,Mexico,2021-12-26
+CU-1052,Rebeca Esquivel,SMB,West,Colombia,2021-02-14
+CU-1053,Marcos Duarte,SMB,East,Spain,2022-01-31
+CU-1054,William Cordero,Enterprise,South,Mexico,2023-10-24
+CU-1055,Diego Bermudez,Retail,North,United States,2023-03-28
+CU-1056,Lorena Castillo,Retail,South,Mexico,2021-07-18
+CU-1057,Ignacio Trujillo,Retail,South,Mexico,2021-12-12
+CU-1058,Julia Castillo,Retail,North,United States,2021-09-21
+CU-1059,Oscar Castillo,Retail,South,Mexico,2021-10-29
+CU-1060,Zacarias Urbina,SMB,South,Mexico,2023-05-29

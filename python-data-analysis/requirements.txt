@@ -1,0 +1,13 @@
+# The 5 analysis libraries
+pandas>=2.2
+numpy>=1.26
+matplotlib>=3.8
+seaborn>=0.13
+plotly>=5.20
+
+# To open presentation.ipynb as a notebook in VS Code
+ipykernel>=6.29
+nbformat>=5.10
+
+# Optional: export the notebook to reveal.js slides (jupyter nbconvert --to slides)
+nbconvert>=7.16

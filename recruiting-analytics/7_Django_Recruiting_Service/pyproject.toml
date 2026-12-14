@@ -1,0 +1,15 @@
+[project]
+name = "django-recruiting-service"
+version = "1.0.0"
+description = "Recruiting vacancies REST API — Django + DRF port of the FastAPI project"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+# Same lesson learned the hard way on the FastAPI project: `python -m pytest`
+# puts the CWD on sys.path automatically, a bare `pytest` (how CI invokes it)
+# does not. Configuring it here means the suite runs the same way for
+# everyone, however they call it.
+DJANGO_SETTINGS_MODULE = "config.settings"
+pythonpath = ["."]
+testpaths = ["recruiting/tests"]
+addopts = "-q"

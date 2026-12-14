@@ -1,0 +1,15 @@
+[project]
+name = "recruiting-service"
+version = "1.0.0"
+description = "Recruiting vacancies REST API — FastAPI, Pydantic, SQLAlchemy"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+# Put the project root on sys.path so `from app...` resolves.
+#
+# Without this, `python -m pytest` works (it inserts the CWD) but a bare
+# `pytest` does not — which is exactly how CI invokes it. Configuring it here
+# means the suite runs the same way for everyone, however they call it.
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-q"

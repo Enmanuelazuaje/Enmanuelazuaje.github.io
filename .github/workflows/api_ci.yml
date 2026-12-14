@@ -1,0 +1,42 @@
+name: FastAPI CI
+
+# Every push and pull request installs the service, runs the full test suite,
+# and verifies the OpenAPI schema still builds. A change that breaks a business
+# rule fails the check before it can be merged.
+
+on:
+  push:
+    branches: [main]
+    paths: ['recruiting-analytics/6_FastAPI_Recruiting_Service/**', '.github/workflows/api_ci.yml']
+  pull_request:
+    paths: ['recruiting-analytics/6_FastAPI_Recruiting_Service/**', '.github/workflows/api_ci.yml']
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: recruiting-analytics/6_FastAPI_Recruiting_Service
+
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ['3.11', '3.12']
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run test suite
+        run: pytest -v
+
+      - name: Verify the app imports and OpenAPI builds
+        run: python -c "from app.main import app; assert app.openapi()['paths']; print('OpenAPI OK')"

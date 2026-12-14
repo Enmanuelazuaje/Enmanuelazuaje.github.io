@@ -1,0 +1,1022 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AXIOM — Data & Math Lab by Enmanuel Azuaje</title>
+<meta name="description" content="Transform raw SQL dumps, query them, solve complex equations and get automatic data insights — 100% in the browser. By Enmanuel Azuaje.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#0B0E14;--card:#121722;--card2:#0E1320;--line:#1F2735;--ink:#E6ECF5;--mut:#7C89A0;
+    --accent:#5CC7FF;--sql:#7AE7C7;--num:#F78C6C;--str:#ECC48D;--key:#C792EA;
+    /* chart palette — validated for CVD + contrast on --card2 */
+    --s1:#3987e5;--s2:#199e70;--s3:#d95926;--s4:#9085e9;
+    --div-neg:#3987e5;--div-mid:#2b3242;--div-pos:#d04b4b;
+    --good:#0ca30c;--warn:#fab219;--crit:#d03b3b}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--bg);color:var(--ink);font-family:'Inter',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  .mono{font-family:'JetBrains Mono',monospace}
+  a{color:inherit;text-decoration:none}
+  ::selection{background:var(--accent);color:#04121a}
+  header{display:flex;align-items:center;justify-content:space-between;padding:14px 26px;border-bottom:1px solid var(--line);background:var(--card2);flex-wrap:wrap;gap:10px}
+  .brand{display:flex;align-items:center;gap:12px;font-family:'Space Grotesk';font-weight:700;font-size:1.15rem;letter-spacing:.02em}
+  .brand .ax{width:34px;height:34px;border-radius:9px;background:linear-gradient(135deg,var(--key),var(--accent));display:grid;place-items:center;color:#04121a;font-weight:700}
+  .back{font-size:.78rem;color:var(--mut)}.back:hover{color:var(--accent)}
+  .tabs{display:flex;gap:6px}
+  .tab{font-family:'JetBrains Mono';font-size:.78rem;padding:8px 16px;border-radius:9px;border:1px solid var(--line);background:transparent;color:var(--mut);cursor:pointer;transition:all .15s}
+  .tab:hover{color:var(--ink);border-color:var(--mut)}
+  .tab.on{background:var(--card);color:var(--accent);border-color:var(--accent)}
+  main{max-width:1280px;margin:0 auto;padding:22px 26px 40px}
+  .pane{display:none}.pane.on{display:block}
+  h2{font-family:'Space Grotesk';font-size:1.05rem;margin-bottom:4px}
+  .sub{color:var(--mut);font-size:.8rem;margin-bottom:16px}
+  .grid2{display:grid;grid-template-columns:minmax(320px,420px) 1fr;gap:18px;align-items:start}
+  @media(max-width:920px){.grid2{grid-template-columns:1fr}}
+  .panel{background:var(--card);border:1px solid var(--line);border-radius:13px;padding:16px}
+  .panel h3{font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--mut);font-family:'JetBrains Mono';margin-bottom:10px}
+  textarea,input[type=text],input[type=number],select{width:100%;background:var(--card2);border:1px solid var(--line);border-radius:9px;color:var(--ink);
+    font-family:'JetBrains Mono';font-size:.84rem;padding:10px;line-height:1.55;outline:none}
+  textarea:focus,input:focus,select:focus{border-color:var(--accent)}
+  textarea{resize:vertical}
+  .btn{font-family:'JetBrains Mono';font-weight:700;font-size:.78rem;letter-spacing:.03em;padding:9px 16px;border-radius:9px;
+    background:linear-gradient(135deg,var(--key),var(--accent));color:#04121a;border:none;cursor:pointer;transition:transform .15s}
+  .btn:hover{transform:translateY(-1px)}
+  .btn.ghost{background:transparent;color:var(--mut);border:1px solid var(--line)}
+  .btn.ghost:hover{color:var(--ink);border-color:var(--mut);transform:none}
+  .row{display:flex;gap:9px;align-items:center;flex-wrap:wrap;margin-top:10px}
+  .status{font-family:'JetBrains Mono';font-size:.74rem;color:var(--mut)}
+  .status.err{color:#FF6B6B}.status.ok{color:var(--sql)}
+  .chip{font-family:'JetBrains Mono';font-size:.7rem;color:var(--mut);background:var(--card2);border:1px solid var(--line);border-radius:8px;
+    padding:7px 10px;cursor:pointer;transition:all .15s;line-height:1.4}
+  .chip:hover{border-color:var(--accent);color:var(--ink)}
+  /* tables */
+  .tblwrap{overflow:auto;max-height:420px;border:1px solid var(--line);border-radius:10px;margin-top:12px}
+  table{border-collapse:collapse;width:100%;font-family:'JetBrains Mono';font-size:.78rem}
+  th{text-align:left;padding:8px 13px;background:var(--card2);color:var(--accent);position:sticky;top:0;border-bottom:2px solid var(--line);white-space:nowrap;font-variant-numeric:tabular-nums}
+  td{padding:7px 13px;border-bottom:1px solid var(--line);white-space:nowrap;font-variant-numeric:tabular-nums}
+  tbody tr:hover{background:var(--card2)}
+  td.n{color:var(--num)}td.s{color:var(--str)}
+  .empty{color:var(--mut);font-family:'JetBrains Mono';font-size:.8rem;padding:16px 4px}
+  /* loaded tables list */
+  .tcard{background:var(--card2);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin-bottom:8px;cursor:pointer;transition:border-color .15s;
+    display:flex;justify-content:space-between;align-items:center;gap:8px}
+  .tcard:hover,.tcard.sel{border-color:var(--sql)}
+  .tcard .tn{font-family:'JetBrains Mono';font-weight:700;color:var(--sql);font-size:.84rem}
+  .tcard .tm{font-family:'JetBrains Mono';font-size:.7rem;color:var(--mut)}
+  /* equations */
+  .eq-item{background:var(--card2);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin-bottom:8px}
+  .eq-item .en{font-weight:600;font-size:.82rem;margin-bottom:3px}
+  .eq-item .ee{font-family:'JetBrains Mono';font-size:.74rem;color:var(--key);word-break:break-all}
+  .eq-acts{display:flex;gap:5px;margin-top:8px}
+  .mini{font-family:'JetBrains Mono';font-size:.66rem;padding:4px 8px;border-radius:7px;background:transparent;border:1px solid var(--line);color:var(--mut);cursor:pointer}
+  .mini:hover{color:var(--ink);border-color:var(--mut)}
+  .solution{background:var(--card2);border:1px solid var(--line);border-radius:10px;padding:14px;margin-top:12px;font-family:'JetBrains Mono';font-size:.82rem;line-height:1.9}
+  .solution .big{font-size:1rem;color:var(--sql);font-weight:700}
+  .solution .step{color:var(--mut);font-size:.74rem}
+  .varbox{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+  .varbox label{font-family:'JetBrains Mono';font-size:.72rem;color:var(--mut);display:flex;align-items:center;gap:6px}
+  .varbox input{width:90px}
+  .sysgrid{display:grid;gap:6px;margin-top:10px;font-family:'JetBrains Mono';font-size:.78rem}
+  .sysrow{display:flex;gap:6px;align-items:center}
+  .sysrow input{width:64px;text-align:center;padding:7px 4px}
+  .sysrow .op{color:var(--mut)}
+  /* insights */
+  .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:18px}
+  .tile{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+  .tile .tl{font-size:.72rem;color:var(--mut);margin-bottom:5px}
+  .tile .tv{font-family:'Inter';font-weight:600;font-size:1.5rem}
+  .colgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px;margin-bottom:18px}
+  .colcard{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
+  .colcard .cn{font-family:'JetBrains Mono';font-weight:700;font-size:.84rem;color:var(--accent);margin-bottom:2px}
+  .colcard .ct{font-size:.68rem;color:var(--mut);font-family:'JetBrains Mono';margin-bottom:10px}
+  .stat-ln{display:flex;justify-content:space-between;font-family:'JetBrains Mono';font-size:.72rem;padding:2px 0}
+  .stat-ln .k{color:var(--mut)}
+  .insight{display:flex;gap:10px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:11px;padding:12px 14px;margin-bottom:9px;font-size:.84rem;line-height:1.55}
+  .insight .dot{width:9px;height:9px;border-radius:50%;margin-top:6px;flex:none}
+  .insight b{color:var(--accent);font-weight:600}
+  .viz-tooltip{position:fixed;pointer-events:none;background:#1a2233;border:1px solid var(--line);border-radius:8px;padding:6px 10px;
+    font-family:'JetBrains Mono';font-size:.72rem;color:var(--ink);z-index:50;display:none;white-space:nowrap;box-shadow:0 4px 16px rgba(0,0,0,.5)}
+  svg text{font-family:'JetBrains Mono';font-size:10px;fill:var(--mut)}
+  .note{margin-top:26px;color:var(--mut);font-size:.7rem;font-family:'JetBrains Mono';line-height:1.6}
+  .sechead{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin:6px 0 10px;flex-wrap:wrap}
+  .sechead h4{font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--mut);font-family:'JetBrains Mono'}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand"><span class="ax">Λ</span>Axiom<span style="color:var(--mut);font-weight:400;font-size:.78rem;margin-left:4px" class="mono">/ data &amp; math lab</span></div>
+  <nav class="tabs">
+    <button class="tab on" data-pane="data">⛁ Data Studio</button>
+    <button class="tab" data-pane="eq">∑ Equation Lab</button>
+    <button class="tab" data-pane="ins">◍ Insights</button>
+  </nav>
+  <a class="back" href="index.html">← portfolio</a>
+</header>
+
+<main>
+<!-- ============ DATA STUDIO ============ -->
+<section class="pane on" id="pane-data">
+  <h2>Data Studio</h2>
+  <div class="sub">Paste a raw SQL dump (CREATE TABLE / INSERT INTO), CSV or JSON — Axiom parses it into live tables you can query with SQL and export.</div>
+  <div class="grid2">
+    <div>
+      <div class="panel">
+        <h3>1 · Import raw data</h3>
+        <textarea id="rawIn" rows="9" spellcheck="false" placeholder="Paste here:  a SQL dump, CSV (first row = headers) or a JSON array of objects…"></textarea>
+        <div class="row">
+          <button class="btn" id="parseBtn">⇣ Parse &amp; load</button>
+          <button class="btn ghost" id="sampleBtn">Load sample SQL dump</button>
+          <span class="status" id="parseStatus">waiting for data</span>
+        </div>
+      </div>
+      <div class="panel" style="margin-top:14px">
+        <h3>Loaded tables</h3>
+        <div id="tableList"><div class="empty">Nothing loaded yet.</div></div>
+      </div>
+    </div>
+    <div>
+      <div class="panel">
+        <h3>2 · Query with SQL</h3>
+        <textarea id="sqlIn" rows="4" spellcheck="false" placeholder="SELECT region, SUM(revenue) FROM sales GROUP BY region ORDER BY SUM(revenue) DESC;"></textarea>
+        <div class="row">
+          <button class="btn" id="runSql">▶ Run <span style="opacity:.6;font-weight:400">Ctrl+Enter</span></button>
+          <button class="btn ghost" id="expCsv">⇓ CSV</button>
+          <button class="btn ghost" id="expJson">⧉ Copy JSON</button>
+          <span class="status" id="sqlStatus">ready</span>
+        </div>
+        <div class="tblwrap" style="display:none" id="resWrap"><div id="results"></div></div>
+        <div class="empty" id="resEmpty">Run a query — or click a loaded table on the left to preview it.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EQUATION LAB ============ -->
+<section class="pane" id="pane-eq">
+  <h2>Equation Lab</h2>
+  <div class="sub">Create, organize, alter and solve equations — exact roots for linear &amp; quadratic, numeric roots for anything else, plus a linear-system solver.</div>
+  <div class="grid2">
+    <div>
+      <div class="panel">
+        <h3>Equation library</h3>
+        <div id="eqList"><div class="empty">No saved equations yet — solve one and hit “Save”.</div></div>
+      </div>
+      <div class="panel" style="margin-top:14px">
+        <h3>System of linear equations</h3>
+        <div class="row" style="margin-top:0">
+          <label class="status">unknowns:</label>
+          <select id="sysN" style="width:70px"><option>2</option><option selected>3</option><option>4</option></select>
+          <button class="btn ghost" id="sysExample">example</button>
+        </div>
+        <div class="sysgrid" id="sysGrid"></div>
+        <div class="row"><button class="btn" id="sysSolve">▶ Solve system</button></div>
+        <div class="solution" id="sysOut" style="display:none"></div>
+      </div>
+    </div>
+    <div>
+      <div class="panel">
+        <h3>Editor · evaluate or solve</h3>
+        <input type="text" id="eqIn" spellcheck="false" placeholder="e.g.  2x^2 - 3x - 5 = 0   ·   sin(x) = 0.5   ·   sqrt(a^2 + b^2)" value="2x^2 - 3x - 5 = 0">
+        <div class="row" style="margin-top:8px">
+          <span class="chip" data-eq="2x^2 - 3x - 5 = 0">2x² − 3x − 5 = 0</span>
+          <span class="chip" data-eq="x^3 - 6x^2 + 11x - 6 = 0">x³ − 6x² + 11x − 6 = 0</span>
+          <span class="chip" data-eq="sin(x) = 0.5">sin(x) = 0.5</span>
+          <span class="chip" data-eq="e^x - 5x = 0">eˣ − 5x = 0</span>
+          <span class="chip" data-eq="sqrt(a^2 + b^2)">√(a² + b²)</span>
+        </div>
+        <div class="varbox" id="varBox"></div>
+        <div class="row">
+          <button class="btn" id="eqGo">▶ Evaluate / Solve</button>
+          <button class="btn ghost" id="eqSave">✚ Save to library</button>
+          <span class="status" id="eqStatus">ready</span>
+        </div>
+        <div class="solution" id="eqOut" style="display:none"></div>
+        <div id="fnPlot"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ INSIGHTS ============ -->
+<section class="pane" id="pane-ins">
+  <h2>Insights</h2>
+  <div class="sub">Automatic profiling of any loaded table — column statistics, distributions, correlations and plain-English findings.</div>
+  <div class="row" style="margin:0 0 16px">
+    <label class="status">analyze table:</label>
+    <select id="insTable" style="width:220px"><option value="">— load data first —</option></select>
+    <button class="btn" id="insGo">◍ Analyze</button>
+  </div>
+  <div id="insBody"><div class="empty">Load a table in Data Studio (or the sample dump), then analyze it here.</div></div>
+</section>
+
+<div class="note">AXIOM — a raw-SQL parser, hand-written SQL engine, expression compiler (shunting-yard), polynomial &amp; numeric root solver, Gaussian elimination and an auto-insights profiler. 100% in your browser, zero dependencies. © Enmanuel Azuaje 2026.</div>
+</main>
+
+<div class="viz-tooltip" id="tip"></div>
+
+<script>
+/* ================================================================
+   AXIOM — Data & Math Lab · Enmanuel Azuaje
+   ================================================================ */
+'use strict';
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+const fmt=n=>{if(typeof n!=='number'||!isFinite(n))return String(n);
+  const r=Math.abs(n)>=1e6||( Math.abs(n)<1e-4&&n!==0)?n.toExponential(4):+n.toPrecision(8);
+  return String(+r).replace(/(\.\d*?)0+$/,'$1').replace(/\.$/,'');};
+
+/* ---------- tabs ---------- */
+document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>{
+  document.querySelectorAll('.tab').forEach(x=>x.classList.remove('on'));
+  document.querySelectorAll('.pane').forEach(x=>x.classList.remove('on'));
+  t.classList.add('on');$('pane-'+t.dataset.pane).classList.add('on');});
+
+/* ---------- shared tooltip ---------- */
+const tip=$('tip');
+function bindTips(root){root.querySelectorAll('[data-tip]').forEach(el=>{
+  el.addEventListener('mousemove',e=>{tip.style.display='block';tip.innerHTML=el.dataset.tip;
+    tip.style.left=Math.min(e.clientX+14,innerWidth-tip.offsetWidth-8)+'px';tip.style.top=(e.clientY+14)+'px';});
+  el.addEventListener('mouseleave',()=>tip.style.display='none');});}
+
+/* ================================================================
+   1 · RAW DATA PARSERS  (SQL dump · CSV · JSON)
+   ================================================================ */
+const TABLES={};   // name -> {cols:[...], rows:[{col:val}]}
+
+function coerce(v){
+  if(v==null)return null;
+  if(typeof v==='number'||typeof v==='boolean')return v;
+  const s=String(v).trim();
+  if(s==='' )return null;
+  if(/^null$/i.test(s))return null;
+  if(/^-?\d+(\.\d+)?([eE][+-]?\d+)?$/.test(s))return parseFloat(s);
+  return s;
+}
+
+/* --- split a VALUES body into tuples, quote & paren aware --- */
+function splitTuples(body){
+  const tuples=[];let depth=0,cur='',inStr=false;
+  for(let i=0;i<body.length;i++){
+    const c=body[i];
+    if(inStr){cur+=c;
+      if(c==="'"){if(body[i+1]==="'"){cur+="'";i++;}else inStr=false;}
+      continue;}
+    if(c==="'"){inStr=true;cur+=c;continue;}
+    if(c==='('){depth++;if(depth===1){cur='';continue;}}
+    if(c===')'){depth--;if(depth===0){tuples.push(cur);cur='';continue;}}
+    if(depth>=1)cur+=c;
+  }
+  return tuples;
+}
+function splitTopCommas(s){
+  const out=[];let depth=0,cur='',inStr=false;
+  for(let i=0;i<s.length;i++){const c=s[i];
+    if(inStr){cur+=c;if(c==="'"){if(s[i+1]==="'"){cur+="'";i++;}else inStr=false;}continue;}
+    if(c==="'"){inStr=true;cur+=c;continue;}
+    if(c==='(')depth++;if(c===')')depth--;
+    if(c===','&&depth===0){out.push(cur);cur='';}else cur+=c;}
+  if(cur.trim()!=='')out.push(cur);
+  return out;
+}
+function sqlLiteral(raw){
+  const s=raw.trim();
+  if(/^null$/i.test(s))return null;
+  if(/^'.*'$/s.test(s))return s.slice(1,-1).replace(/''/g,"'");
+  if(/^-?\d+(\.\d+)?([eE][+-]?\d+)?$/.test(s))return parseFloat(s);
+  return s.replace(/^["`]|["`]$/g,'');
+}
+const CONSTRAINT=/^(primary|foreign|unique|constraint|check|key|index)\b/i;
+
+function parseSQLDump(text){
+  const found={};
+  // strip comments
+  text=text.replace(/--[^\n]*/g,'').replace(/\/\*[\s\S]*?\*\//g,'');
+  // CREATE TABLE name ( ... )
+  const cRe=/create\s+table\s+(?:if\s+not\s+exists\s+)?[`"\[]?(\w+)[`"\]]?\s*\(([\s\S]*?)\)\s*;/gi;
+  let m;
+  while((m=cRe.exec(text))){
+    const name=m[1].toLowerCase();
+    const cols=splitTopCommas(m[2]).map(c=>c.trim()).filter(c=>c&&!CONSTRAINT.test(c))
+      .map(c=>c.replace(/^[`"\[]/,'').split(/[`"\]\s]/)[0]).filter(Boolean);
+    found[name]={cols,rows:[]};
+  }
+  // INSERT INTO name [(cols)] VALUES (...),(...);
+  const iRe=/insert\s+into\s+[`"\[]?(\w+)[`"\]]?\s*(?:\(([^)]*)\))?\s*values\s*([\s\S]*?);/gi;
+  while((m=iRe.exec(text))){
+    const name=m[1].toLowerCase();
+    let cols=m[2]?m[2].split(',').map(c=>c.trim().replace(/[`"\[\]]/g,'')):null;
+    if(!found[name])found[name]={cols:cols||[],rows:[]};
+    if(!cols)cols=found[name].cols;
+    if(!found[name].cols.length&&cols)found[name].cols=cols;
+    splitTuples(m[3]).forEach(t=>{
+      const vals=splitTopCommas(t).map(sqlLiteral);
+      const cc=cols&&cols.length?cols:vals.map((_,i)=>'col'+(i+1));
+      if(!found[name].cols.length)found[name].cols=cc;
+      const row={};cc.forEach((c,i)=>row[c]=coerce(vals[i]));
+      found[name].rows.push(row);});
+  }
+  return found;
+}
+function parseCSV(text){
+  const rows=[];let row=[],cur='',inQ=false;
+  for(let i=0;i<text.length;i++){const c=text[i];
+    if(inQ){if(c==='"'){if(text[i+1]==='"'){cur+='"';i++;}else inQ=false;}else cur+=c;continue;}
+    if(c==='"'){inQ=true;continue;}
+    if(c===','){row.push(cur);cur='';continue;}
+    if(c==='\n'||c==='\r'){if(c==='\r'&&text[i+1]==='\n')i++;
+      row.push(cur);cur='';if(row.some(x=>x.trim()!==''))rows.push(row);row=[];continue;}
+    cur+=c;}
+  if(cur!==''||row.length){row.push(cur);if(row.some(x=>x.trim()!==''))rows.push(row);}
+  if(rows.length<2)throw new Error('CSV needs a header row plus at least one data row.');
+  const cols=rows[0].map(c=>c.trim()||'col');
+  return {imported:{cols,rows:rows.slice(1).map(r=>{const o={};cols.forEach((c,i)=>o[c]=coerce(r[i]));return o;})}};
+}
+function parseJSONArr(text){
+  const arr=JSON.parse(text);
+  if(!Array.isArray(arr)||!arr.length||typeof arr[0]!=='object')throw new Error('JSON must be a non-empty array of objects.');
+  const cols=[...new Set(arr.flatMap(o=>Object.keys(o)))];
+  return {imported:{cols,rows:arr.map(o=>{const r={};cols.forEach(c=>r[c]=coerce(o[c]));return r;})}};
+}
+function autoParse(text){
+  const t=text.trim();
+  if(!t)throw new Error('Paste something first.');
+  if(/^\s*\[/.test(t))return parseJSONArr(t);
+  if(/insert\s+into|create\s+table/i.test(t)){const f=parseSQLDump(t);
+    if(!Object.keys(f).length)throw new Error('No CREATE TABLE / INSERT INTO statements found.');return f;}
+  return parseCSV(t);
+}
+
+/* ---------- import UI ---------- */
+let selectedTable=null;
+$('parseBtn').onclick=()=>{
+  const st=$('parseStatus');
+  try{
+    const found=autoParse($('rawIn').value);
+    let n=0,r=0;
+    Object.entries(found).forEach(([k,v])=>{TABLES[k]=v;n++;r+=v.rows.length;});
+    st.className='status ok';st.textContent=`loaded ${n} table${n>1?'s':''} · ${r} rows`;
+    selectedTable=Object.keys(found)[0];
+    refreshTables();previewTable(selectedTable);
+  }catch(e){st.className='status err';st.textContent='⚠ '+e.message;}
+};
+function refreshTables(){
+  const names=Object.keys(TABLES);
+  $('tableList').innerHTML=names.length?names.map(n=>`
+    <div class="tcard ${n===selectedTable?'sel':''}" data-t="${esc(n)}">
+      <div><div class="tn">▦ ${esc(n)}</div><div class="tm">${TABLES[n].rows.length} rows · ${TABLES[n].cols.length} cols</div></div>
+      <button class="mini" data-del="${esc(n)}">✕</button>
+    </div>`).join(''):'<div class="empty">Nothing loaded yet.</div>';
+  document.querySelectorAll('.tcard').forEach(c=>c.onclick=e=>{
+    if(e.target.dataset.del){delete TABLES[e.target.dataset.del];refreshTables();fillInsSelect();return;}
+    selectedTable=c.dataset.t;refreshTables();previewTable(selectedTable);});
+  fillInsSelect();
+}
+function renderRows(rows,into){
+  if(!rows.length){into.innerHTML='<div class="empty">0 rows.</div>';return;}
+  const cols=Object.keys(rows[0]);
+  into.innerHTML='<table><thead><tr>'+cols.map(c=>`<th>${esc(c)}</th>`).join('')+'</tr></thead><tbody>'+
+    rows.slice(0,500).map(r=>'<tr>'+cols.map(c=>{const v=r[c];
+      const cls=typeof v==='number'?'n':typeof v==='string'?'s':'';
+      return `<td class="${cls}">${v==null?'<span style="opacity:.4">NULL</span>':esc(v)}</td>`;}).join('')+'</tr>').join('')+'</tbody></table>';
+}
+function previewTable(name){
+  if(!TABLES[name])return;
+  $('resWrap').style.display='block';$('resEmpty').style.display='none';
+  renderRows(TABLES[name].rows,$('results'));
+  $('sqlStatus').className='status ok';$('sqlStatus').textContent=`preview · ${name} · ${TABLES[name].rows.length} rows`;
+  lastResult=TABLES[name].rows;
+}
+
+/* ================================================================
+   2 · SQL ENGINE  (SELECT · WHERE · GROUP BY · aggregates · ORDER BY · LIMIT)
+   ================================================================ */
+function parseValue(v){v=v.trim();if(/^["'].*["']$/s.test(v))return v.slice(1,-1);
+  if(/^-?\d+\.?\d*$/.test(v))return parseFloat(v);return v;}
+function applyOp(a,op,b){switch(op){case'=':return a==b;case'!=':case'<>':return a!=b;
+  case'>':return a>b;case'<':return a<b;case'>=':return a>=b;case'<=':return a<=b;
+  case'like':return String(a).toLowerCase().includes(String(b).toLowerCase().replace(/%/g,''));}return false;}
+
+function runSQL(sql){
+  sql=sql.trim().replace(/;$/,'').replace(/\s+/g,' ');
+  const m=/^select (distinct )?(.+?) from (\w+)(?: where (.+?))?(?: group by (.+?))?(?: order by (.+?))?(?: limit (\d+))?$/i.exec(sql);
+  if(!m)throw new Error('Syntax: SELECT [DISTINCT] cols FROM table [WHERE …] [GROUP BY …] [ORDER BY …] [LIMIT n]');
+  const [,distinct,selRaw,tbl,whereRaw,groupRaw,orderRaw,limitRaw]=m;
+  const t=TABLES[tbl.toLowerCase()];if(!t)throw new Error('Unknown table: '+tbl+' — loaded: '+(Object.keys(TABLES).join(', ')||'none'));
+  let rows=t.rows.map(r=>({...r}));
+
+  if(whereRaw){
+    const orParts=whereRaw.split(/ or /i);
+    rows=rows.filter(row=>orParts.some(orp=>orp.split(/ and /i).every(cond=>{
+      const cm=/([\w.]+)\s*(>=|<=|!=|<>|=|>|<|like)\s*(.+)/i.exec(cond.trim());
+      if(!cm)throw new Error('Bad condition: '+cond);
+      const [,col,op,valRaw]=cm;if(!(col in row))throw new Error('Unknown column: '+col);
+      return applyOp(row[col],op.toLowerCase(),parseValue(valRaw));})));
+  }
+  const aggRe=/(count|sum|avg|min|max)\s*\(\s*(\*|[\w.]+)\s*\)/i;
+  const selItems=selRaw.split(',').map(s=>s.trim());
+  const alias=item=>{const am=/ as (\w+)$/i.exec(item);return am?am[1]:item;};
+  const bare=item=>item.replace(/ as \w+$/i,'');
+  const hasAgg=selItems.some(s=>aggRe.test(s));
+  let out;
+  if(groupRaw||hasAgg){
+    const groupCols=groupRaw?groupRaw.split(',').map(s=>s.trim()):[];
+    const buckets=new Map();
+    rows.forEach(row=>{const key=groupCols.map(c=>row[c]).join('|§|');
+      if(!buckets.has(key))buckets.set(key,[]);buckets.get(key).push(row);});
+    out=[...buckets.values()].map(group=>{const o={};
+      selItems.forEach(item=>{const b=bare(item),am=aggRe.exec(b);
+        if(am){const fn=am[1].toLowerCase(),col=am[2];
+          const vals=col==='*'?group.map(()=>1):group.map(r=>r[col]).filter(v=>typeof v==='number');
+          let val;if(fn==='count')val=col==='*'?group.length:group.map(r=>r[col]).filter(v=>v!=null).length;
+          else if(fn==='sum')val=vals.reduce((a,b)=>a+b,0);
+          else if(fn==='avg')val=vals.length?+(vals.reduce((a,b)=>a+b,0)/vals.length).toFixed(4):null;
+          else if(fn==='min')val=Math.min(...vals);else val=Math.max(...vals);
+          o[alias(item)]=val;
+        }else{if(b!=='*'&&!(b in group[0]))throw new Error('Unknown column: '+b);o[alias(item)]=group[0][b];}});
+      return o;});
+  }else{
+    const colNames=t.cols;
+    const cols=selItems.map(bare).includes('*')?colNames:selItems;
+    out=rows.map(row=>{const o={};cols.forEach(item=>{const b=bare(item);
+      if(b!=='*'&&!(b in row))throw new Error('Unknown column: '+b);o[alias(item)]=row[b];});return o;});
+  }
+  if(distinct){const seen=new Set();out=out.filter(r=>{const k=JSON.stringify(r);if(seen.has(k))return false;seen.add(k);return true;});}
+  if(orderRaw){const om=/([\w.()* ]+?)\s*(asc|desc)?$/i.exec(orderRaw.trim());
+    const oc=om[1].trim(),dir=(om[2]||'asc').toLowerCase()==='desc'?-1:1;
+    out.sort((a,b)=>{const x=oc in a?a[oc]:Object.values(a)[0],y=oc in b?b[oc]:Object.values(b)[0];
+      return (typeof x==='number'&&typeof y==='number'?x-y:String(x).localeCompare(String(y)))*dir;});}
+  if(limitRaw)out=out.slice(0,+limitRaw);
+  return out;
+}
+
+let lastResult=[];
+function doRunSQL(){
+  const st=$('sqlStatus');const t0=performance.now();
+  try{
+    const rows=runSQL($('sqlIn').value);lastResult=rows;
+    const ms=(performance.now()-t0).toFixed(1);
+    $('resWrap').style.display='block';$('resEmpty').style.display='none';
+    renderRows(rows,$('results'));
+    st.className='status ok';st.textContent=rows.length+' row'+(rows.length!==1?'s':'')+' · '+ms+'ms';
+  }catch(e){$('resWrap').style.display='block';$('resEmpty').style.display='none';
+    $('results').innerHTML=`<div class="empty" style="color:#FF6B6B">⚠ ${esc(e.message)}</div>`;
+    st.className='status err';st.textContent='error';}
+}
+$('runSql').onclick=doRunSQL;
+$('sqlIn').addEventListener('keydown',e=>{if((e.metaKey||e.ctrlKey)&&e.key==='Enter')doRunSQL();});
+$('expCsv').onclick=()=>{
+  if(!lastResult.length)return;
+  const cols=Object.keys(lastResult[0]);
+  const csv=[cols.join(',')].concat(lastResult.map(r=>cols.map(c=>{
+    const v=r[c];return v==null?'':/[",\n]/.test(String(v))?'"'+String(v).replace(/"/g,'""')+'"':v;}).join(','))).join('\n');
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download='axiom_result.csv';a.click();};
+$('expJson').onclick=()=>{if(lastResult.length)navigator.clipboard.writeText(JSON.stringify(lastResult,null,2))
+  .then(()=>{$('sqlStatus').className='status ok';$('sqlStatus').textContent='JSON copied to clipboard';});};
+
+/* ---------- sample dump ---------- */
+const SAMPLE=`-- Raw dump exported from a sales database
+CREATE TABLE sales (
+  id INT PRIMARY KEY,
+  month TEXT,
+  region TEXT,
+  product TEXT,
+  units INT,
+  revenue REAL,
+  cost REAL
+);
+INSERT INTO sales (id, month, region, product, units, revenue, cost) VALUES
+(1,'Jan','North','Laptop',14,16800,10500),(2,'Jan','South','Laptop',9,10800,6750),
+(3,'Jan','North','Tablet',22,8580,5060),(4,'Jan','East','Phone',31,17050,10230),
+(5,'Feb','North','Laptop',16,19200,12000),(6,'Feb','South','Tablet',12,4680,2760),
+(7,'Feb','East','Phone',28,15400,9240),(8,'Feb','North','Phone',19,10450,6270),
+(9,'Mar','North','Laptop',21,25200,15750),(10,'Mar','South','Laptop',11,13200,8250),
+(11,'Mar','East','Tablet',17,6630,3910),(12,'Mar','North','Tablet',26,10140,5980),
+(13,'Apr','North','Laptop',24,28800,18000),(14,'Apr','East','Phone',35,19250,11550),
+(15,'Apr','South','Phone',8,4400,2640),(16,'Apr','North','Tablet',29,11310,6670),
+(17,'May','North','Laptop',27,32400,20250),(18,'May','South','Tablet',14,5460,3220),
+(19,'May','East','Phone',41,22550,13530),(20,'May','North','Phone',23,12650,7590),
+(21,'Jun','North','Laptop',31,37200,23250),(22,'Jun','East','Tablet',19,7410,4370),
+(23,'Jun','South','Laptop',13,15600,9750),(24,'Jun','North','Tablet',33,12870,7590),
+(25,'Jun','East','Phone',44,24200,14520),(26,'Jun','West','Laptop',2,2400,1500),
+(27,'May','West','Tablet',3,1170,690),(28,'Apr','West','Phone',96,52800,31680);
+CREATE TABLE employees (
+  id INT PRIMARY KEY, name TEXT, dept TEXT, salary REAL, years INT
+);
+INSERT INTO employees VALUES
+(1,'Ana Ríos','Sales',52000,4),(2,'Marc Webb','Sales',48500,3),(3,'Iris Chen','Engineering',91000,6),
+(4,'Leo Duarte','Engineering',84000,5),(5,'Sara Kim','Marketing',57000,2),(6,'Tom Ellis','Engineering',99000,8),
+(7,'Mia Torres','Sales',61000,7),(8,'Raj Patel','Marketing',54500,3),(9,'Eva Braun','Engineering',87500,5),
+(10,'Dan Cole','Sales',45000,1);`;
+$('sampleBtn').onclick=()=>{$('rawIn').value=SAMPLE;$('parseBtn').click();
+  $('sqlIn').value='SELECT region, SUM(revenue) AS total, SUM(units) AS units\nFROM sales GROUP BY region ORDER BY total DESC;';};
+
+/* ================================================================
+   3 · EXPRESSION COMPILER  (tokenizer → shunting-yard → RPN eval)
+   ================================================================ */
+const FNS={sin:Math.sin,cos:Math.cos,tan:Math.tan,asin:Math.asin,acos:Math.acos,atan:Math.atan,
+  sqrt:Math.sqrt,log:Math.log10,ln:Math.log,exp:Math.exp,abs:Math.abs,floor:Math.floor,ceil:Math.ceil,round:Math.round};
+const CONSTS={pi:Math.PI,e:Math.E};
+
+function tokenize(src){
+  const toks=[];let i=0;
+  const push=(t,v)=>toks.push({t,v});
+  while(i<src.length){
+    const c=src[i];
+    if(/\s/.test(c)){i++;continue;}
+    if(/[\d.]/.test(c)){let j=i;while(j<src.length&&/[\d.eE]/.test(src[j])&&!(/[eE]/.test(src[j])&&!/[\d.+-]/.test(src[j+1]||'')))j++;
+      // simple number scan (no exponent sign handling beyond digit check)
+      let num=src.slice(i,j);if(/[eE]$/.test(num)){j--;num=src.slice(i,j);}
+      push('num',parseFloat(num));i=j;continue;}
+    if(/[a-zA-Z_]/.test(c)){let j=i;while(j<src.length&&/[a-zA-Z_0-9]/.test(src[j]))j++;
+      push('name',src.slice(i,j));i=j;continue;}
+    if('+-*/^(),'.includes(c)){push(c==='('?'lp':c===')'?'rp':c===','?'comma':'op',c);i++;continue;}
+    throw new Error('Unexpected character: "'+c+'"');
+  }
+  // implicit multiplication:  2x → 2*x · 2( → 2*( · )x → )*x · x( handled as fn if known else var*(
+  const out=[];
+  for(let k=0;k<toks.length;k++){
+    const a=toks[k],b=toks[k+1];
+    out.push(a);
+    if(!b)break;
+    const aEnds=(a.t==='num'||a.t==='rp'||(a.t==='name'&&!(b.t==='lp'&&FNS[a.v])));
+    const bStarts=(b.t==='num'||b.t==='name'||b.t==='lp');
+    if(aEnds&&bStarts&&!(a.t==='name'&&b.t==='lp'&&FNS[a.v]))out.push({t:'op',v:'*'});
+  }
+  return out;
+}
+const PREC={'+':1,'-':1,'*':2,'/':2,'u-':3,'^':4};
+function toRPN(toks){
+  const out=[],st=[];
+  let prev=null;
+  for(const tk of toks){
+    if(tk.t==='num'){out.push(tk);}
+    else if(tk.t==='name'){
+      if(FNS[tk.v])st.push({t:'fn',v:tk.v});
+      else out.push({t:'var',v:tk.v});
+    }
+    else if(tk.t==='op'){
+      let op=tk.v;
+      if(op==='-'&&(!prev||prev.t==='op'||prev.t==='lp'||prev.t==='comma'))op='u-';
+      if(op==='+'&&(!prev||prev.t==='op'||prev.t==='lp'||prev.t==='comma')){prev=tk;continue;}
+      while(st.length){const top=st[st.length-1];
+        if(top.t==='op'&&(PREC[top.v]>PREC[op]||(PREC[top.v]===PREC[op]&&op!=='^'&&op!=='u-')))out.push(st.pop());
+        else break;}
+      st.push({t:'op',v:op});
+    }
+    else if(tk.t==='lp')st.push(tk);
+    else if(tk.t==='comma'){while(st.length&&st[st.length-1].t!=='lp')out.push(st.pop());}
+    else if(tk.t==='rp'){
+      while(st.length&&st[st.length-1].t!=='lp')out.push(st.pop());
+      if(!st.length)throw new Error('Unbalanced parentheses');
+      st.pop();
+      if(st.length&&st[st.length-1].t==='fn')out.push(st.pop());
+    }
+    prev=tk;
+  }
+  while(st.length){const top=st.pop();if(top.t==='lp')throw new Error('Unbalanced parentheses');out.push(top);}
+  return out;
+}
+function evalRPN(rpn,scope){
+  const st=[];
+  for(const tk of rpn){
+    if(tk.t==='num')st.push(tk.v);
+    else if(tk.t==='var'){
+      const name=tk.v.toLowerCase();
+      if(name in scope)st.push(scope[name]);
+      else if(name in CONSTS)st.push(CONSTS[name]);
+      else throw new Error('Unknown variable: '+tk.v);}
+    else if(tk.t==='fn')st.push(FNS[tk.v](st.pop()));
+    else{const v=tk.v;
+      if(v==='u-'){st.push(-st.pop());continue;}
+      const b=st.pop(),a=st.pop();
+      if(a===undefined)throw new Error('Malformed expression');
+      st.push(v==='+'?a+b:v==='-'?a-b:v==='*'?a*b:v==='/'?a/b:Math.pow(a,b));}
+  }
+  if(st.length!==1)throw new Error('Malformed expression');
+  return st[0];
+}
+function freeVars(rpn){const s=new Set();
+  rpn.forEach(t=>{if(t.t==='var'&&!(t.v.toLowerCase()in CONSTS))s.add(t.v.toLowerCase());});
+  return [...s];}
+function compile(expr){const rpn=toRPN(tokenize(expr));const vars=freeVars(rpn);
+  return {vars,f:scope=>evalRPN(rpn,scope)};}
+
+/* ================================================================
+   4 · SOLVERS  (polynomial extraction · numeric roots · Gaussian)
+   ================================================================ */
+function gauss(A,b){                       // solves A·x = b, returns null if singular
+  const n=A.length,M=A.map((r,i)=>[...r,b[i]]);
+  for(let col=0;col<n;col++){
+    let piv=col;for(let r=col+1;r<n;r++)if(Math.abs(M[r][col])>Math.abs(M[piv][col]))piv=r;
+    if(Math.abs(M[piv][col])<1e-12)return null;
+    [M[col],M[piv]]=[M[piv],M[col]];
+    for(let r=0;r<n;r++){if(r===col)continue;
+      const f=M[r][col]/M[col][col];
+      for(let c=col;c<=n;c++)M[r][c]-=f*M[col][c];}
+  }
+  return M.map((r,i)=>r[n]/r[i]);
+}
+function extractPoly(f,maxDeg=4){          // fit f at maxDeg+1 points, verify elsewhere
+  const xs=[];for(let k=0;k<=maxDeg;k++)xs.push(k-maxDeg/2);
+  const A=xs.map(x=>{const row=[];for(let d=0;d<=maxDeg;d++)row.push(Math.pow(x,d));return row;});
+  let ys;try{ys=xs.map(x=>f(x));}catch(e){return null;}
+  if(ys.some(y=>!isFinite(y)))return null;
+  const coef=gauss(A,ys);if(!coef||coef.some(c=>!isFinite(c)))return null;
+  for(const xt of [3.7137,-4.1291,7.531]){
+    let p=0;for(let d=0;d<=maxDeg;d++)p+=coef[d]*Math.pow(xt,d);
+    let fv;try{fv=f(xt);}catch(e){return null;}
+    if(!isFinite(fv)||!(Math.abs(fv-p)<=1e-6*(1+Math.abs(fv))))return null;
+  }
+  let deg=maxDeg;while(deg>0&&Math.abs(coef[deg])<1e-9)deg--;
+  return coef.slice(0,deg+1);
+}
+function numericRoots(f,lo=-100,hi=100,steps=8000){
+  const roots=[];const dx=(hi-lo)/steps;
+  let px=lo,py;try{py=f(lo);}catch(e){py=NaN;}
+  for(let i=1;i<=steps;i++){
+    const x=lo+i*dx;let y;try{y=f(x);}catch(e){y=NaN;}
+    if(isFinite(py)&&isFinite(y)){
+      if(py===0)roots.push(px);
+      else if(py*y<0){                       // bisection
+        let a=px,b=x,fa=py;
+        for(let k=0;k<80;k++){const m=(a+b)/2,fm=f(m);
+          if(fm===0||b-a<1e-12){a=m;b=m;break;}
+          if(fa*fm<0)b=m;else{a=m;fa=fm;}}
+        roots.push((a+b)/2);
+      }
+    }
+    px=x;py=y;
+  }
+  // dedupe
+  const out=[];roots.sort((a,b)=>a-b).forEach(r=>{
+    if(!out.length||Math.abs(r-out[out.length-1])>1e-6)out.push(r);});
+  return out;
+}
+const supPow=d=>d===1?'x':'x^'+d;
+function polyStr(coef){
+  const parts=[];
+  for(let d=coef.length-1;d>=0;d--){const c=coef[d];if(Math.abs(c)<1e-12)continue;
+    const a=Math.abs(c),cs=(a===1&&d>0)?'':fmt(a);
+    parts.push((c<0?'− ':parts.length?'+ ':'')+cs+(d>0?(cs?'·':'')+supPow(d):cs===''?'1':''));}
+  return parts.join(' ')||'0';
+}
+
+/* ---------- equation UI ---------- */
+function analyzeInput(){
+  const src=$('eqIn').value.trim();
+  const box=$('varBox');box.innerHTML='';
+  try{
+    const isEq=src.includes('=');
+    const expr=isEq?src.split('=')[0]:src;
+    const {vars}=compile(expr);
+    if(!isEq&&vars.length){
+      box.innerHTML=vars.map(v=>`<label>${esc(v)} = <input type="number" step="any" value="1" data-var="${esc(v)}"></label>`).join('');
+    }
+  }catch(e){/* typing in progress */}
+}
+$('eqIn').addEventListener('input',analyzeInput);
+document.querySelectorAll('.chip[data-eq]').forEach(c=>c.onclick=()=>{$('eqIn').value=c.dataset.eq;analyzeInput();solveNow();});
+
+function solveNow(){
+  const st=$('eqStatus'),out=$('eqOut');const src=$('eqIn').value.trim();
+  $('fnPlot').innerHTML='';
+  try{
+    if(!src)throw new Error('Type an equation or expression.');
+    if(src.includes('=')){
+      const [L,R]=src.split('=');
+      if(!R||R.includes('='))throw new Error('Use exactly one "=".');
+      const cl=compile(L),cr=compile(R);
+      const vars=[...new Set([...cl.vars,...cr.vars])];
+      if(vars.length===0){
+        const l=cl.f({}),r=cr.f({});
+        out.style.display='block';
+        out.innerHTML=`<span class="big">${Math.abs(l-r)<1e-9?'✓ identity — both sides equal '+fmt(l):'✗ false — '+fmt(l)+' ≠ '+fmt(r)}</span>`;
+        st.className='status ok';st.textContent='checked';return;
+      }
+      if(vars.length>1)throw new Error('One unknown at a time here ('+vars.join(', ')+' found). Use the system solver for multiple unknowns.');
+      const v=vars[0];
+      const f=x=>cl.f({[v]:x})-cr.f({[v]:x});
+      const coef=extractPoly(f);
+      let html='',roots=[];
+      if(coef&&coef.length>=2&&coef.length<=3){
+        if(coef.length===2){ // linear a1 x + a0 = 0
+          const x=-coef[0]/coef[1];roots=[x];
+          html=`<div class="step">detected linear form:  ${polyStr(coef)} = 0</div>
+                <div class="step">${v} = −(${fmt(coef[0])}) / ${fmt(coef[1])}</div>
+                <span class="big">${v} = ${fmt(x)}</span>`;
+        }else{ // quadratic
+          const [c,b,a]=coef;const D=b*b-4*a*c;
+          html=`<div class="step">detected quadratic form:  ${polyStr(coef)} = 0</div>
+                <div class="step">discriminant Δ = b²−4ac = ${fmt(D)}</div>`;
+          if(D>=0){const r1=(-b+Math.sqrt(D))/(2*a),r2=(-b-Math.sqrt(D))/(2*a);
+            roots=D===0?[r1]:[r1,r2];
+            html+=`<span class="big">${v} = ${roots.map(fmt).join('  ·  '+v+' = ')}</span>`;
+          }else{const re=fmt(-b/(2*a)),im=fmt(Math.sqrt(-D)/(2*a));
+            html+=`<span class="big">${v} = ${re} ± ${im}i</span> <div class="step">(complex conjugate pair)</div>`;}
+        }
+      }else{
+        if(coef)html=`<div class="step">detected polynomial:  ${polyStr(coef)} = 0 (degree ${coef.length-1})</div>`;
+        else html=`<div class="step">non-polynomial equation — solving numerically on [−100, 100]</div>`;
+        roots=numericRoots(f);
+        html+=roots.length?`<span class="big">${v} ≈ ${roots.map(fmt).join('  ·  '+v+' ≈ ')}</span>
+              <div class="step">${roots.length} real root${roots.length>1?'s':''} found (bisection, |f(x)| &lt; 1e−12)</div>`
+             :`<span class="big">no real roots found in [−100, 100]</span>`;
+      }
+      out.style.display='block';out.innerHTML=html;
+      st.className='status ok';st.textContent=roots.length+' root'+(roots.length!==1?'s':'');
+      plotFn(f,roots,v);
+    }else{
+      const {vars,f}=compile(src);
+      const scope={};
+      document.querySelectorAll('#varBox input').forEach(i=>scope[i.dataset.var]=parseFloat(i.value)||0);
+      const missing=vars.filter(v=>!(v in scope));
+      if(missing.length)throw new Error('Set values for: '+missing.join(', '));
+      const val=f(scope);
+      out.style.display='block';
+      out.innerHTML=`<div class="step">${esc(src)}${vars.length?'  with  '+vars.map(v=>v+' = '+fmt(scope[v])).join(', '):''}</div>
+        <span class="big">= ${fmt(val)}</span>`;
+      st.className='status ok';st.textContent='evaluated';
+    }
+  }catch(e){out.style.display='block';out.innerHTML=`<span style="color:#FF6B6B">⚠ ${esc(e.message)}</span>`;
+    st.className='status err';st.textContent='error';}
+}
+$('eqGo').onclick=solveNow;
+$('eqIn').addEventListener('keydown',e=>{if(e.key==='Enter')solveNow();});
+
+/* ---------- f(x) plot (single series → no legend; 2px line; root markers) ---------- */
+function plotFn(f,roots,v){
+  const W=560,H=200,P={l:44,r:14,t:14,b:26};
+  let lo=-10,hi=10;
+  if(roots.length){const mn=Math.min(...roots),mx=Math.max(...roots);
+    const span=Math.max(mx-mn,2);lo=mn-span*.6;hi=mx+span*.6;}
+  const N=240,pts=[];let ymin=Infinity,ymax=-Infinity;
+  for(let i=0;i<=N;i++){const x=lo+(hi-lo)*i/N;let y;try{y=f(x);}catch(e){y=NaN;}
+    if(isFinite(y)){ymin=Math.min(ymin,y);ymax=Math.max(ymax,y);}pts.push([x,y]);}
+  if(!isFinite(ymin))return;
+  if(ymin===ymax){ymin-=1;ymax+=1;}
+  const pad=(ymax-ymin)*.1;ymin-=pad;ymax+=pad;
+  const sx=x=>P.l+(x-lo)/(hi-lo)*(W-P.l-P.r);
+  const sy=y=>P.t+(1-(y-ymin)/(ymax-ymin))*(H-P.t-P.b);
+  let d='',pen=false;
+  pts.forEach(([x,y])=>{if(!isFinite(y)||Math.abs(y)>1e6){pen=false;return;}
+    d+=(pen?'L':'M')+sx(x).toFixed(1)+' '+sy(y).toFixed(1)+' ';pen=true;});
+  const zero=(ymin<0&&ymax>0)?`<line x1="${P.l}" x2="${W-P.r}" y1="${sy(0)}" y2="${sy(0)}" stroke="#2c3242" stroke-width="1"/>`:'';
+  $('fnPlot').innerHTML=`
+   <div class="sechead" style="margin-top:16px"><h4>f(${v}) around the roots</h4></div>
+   <svg viewBox="0 0 ${W} ${H}" style="width:100%;max-width:${W}px;background:var(--card2);border:1px solid var(--line);border-radius:10px">
+    ${zero}
+    <path d="${d}" fill="none" stroke="var(--s1)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+    ${roots.map(r=>`<circle cx="${sx(r)}" cy="${sy(0)}" r="4.5" fill="var(--s3)" stroke="var(--card2)" stroke-width="2" data-tip="${v} ≈ ${fmt(r)}"/>`).join('')}
+    <text x="${P.l}" y="${H-8}">${fmt(lo)}</text>
+    <text x="${W-P.r}" y="${H-8}" text-anchor="end">${fmt(hi)}</text>
+   </svg>`;
+  bindTips($('fnPlot'));
+}
+
+/* ---------- equation library (create · organize · alter) ---------- */
+const LS='axiom_equations';
+const loadEqs=()=>{try{return JSON.parse(localStorage.getItem(LS))||[];}catch(e){return[];}};
+const saveEqs=l=>localStorage.setItem(LS,JSON.stringify(l));
+function renderEqs(){
+  const list=loadEqs();
+  $('eqList').innerHTML=list.length?list.map((q,i)=>`
+    <div class="eq-item">
+      <div class="en">${esc(q.name)}</div><div class="ee">${esc(q.expr)}</div>
+      <div class="eq-acts">
+        <button class="mini" data-a="load" data-i="${i}">▶ load</button>
+        <button class="mini" data-a="ren" data-i="${i}">✎ rename</button>
+        <button class="mini" data-a="dup" data-i="${i}">⧉ dup</button>
+        <button class="mini" data-a="up" data-i="${i}">↑</button>
+        <button class="mini" data-a="dn" data-i="${i}">↓</button>
+        <button class="mini" data-a="del" data-i="${i}">✕</button>
+      </div>
+    </div>`).join(''):'<div class="empty">No saved equations yet — solve one and hit “Save”.</div>';
+  $('eqList').querySelectorAll('.mini').forEach(b=>b.onclick=()=>{
+    const list=loadEqs(),i=+b.dataset.i,a=b.dataset.a;
+    if(a==='load'){$('eqIn').value=list[i].expr;analyzeInput();solveNow();return;}
+    if(a==='ren'){const n=prompt('New name:',list[i].name);if(n)list[i].name=n;}
+    if(a==='dup')list.splice(i+1,0,{...list[i],name:list[i].name+' (copy)'});
+    if(a==='up'&&i>0)[list[i-1],list[i]]=[list[i],list[i-1]];
+    if(a==='dn'&&i<list.length-1)[list[i+1],list[i]]=[list[i],list[i+1]];
+    if(a==='del')list.splice(i,1);
+    saveEqs(list);renderEqs();});
+}
+$('eqSave').onclick=()=>{
+  const expr=$('eqIn').value.trim();if(!expr)return;
+  const name=prompt('Name this equation:','Equation '+(loadEqs().length+1));
+  if(!name)return;
+  const list=loadEqs();list.push({name,expr});saveEqs(list);renderEqs();};
+renderEqs();
+
+/* ---------- linear system solver ---------- */
+const VARS=['x','y','z','w'];
+function buildSys(){
+  const n=+$('sysN').value;
+  $('sysGrid').innerHTML=Array.from({length:n},(_,r)=>
+    `<div class="sysrow">${Array.from({length:n},(_,c)=>
+      `<input type="number" step="any" id="A${r}${c}" value="${r===c?1:0}"><span class="op">${VARS[c]}${c<n-1?' +':''}</span>`).join('')}
+      <span class="op">=</span><input type="number" step="any" id="B${r}" value="0"></div>`).join('');
+  $('sysOut').style.display='none';
+}
+$('sysN').onchange=buildSys;buildSys();
+$('sysExample').onclick=()=>{
+  $('sysN').value='3';buildSys();
+  const A=[[2,1,-1],[-3,-1,2],[-2,1,2]],B=[8,-11,-3];
+  A.forEach((r,i)=>r.forEach((v,j)=>$('A'+i+j).value=v));B.forEach((v,i)=>$('B'+i).value=v);
+  $('sysSolve').click();};
+$('sysSolve').onclick=()=>{
+  const n=+$('sysN').value;
+  const A=Array.from({length:n},(_,r)=>Array.from({length:n},(_,c)=>parseFloat($('A'+r+c).value)||0));
+  const b=Array.from({length:n},(_,r)=>parseFloat($('B'+r).value)||0);
+  const x=gauss(A,b);
+  const out=$('sysOut');out.style.display='block';
+  out.innerHTML=x?`<div class="step">Gaussian elimination with partial pivoting:</div>
+    <span class="big">${x.map((v,i)=>VARS[i]+' = '+fmt(v)).join('   ·   ')}</span>`
+   :`<span style="color:#FF6B6B">⚠ Singular system — no unique solution (determinant ≈ 0).</span>`;
+};
+
+/* ================================================================
+   5 · INSIGHTS  (profiling · correlations · auto-findings)
+   ================================================================ */
+function fillInsSelect(){
+  const names=Object.keys(TABLES);
+  const sel=$('insTable');const cur=sel.value;
+  sel.innerHTML=names.length?names.map(n=>`<option ${n===cur?'selected':''}>${esc(n)}</option>`).join('')
+    :'<option value="">— load data first —</option>';
+}
+const quantile=(sorted,q)=>{const p=(sorted.length-1)*q,b=Math.floor(p);
+  return sorted[b]+(sorted[Math.min(b+1,sorted.length-1)]-sorted[b])*(p-b);};
+function profileCol(rows,col){
+  const raw=rows.map(r=>r[col]);
+  const nulls=raw.filter(v=>v==null).length;
+  const vals=raw.filter(v=>v!=null);
+  const nums=vals.filter(v=>typeof v==='number');
+  const numeric=vals.length>0&&nums.length/vals.length>=0.8;
+  const distinct=new Set(vals.map(String)).size;
+  if(numeric&&nums.length){
+    const s=[...nums].sort((a,b)=>a-b);
+    const mean=nums.reduce((a,b)=>a+b,0)/nums.length;
+    const std=Math.sqrt(nums.reduce((a,b)=>a+(b-mean)**2,0)/nums.length);
+    const q1=quantile(s,.25),q3=quantile(s,.75),iqr=q3-q1;
+    const outliers=nums.filter(v=>v<q1-1.5*iqr||v>q3+1.5*iqr);
+    return {col,kind:'numeric',n:vals.length,nulls,distinct,mean,std,
+      min:s[0],max:s[s.length-1],median:quantile(s,.5),q1,q3,outliers,values:nums};
+  }
+  const freq={};vals.forEach(v=>{const k=String(v);freq[k]=(freq[k]||0)+1;});
+  const top=Object.entries(freq).sort((a,b)=>b[1]-a[1]);
+  return {col,kind:'categorical',n:vals.length,nulls,distinct,top};
+}
+const pearson=(xs,ys)=>{
+  const n=xs.length;if(n<3)return 0;
+  const mx=xs.reduce((a,b)=>a+b,0)/n,my=ys.reduce((a,b)=>a+b,0)/n;
+  let sxy=0,sx=0,sy=0;
+  for(let i=0;i<n;i++){const dx=xs[i]-mx,dy=ys[i]-my;sxy+=dx*dy;sx+=dx*dx;sy+=dy*dy;}
+  return sx&&sy?sxy/Math.sqrt(sx*sy):0;};
+
+/* diverging fill for correlation cells: blue ↔ neutral ↔ red */
+function lerpHex(a,b,t){
+  const pa=[1,3,5].map(i=>parseInt(a.substr(i,2),16)),pb=[1,3,5].map(i=>parseInt(b.substr(i,2),16));
+  return '#'+pa.map((v,i)=>Math.round(v+(pb[i]-v)*t).toString(16).padStart(2,'0')).join('');}
+const divColor=r=>r<0?lerpHex('#2b3242','#3987e5',Math.min(-r,1)):lerpHex('#2b3242','#d04b4b',Math.min(r,1));
+
+/* single-hue histogram / bar helpers — ≤24px bars, 2px surface gaps, rounded data-end */
+function barTop(x,y,w,h,r){r=Math.min(r,w/2,h);       // rounded top, square baseline
+  return `M${x} ${y+h}V${y+r}Q${x} ${y} ${x+r} ${y}H${x+w-r}Q${x+w} ${y} ${x+w} ${y+r}V${y+h}Z`;}
+function histSVG(p){
+  const bins=10,W=260,H=90,B={l:2,r:2,t:6,b:14};
+  const lo=p.min,hi=p.max===p.min?p.min+1:p.max;
+  const counts=Array(bins).fill(0);
+  p.values.forEach(v=>counts[Math.min(bins-1,Math.floor((v-lo)/(hi-lo)*bins))]++);
+  const mx=Math.max(...counts,1);
+  const slot=(W-B.l-B.r)/bins,bw=Math.min(24,slot-2);
+  return `<svg viewBox="0 0 ${W} ${H}" style="width:100%">
+    <line x1="${B.l}" x2="${W-B.r}" y1="${H-B.b}" y2="${H-B.b}" stroke="#2c3242" stroke-width="1"/>
+    ${counts.map((c,i)=>{const h=Math.max(c/mx*(H-B.t-B.b),c?2:0);
+      const x=B.l+i*slot+(slot-bw)/2,y=H-B.b-h;
+      const b0=lo+(hi-lo)*i/bins,b1=lo+(hi-lo)*(i+1)/bins;
+      return c?`<path d="${barTop(x,y,bw,h,4)}" fill="var(--s1)" data-tip="[${fmt(b0)} – ${fmt(b1)}): <b>${c}</b>"/>`:'';}).join('')}
+    <text x="${B.l}" y="${H-2}">${fmt(lo)}</text><text x="${W-B.r}" y="${H-2}" text-anchor="end">${fmt(hi)}</text>
+  </svg>`;
+}
+function topBarsSVG(p){
+  const top=p.top.slice(0,5),W=260,rowH=22,H=top.length*rowH+4;
+  const mx=top[0][1],total=p.n;
+  return `<svg viewBox="0 0 ${W} ${H}" style="width:100%">
+    ${top.map(([k,c],i)=>{const y=i*rowH+3,w=Math.max(c/mx*(W-118),2);
+      return `<g data-tip="${esc(k)}: <b>${c}</b> (${(c/total*100).toFixed(1)}%)">
+        <text x="0" y="${y+11}" style="fill:var(--ink);font-size:10px">${esc(String(k).slice(0,13))}</text>
+        <path d="M96 ${y+14}V${y+2}H${96+w-4}Q${96+w} ${y+2} ${96+w} ${y+6}V${y+10}Q${96+w} ${y+14} ${96+w-4} ${y+14}Z" fill="var(--s2)"/>
+        <text x="${100+w}" y="${y+11}">${c}</text></g>`;}).join('')}
+  </svg>`;
+}
+function scatterSVG(xs,ys,xn,yn){
+  const W=400,H=240,P={l:52,r:12,t:10,b:30};
+  const xlo=Math.min(...xs),xhi=Math.max(...xs),ylo=Math.min(...ys),yhi=Math.max(...ys);
+  const sx=x=>P.l+(xhi===xlo?.5:(x-xlo)/(xhi-xlo))*(W-P.l-P.r);
+  const sy=y=>P.t+(yhi===ylo?.5:1-(y-ylo)/(yhi-ylo))*(H-P.t-P.b);
+  return `<svg viewBox="0 0 ${W} ${H}" style="width:100%;max-width:${W}px">
+    <line x1="${P.l}" y1="${H-P.b}" x2="${W-P.r}" y2="${H-P.b}" stroke="#2c3242"/>
+    <line x1="${P.l}" y1="${P.t}" x2="${P.l}" y2="${H-P.b}" stroke="#2c3242"/>
+    ${xs.map((x,i)=>`<circle cx="${sx(x).toFixed(1)}" cy="${sy(ys[i]).toFixed(1)}" r="4" fill="var(--s1)" fill-opacity=".85"
+       stroke="var(--card)" stroke-width="2" data-tip="${esc(xn)}: <b>${fmt(x)}</b><br>${esc(yn)}: <b>${fmt(ys[i])}</b>"/>`).join('')}
+    <text x="${(P.l+W-P.r)/2}" y="${H-6}" text-anchor="middle">${esc(xn)}</text>
+    <text x="12" y="${(P.t+H-P.b)/2}" text-anchor="middle" transform="rotate(-90 12 ${(P.t+H-P.b)/2})">${esc(yn)}</text>
+  </svg>`;
+}
+
+function analyze(){
+  const name=$('insTable').value;
+  const body=$('insBody');
+  if(!name||!TABLES[name]){body.innerHTML='<div class="empty">Load a table in Data Studio first (try the sample dump).</div>';return;}
+  const t=TABLES[name],rows=t.rows;
+  const profiles=t.cols.map(c=>profileCol(rows,c));
+  const numeric=profiles.filter(p=>p.kind==='numeric');
+  const totalNulls=profiles.reduce((a,p)=>a+p.nulls,0);
+
+  /* correlations on paired non-null rows */
+  const corrs=[];
+  for(let i=0;i<numeric.length;i++)for(let j=i+1;j<numeric.length;j++){
+    const a=numeric[i],b=numeric[j],xs=[],ys=[];
+    rows.forEach(r=>{if(typeof r[a.col]==='number'&&typeof r[b.col]==='number'){xs.push(r[a.col]);ys.push(r[b.col]);}});
+    corrs.push({a:a.col,b:b.col,r:pearson(xs,ys),xs,ys});}
+  corrs.sort((x,y)=>Math.abs(y.r)-Math.abs(x.r));
+
+  /* -------- auto insights -------- */
+  const findings=[];
+  const add=(sev,html)=>findings.push({sev,html});
+  corrs.filter(c=>Math.abs(c.r)>=0.7&&c.xs.length>=5).forEach(c=>
+    add('good',`<b>${esc(c.a)}</b> and <b>${esc(c.b)}</b> are strongly ${c.r>0?'positively':'negatively'} correlated (r = ${c.r.toFixed(2)}) — ${c.r>0?'they rise together':'one rises as the other falls'}.`));
+  corrs.filter(c=>Math.abs(c.r)>=0.4&&Math.abs(c.r)<0.7&&c.xs.length>=5).slice(0,2).forEach(c=>
+    add('mid',`Moderate ${c.r>0?'positive':'negative'} relationship between <b>${esc(c.a)}</b> and <b>${esc(c.b)}</b> (r = ${c.r.toFixed(2)}).`));
+  numeric.forEach(p=>{
+    if(p.outliers.length)add('warn',`<b>${esc(p.col)}</b> has ${p.outliers.length} outlier${p.outliers.length>1?'s':''} outside 1.5×IQR — e.g. ${p.outliers.slice(0,3).map(fmt).join(', ')}. Check for data-entry errors or genuinely exceptional records.`);
+    if(p.std>0&&p.mean!==0&&Math.abs(p.std/p.mean)>1)add('mid',`<b>${esc(p.col)}</b> is highly dispersed (σ/μ = ${(p.std/Math.abs(p.mean)).toFixed(2)}) — the mean alone is not representative; prefer the median (${fmt(p.median)}).`);
+    const idx=rows.map((_,i)=>i).filter(i=>typeof rows[i][p.col]==='number');
+    const rr=pearson(idx,idx.map(i=>rows[i][p.col]));
+    if(Math.abs(rr)>=0.6&&idx.length>=8)add('good',`<b>${esc(p.col)}</b> shows a ${rr>0?'rising':'falling'} trend over the table order (r = ${rr.toFixed(2)}).`);
+  });
+  profiles.filter(p=>p.kind==='categorical'&&p.top.length>1).forEach(p=>{
+    const [k,c]=p.top[0];const share=c/p.n;
+    if(share>=0.5)add('mid',`<b>${esc(p.col)}</b> is dominated by “${esc(k)}” — ${(share*100).toFixed(0)}% of all rows.`);
+    const [lk,lc]=p.top[p.top.length-1];
+    if(lc/p.n<=0.05&&p.top.length<=12)add('mid',`“${esc(lk)}” is under-represented in <b>${esc(p.col)}</b> (${(lc/p.n*100).toFixed(1)}% of rows).`);
+  });
+  profiles.filter(p=>p.nulls>0).forEach(p=>
+    add('warn',`<b>${esc(p.col)}</b> has ${p.nulls} missing value${p.nulls>1?'s':''} (${(p.nulls/rows.length*100).toFixed(1)}%).`));
+  profiles.filter(p=>p.distinct===rows.length&&rows.length>3&&
+      (p.kind!=='numeric'||(p.values.every(Number.isInteger)&&(p.max-p.min)<=rows.length*10))).forEach(p=>
+    add('mid',`<b>${esc(p.col)}</b> is unique per row — likely an identifier; exclude it from aggregates.`));
+  if(!findings.length)add('mid','No strong patterns detected — the columns look independent and well-behaved.');
+  const sevDot={good:'var(--good)',mid:'var(--s1)',warn:'var(--warn)'};
+
+  /* -------- render -------- */
+  body.innerHTML=`
+   <div class="tiles">
+     <div class="tile"><div class="tl">Rows</div><div class="tv">${rows.length}</div></div>
+     <div class="tile"><div class="tl">Columns</div><div class="tv">${t.cols.length}</div></div>
+     <div class="tile"><div class="tl">Numeric columns</div><div class="tv">${numeric.length}</div></div>
+     <div class="tile"><div class="tl">Missing cells</div><div class="tv">${totalNulls}</div></div>
+   </div>
+   <div class="sechead"><h4>Findings</h4></div>
+   <div style="margin-bottom:20px">${findings.map(f=>`<div class="insight"><span class="dot" style="background:${sevDot[f.sev]}"></span><div>${f.html}</div></div>`).join('')}</div>
+   <div class="sechead"><h4>Column profiles</h4></div>
+   <div class="colgrid">
+     ${profiles.map(p=>`
+      <div class="colcard">
+        <div class="cn">${esc(p.col)}</div>
+        <div class="ct">${p.kind} · ${p.distinct} distinct · ${p.nulls} null</div>
+        ${p.kind==='numeric'?`
+          <div class="stat-ln"><span class="k">mean / median</span><span>${fmt(p.mean)} / ${fmt(p.median)}</span></div>
+          <div class="stat-ln"><span class="k">std dev</span><span>${fmt(p.std)}</span></div>
+          <div class="stat-ln"><span class="k">min → max</span><span>${fmt(p.min)} → ${fmt(p.max)}</span></div>
+          <div style="margin-top:10px">${histSVG(p)}</div>`
+        :`${topBarsSVG(p)}`}
+      </div>`).join('')}
+   </div>
+   ${numeric.length>=2?`
+   <div class="sechead"><h4>Correlation matrix (Pearson)</h4><span class="status">click a cell to see the scatter</span></div>
+   <div style="overflow-x:auto"><table style="width:auto">
+     <thead><tr><th></th>${numeric.map(p=>`<th>${esc(p.col)}</th>`).join('')}</tr></thead>
+     <tbody>${numeric.map(a=>`<tr><th style="position:static">${esc(a.col)}</th>${numeric.map(b=>{
+        if(a.col===b.col)return '<td style="color:var(--mut)">1.00</td>';
+        const c=corrs.find(c=>(c.a===a.col&&c.b===b.col)||(c.a===b.col&&c.b===a.col));
+        return `<td class="corr-cell" data-a="${esc(c.a)}" data-b="${esc(c.b)}" style="background:${divColor(c.r)};color:#E6ECF5;cursor:pointer" data-tip="${esc(c.a)} vs ${esc(c.b)}: r = ${c.r.toFixed(3)}">${c.r.toFixed(2)}</td>`;}).join('')}</tr>`).join('')}
+     </tbody></table></div>
+   <div id="scatterBox" style="margin-top:16px"></div>`:''}
+  `;
+  bindTips(body);
+  body.querySelectorAll('.corr-cell').forEach(cell=>cell.onclick=()=>{
+    const c=corrs.find(x=>(x.a===cell.dataset.a&&x.b===cell.dataset.b));
+    if(!c)return;
+    $('scatterBox').innerHTML=`<div class="sechead"><h4>${esc(c.a)} vs ${esc(c.b)} · r = ${c.r.toFixed(3)}</h4></div>
+      <div class="panel" style="max-width:460px">${scatterSVG(c.xs,c.ys,c.a,c.b)}</div>`;
+    bindTips($('scatterBox'));
+    $('scatterBox').scrollIntoView({behavior:'smooth',block:'nearest'});
+  });
+}
+$('insGo').onclick=analyze;
+$('insTable').onchange=analyze;
+</script>
+</body>
+</html>

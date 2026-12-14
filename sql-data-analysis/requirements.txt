@@ -1,0 +1,17 @@
+# The engine. Zero setup, runs the SQL locally, same dialect family as
+# BigQuery/Snowflake for everything used here (QUALIFY, window functions, CTEs).
+duckdb>=1.0
+
+# Seed generation and DataFrame display in the notebook
+pandas>=2.2
+numpy>=1.26
+
+# The three charts
+matplotlib>=3.8
+
+# To open presentation.ipynb in VS Code
+ipykernel>=6.29
+nbformat>=5.10
+
+# Optional: export the notebook to reveal.js slides
+nbconvert>=7.16

@@ -1,0 +1,25 @@
+{
+  // Notebook in presentation mode: no visual noise around the content
+  "notebook.output.scrolling": false,
+  "notebook.output.textLineLimit": 40,
+  "notebook.lineNumbers": "off",
+  "notebook.showFoldingControls": "mouseover",
+  "notebook.globalToolbar": true,
+  "notebook.compactView": false,
+  "notebook.markup.fontSize": 15,
+  "notebook.outline.showCodeCells": true,
+
+  // Readable from a distance (projector / screen share)
+  "editor.fontSize": 15,
+  "editor.minimap.enabled": false,
+  "editor.renderWhitespace": "none",
+  "editor.rulers": [],
+
+  "python.analysis.extraPaths": ["."],
+  "jupyter.notebookFileRoot": "${fileDirname}",
+
+  "files.exclude": {
+    "**/__pycache__": true,
+    "**/.ipynb_checkpoints": true
+  }
+}

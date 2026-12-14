@@ -1,0 +1,426 @@
+customer_id,full_name,email,signup_date,country,city,is_active
+C1146,Customer 146,  Customer146@Mail.COM ,2024-08-11,Spain, Santo Domingo,no
+C1225,Customer 225,  Customer225@Mail.COM ,14/05/2024,Mexico , Miami,
+C1194,Customer 194,  Customer194@Mail.COM ,13-May-2025, Dominican Republic,Santo Domingo ,true
+C1340,Customer 340,  Customer340@Mail.COM ,10/03/2024,UNITED STATES,Santiago ,N
+C1188,Customer 188,  Customer188@Mail.COM ,16-Feb-2025,United States ,-,Y
+C1142,Customer 142,  Customer142@Mail.COM ,2024-10-20,Spain,-,Y
+C1032,Customer 032,  Customer032@Mail.COM ,28-Jul-2025,UNITED STATES,madrid,no
+C1214,Customer 214,  Customer214@Mail.COM ,2024-04-22,united states, Santiago,no
+C1020,Customer 020,  Customer020@Mail.COM ,2024-03-07,mexico,Miami ,1
+C1119,Customer 119,  Customer119@Mail.COM ,17-Oct-2024,UNITED STATES, Santiago,Y
+C1392,Customer 392,  Customer392@Mail.COM ,2025-05-23,united states,bogota,1
+C1186,Customer 186,  Customer186@Mail.COM ,2024-04-12,Spain ,Mexico City,1
+C1175,Customer 175,  Customer175@Mail.COM ,29/08/2024, Mexico,Bogota ,true
+C1280,Customer 280,  Customer280@Mail.COM ,27/10/2024, United States,MIAMI,Y
+C1053,Customer 053,  Customer053@Mail.COM ,16/12/2024, Colombia,madrid,N
+C1174,Customer 174,  Customer174@Mail.COM ,26/08/2024,COLOMBIA,santiago,true
+C1275,Customer 275,  Customer275@Mail.COM ,10/02/2024, Colombia, Santo Domingo,true
+C1228,Customer 228,  Customer228@Mail.COM ,20/09/2024,spain,santiago,Y
+C1383,Customer 383,  Customer383@Mail.COM ,2025-05-19, Spain,Santo Domingo ,yes
+C1067,Customer 067,  Customer067@Mail.COM ,15/04/2025, Colombia, Santiago,true
+C1291,Customer 291,  Customer291@Mail.COM ,10-Mar-2025,Dominican Republic ,Mexico City,yes
+C1312,Customer 312,  Customer312@Mail.COM ,27-Feb-2024,colombia,santo domingo,
+C1170,Customer 170,  Customer170@Mail.COM ,28/04/2025,Spain,SANTIAGO,1
+C1161,Customer 161,  Customer161@Mail.COM ,16-May-2025,N/A,MIAMI,true
+C1160,Customer 160,  Customer160@Mail.COM ,2024-10-15,Dominican Republic ,SANTIAGO,
+C1077,Customer 077,  Customer077@Mail.COM ,12/03/2024,Mexico,Madrid,Y
+C1131,Customer 131,  Customer131@Mail.COM ,28/04/2024,N/A,santiago,yes
+C1114,Customer 114,  Customer114@Mail.COM ,03/08/2025,UNITED STATES,MEXICO CITY,true
+C1334,Customer 334,  Customer334@Mail.COM ,06-Aug-2024,MEXICO,madrid,N
+C1189,Customer 189,  Customer189@Mail.COM ,08-Apr-2024,Colombia,Mexico City ,Y
+C1339,Customer 339,  Customer339@Mail.COM ,28-Jun-2025,COLOMBIA,santo domingo,
+C1159,Customer 159,  Customer159@Mail.COM ,22/08/2024, Dominican Republic,miami,yes
+C1129,Customer 129,  Customer129@Mail.COM ,2025-07-12,Mexico,Bogota,true
+C1012,Customer 012,  Customer012@Mail.COM ,2024-08-10,COLOMBIA,miami,no
+C1215,Customer 215,  Customer215@Mail.COM ,21-Apr-2025,Mexico,-,true
+C1084,Customer 084,  Customer084@Mail.COM ,2025-02-07,colombia,MADRID,true
+C1318,Customer 318,  Customer318@Mail.COM ,12/01/2024, Dominican Republic,Madrid ,Y
+C1157,Customer 157,  Customer157@Mail.COM ,08-Jun-2024,Mexico,SANTO DOMINGO,yes
+C1089,Customer 089,  Customer089@Mail.COM ,2024-12-04,Dominican Republic,SANTIAGO,Y
+C1002,Customer 002,  Customer002@Mail.COM ,10/04/2024,United States ,SANTO DOMINGO,Y
+C1025,Customer 025,  Customer025@Mail.COM ,25-Jul-2025,Colombia,MADRID,N
+C1055,Customer 055,  Customer055@Mail.COM ,23-Nov-2024, Colombia,Bogota,1
+C1235,Customer 235,  Customer235@Mail.COM ,15-May-2024,MEXICO,Santo Domingo,Y
+C1397,Customer 397,  Customer397@Mail.COM ,2024-08-23,Colombia,Mexico City,
+C1237,Customer 237,  Customer237@Mail.COM ,17-Aug-2025, United States,SANTIAGO,Y
+C1192,Customer 192,  Customer192@Mail.COM ,07-Apr-2024,DOMINICAN REPUBLIC,-,1
+C1024,Customer 024,  Customer024@Mail.COM ,05-Aug-2025,Mexico,Santiago,
+C1217,Customer 217,  Customer217@Mail.COM ,27/11/2024,Spain ,madrid,N
+C1373,Customer 373,  Customer373@Mail.COM ,16/02/2025, Colombia,Miami ,N
+C1007,Customer 007,  Customer007@Mail.COM ,2025-07-22, Mexico,Bogota,0
+C1372,Customer 372,  Customer372@Mail.COM ,19/07/2025,DOMINICAN REPUBLIC,Madrid,N
+C1328,Customer 328,  Customer328@Mail.COM ,08/02/2025,Colombia ,MEXICO CITY,N
+C1198,Customer 198,  Customer198@Mail.COM ,31/05/2024, Spain,Santo Domingo,1
+C1005,Customer 005,  Customer005@Mail.COM ,30/01/2025,Dominican Republic,madrid,true
+C1216,Customer 216,  Customer216@Mail.COM ,01/05/2025,DOMINICAN REPUBLIC,Bogota ,1
+C1297,Customer 297,  Customer297@Mail.COM ,2025-01-03,N/A, Madrid,
+C1236,Customer 236,  Customer236@Mail.COM ,2024-01-10,N/A,Mexico City,yes
+C1265,Customer 265,  Customer265@Mail.COM ,20/06/2024,Mexico ,Miami ,no
+C1344,Customer 344,  Customer344@Mail.COM ,02-Sep-2024,Mexico ,Miami,Y
+C1336,Customer 336,  Customer336@Mail.COM ,04-Mar-2025,United States,Mexico City,1
+C1028,Customer 028,  Customer028@Mail.COM ,2024-01-19,Dominican Republic, Santo Domingo,true
+C1382,Customer 382,  Customer382@Mail.COM ,03-Feb-2024,Colombia ,Santo Domingo ,0
+C1310,Customer 310,  Customer310@Mail.COM ,21/01/2025, Spain,miami,Y
+C1230,Customer 230,  Customer230@Mail.COM ,15-Aug-2025,Colombia,Madrid,1
+C1278,Customer 278,  Customer278@Mail.COM ,27/02/2025, United States,santiago,Y
+C1232,Customer 232,  Customer232@Mail.COM ,06-Jul-2025,United States ,MEXICO CITY,yes
+C1176,Customer 176,  Customer176@Mail.COM ,2025-04-23,United States, Madrid,no
+C1069,Customer 069,  Customer069@Mail.COM ,17/08/2025, Spain,MEXICO CITY,Y
+C1314,Customer 314,  Customer314@Mail.COM ,11/06/2025,United States ,Santo Domingo,true
+C1341,Customer 341,  Customer341@Mail.COM ,26/04/2024,UNITED STATES,bogota,Y
+C1100,Customer 100,  Customer100@Mail.COM ,2024-05-04,spain,MADRID,true
+C1348,Customer 348,  Customer348@Mail.COM ,16/05/2024,N/A,Mexico City,N
+C1286,Customer 286,  Customer286@Mail.COM ,16/04/2024,COLOMBIA,MIAMI,N
+C1379,Customer 379,  Customer379@Mail.COM ,14-Apr-2024,united states,BOGOTA,true
+C1173,Customer 173,  Customer173@Mail.COM ,2024-06-20, United States,mexico city,Y
+C1070,Customer 070,  Customer070@Mail.COM ,02-Jun-2024,UNITED STATES,Madrid ,Y
+C1037,Customer 037,  Customer037@Mail.COM ,13/08/2025,UNITED STATES, Santiago,0
+C1301,Customer 301,  Customer301@Mail.COM ,31/03/2025, Mexico,MIAMI,true
+C1117,Customer 117,  Customer117@Mail.COM ,2025-07-24,DOMINICAN REPUBLIC,Bogota,Y
+C1353,Customer 353,  Customer353@Mail.COM ,25-Aug-2025,COLOMBIA,Santo Domingo ,
+C1030,Customer 030,  Customer030@Mail.COM ,2025-06-22, Spain,Bogota ,yes
+C1174,Customer 174,  Customer174@Mail.COM ,26/08/2024,COLOMBIA,santiago,true
+C1068,Customer 068,  Customer068@Mail.COM ,2024-05-21,UNITED STATES,madrid,no
+C1205,Customer 205,  Customer205@Mail.COM ,04-Jun-2024,Spain ,madrid,1
+C1282,Customer 282,  Customer282@Mail.COM ,2024-06-18,Dominican Republic,miami,true
+C1226,Customer 226,  Customer226@Mail.COM ,09-Dec-2024,colombia,SANTO DOMINGO,Y
+C1040,Customer 040,  Customer040@Mail.COM ,15-Nov-2024,mexico,Miami ,N
+C1017,Customer 017,  Customer017@Mail.COM ,12-Nov-2024, Dominican Republic, Santo Domingo,Y
+C1368,Customer 368,  Customer368@Mail.COM ,18-Mar-2024, Colombia,SANTIAGO,yes
+C1204,Customer 204,  Customer204@Mail.COM ,11/05/2025,MEXICO,MADRID,N
+C1163,Customer 163,  Customer163@Mail.COM ,2024-09-28,mexico,Bogota,Y
+C1181,Customer 181,  Customer181@Mail.COM ,14-Mar-2024,Spain,Santo Domingo,N
+C1289,Customer 289,  Customer289@Mail.COM ,19/08/2025,dominican republic,Bogota ,
+C1322,Customer 322,  Customer322@Mail.COM ,15-Jun-2025, Colombia,Santo Domingo ,Y
+C1294,Customer 294,  Customer294@Mail.COM ,11/12/2024,MEXICO,-,
+C1041,Customer 041,  Customer041@Mail.COM ,12-Jul-2025,Colombia ,MEXICO CITY,1
+C1169,Customer 169,  Customer169@Mail.COM ,25-Jan-2024,spain, Miami,true
+C1029,Customer 029,  Customer029@Mail.COM ,18/01/2024,DOMINICAN REPUBLIC,santiago,Y
+C1231,Customer 231,  Customer231@Mail.COM ,28/02/2025, Mexico,mexico city,true
+C1222,Customer 222,  Customer222@Mail.COM ,15/08/2025,N/A,Miami,Y
+C1355,Customer 355,  Customer355@Mail.COM ,2024-09-11,united states,madrid,Y
+C1281,Customer 281,  Customer281@Mail.COM ,14/04/2025,Dominican Republic,Bogota,true
+C1065,Customer 065,  Customer065@Mail.COM ,31-Jul-2025,Dominican Republic ,Santo Domingo,Y
+C1346,Customer 346,  Customer346@Mail.COM ,27/07/2025, United States,santo domingo,yes
+C1329,Customer 329,  Customer329@Mail.COM ,2025-03-12,Spain , Madrid,no
+C1094,Customer 094,  Customer094@Mail.COM ,01/02/2025,mexico,bogota,1
+C1165,Customer 165,  Customer165@Mail.COM ,2025-08-26,Dominican Republic , Mexico City,true
+C1303,Customer 303,  Customer303@Mail.COM ,26/05/2024,Dominican Republic , Bogota,0
+C1240,Customer 240,  Customer240@Mail.COM ,2025-07-21,SPAIN,Bogota,true
+C1291,Customer 291,  Customer291@Mail.COM ,10-Mar-2025,Dominican Republic ,Mexico City,yes
+C1221,Customer 221,  Customer221@Mail.COM ,2025-05-21,Dominican Republic,Santo Domingo ,true
+C1223,Customer 223,  Customer223@Mail.COM ,13-Nov-2024,Spain,MEXICO CITY,Y
+C1003,Customer 003,  Customer003@Mail.COM ,02/03/2025,dominican republic, Santo Domingo,Y
+C1197,Customer 197,  Customer197@Mail.COM ,21-Jan-2025,United States ,Mexico City,N
+C1385,Customer 385,  Customer385@Mail.COM ,29-Jul-2025, Colombia,MADRID,no
+C1332,Customer 332,  Customer332@Mail.COM ,01/05/2024,Spain,bogota,Y
+C1042,Customer 042,  Customer042@Mail.COM ,31-Mar-2025,COLOMBIA, Mexico City,yes
+C1180,Customer 180,  Customer180@Mail.COM ,13-Jan-2025,N/A,Mexico City ,true
+C1010,Customer 010,  Customer010@Mail.COM ,2024-12-16,Spain,santiago,true
+C1369,Customer 369,  Customer369@Mail.COM ,01/04/2024,Mexico, Madrid,Y
+C1306,Customer 306,  Customer306@Mail.COM ,15-Jun-2025,dominican republic,Miami,Y
+C1141,Customer 141,  Customer141@Mail.COM ,07/08/2025,spain,Mexico City ,Y
+C1150,Customer 150,  Customer150@Mail.COM ,07-Sep-2024, Colombia,Bogota,Y
+C1066,Customer 066,  Customer066@Mail.COM ,2025-07-28,Dominican Republic,SANTIAGO,Y
+C1241,Customer 241,  Customer241@Mail.COM ,2025-01-17,UNITED STATES,Mexico City,1
+C1290,Customer 290,  Customer290@Mail.COM ,21/06/2025,SPAIN,miami,true
+C1109,Customer 109,  Customer109@Mail.COM ,30/10/2024,colombia, Santo Domingo,Y
+C1371,Customer 371,  Customer371@Mail.COM ,2025-08-06,COLOMBIA,Miami ,1
+C1391,Customer 391,  Customer391@Mail.COM ,2024-02-12,UNITED STATES,-,N
+C1029,Customer 029,  Customer029@Mail.COM ,18/01/2024,DOMINICAN REPUBLIC,santiago,Y
+C1013,Customer 013,  Customer013@Mail.COM ,11/05/2024,SPAIN,Bogota ,Y
+C1227,Customer 227,  Customer227@Mail.COM ,05/07/2024, United States,MEXICO CITY,Y
+C1183,Customer 183,  Customer183@Mail.COM ,23-Aug-2025,N/A,Santiago ,no
+C1203,Customer 203,  Customer203@Mail.COM ,15-Jan-2024,Mexico ,-,yes
+C1279,Customer 279,  Customer279@Mail.COM ,30-Oct-2024,Dominican Republic ,Santiago,Y
+C1267,Customer 267,  Customer267@Mail.COM ,2024-09-12,Colombia,Santo Domingo ,true
+C1354,Customer 354,  Customer354@Mail.COM ,28/03/2025,Dominican Republic,MEXICO CITY,Y
+C1209,Customer 209,  Customer209@Mail.COM ,05-Oct-2024,Dominican Republic, Madrid,Y
+C1108,Customer 108,  Customer108@Mail.COM ,2024-07-10,United States ,bogota,true
+C1258,Customer 258,  Customer258@Mail.COM ,2025-01-03,Colombia ,MADRID,no
+C1358,Customer 358,  Customer358@Mail.COM ,04/03/2025, Mexico,Santiago ,Y
+C1035,Customer 035,  Customer035@Mail.COM ,2025-07-23,dominican republic,santiago,yes
+C1244,Customer 244,  Customer244@Mail.COM ,11-Mar-2024,spain, Mexico City,true
+C1099,Customer 099,  Customer099@Mail.COM ,07/03/2025,United States ,MIAMI,
+C1259,Customer 259,  Customer259@Mail.COM ,16/09/2024,N/A,Santiago ,N
+C1357,Customer 357,  Customer357@Mail.COM ,2024-03-02,United States,SANTIAGO,yes
+C1112,Customer 112,  Customer112@Mail.COM ,2025-07-18, Dominican Republic,-,N
+C1172,Customer 172,  Customer172@Mail.COM ,24/07/2025,COLOMBIA,bogota,1
+C1128,Customer 128,  Customer128@Mail.COM ,21/01/2024,Spain ,Santiago ,true
+C1182,Customer 182,  Customer182@Mail.COM ,07-Feb-2024,DOMINICAN REPUBLIC, Mexico City,N
+C1384,Customer 384,  Customer384@Mail.COM ,16-Jul-2025,UNITED STATES,Madrid,Y
+C1284,Customer 284,  Customer284@Mail.COM ,19-May-2025,Mexico,MEXICO CITY,1
+C1147,Customer 147,  Customer147@Mail.COM ,2025-01-25,SPAIN,Santiago,N
+C1200,Customer 200,  Customer200@Mail.COM ,20-May-2025,United States, Santo Domingo,N
+C1125,Customer 125,  Customer125@Mail.COM ,2025-01-19,United States,Miami ,1
+C1098,Customer 098,  Customer098@Mail.COM ,16/02/2025,Mexico,MADRID,Y
+C1118,Customer 118,  Customer118@Mail.COM ,20/05/2025,Mexico, Santiago,1
+C1398,Customer 398,  Customer398@Mail.COM ,08/12/2024,colombia,Santiago ,0
+C1188,Customer 188,  Customer188@Mail.COM ,16-Feb-2025,United States ,-,Y
+C1389,Customer 389,  Customer389@Mail.COM ,13/09/2024,Mexico , Bogota,N
+C1321,Customer 321,  Customer321@Mail.COM ,2024-01-10, Mexico,Bogota ,1
+C1060,Customer 060,  Customer060@Mail.COM ,2024-08-07,Spain ,MIAMI,yes
+C1256,Customer 256,  Customer256@Mail.COM ,20-Feb-2024, Colombia,Mexico City,N
+C1315,Customer 315,  Customer315@Mail.COM ,10/02/2024,colombia,santiago,yes
+C1151,Customer 151,  Customer151@Mail.COM ,27/04/2025,UNITED STATES, Bogota,true
+C1011,Customer 011,  Customer011@Mail.COM ,2025-04-20, Spain, Santo Domingo,yes
+C1283,Customer 283,  Customer283@Mail.COM ,2025-05-12,Colombia ,MIAMI,0
+C1193,Customer 193,  Customer193@Mail.COM ,20/10/2024,colombia,MEXICO CITY,Y
+C1214,Customer 214,  Customer214@Mail.COM ,2024-04-22,united states, Santiago,no
+C1261,Customer 261,  Customer261@Mail.COM ,27/07/2025,mexico,Santo Domingo,Y
+C1126,Customer 126,  Customer126@Mail.COM ,06-Mar-2025,MEXICO,Madrid ,1
+C1127,Customer 127,  Customer127@Mail.COM ,2024-03-20, Colombia,SANTO DOMINGO,0
+C1178,Customer 178,  Customer178@Mail.COM ,08-Feb-2024,mexico,SANTO DOMINGO,yes
+C1057,Customer 057,  Customer057@Mail.COM ,26-Jan-2025,Dominican Republic ,MIAMI,true
+C1365,Customer 365,  Customer365@Mail.COM ,23-Feb-2024,Spain ,-,1
+C1338,Customer 338,  Customer338@Mail.COM ,2024-06-25,DOMINICAN REPUBLIC, Bogota,N
+C1347,Customer 347,  Customer347@Mail.COM ,2024-06-03,SPAIN,bogota,N
+C1074,Customer 074,  Customer074@Mail.COM ,29-May-2025,N/A,MADRID,0
+C1274,Customer 274,  Customer274@Mail.COM ,29/07/2025,mexico,SANTIAGO,1
+C1106,Customer 106,  Customer106@Mail.COM ,2025-04-27,DOMINICAN REPUBLIC, Santo Domingo,Y
+C1091,Customer 091,  Customer091@Mail.COM ,22/03/2024,united states,Bogota,Y
+C1335,Customer 335,  Customer335@Mail.COM ,2025-07-27, Colombia,Santo Domingo ,Y
+C1345,Customer 345,  Customer345@Mail.COM ,11-Dec-2024,mexico,Madrid,Y
+C1199,Customer 199,  Customer199@Mail.COM ,2024-12-18,DOMINICAN REPUBLIC,madrid,Y
+C1023,Customer 023,  Customer023@Mail.COM ,18/10/2024,spain,-,Y
+C1212,Customer 212,  Customer212@Mail.COM ,25/03/2024,United States ,bogota,N
+C1266,Customer 266,  Customer266@Mail.COM ,25/01/2025,united states,Madrid ,1
+C1179,Customer 179,  Customer179@Mail.COM ,14-Jan-2024,COLOMBIA,bogota,true
+C1001,Customer 001,  Customer001@Mail.COM ,10/07/2024,COLOMBIA,madrid,true
+C1305,Customer 305,  Customer305@Mail.COM ,2024-06-05,Dominican Republic ,Bogota ,Y
+C1190,Customer 190,  Customer190@Mail.COM ,22-Aug-2025,colombia,santiago,Y
+C1039,Customer 039,  Customer039@Mail.COM ,2024-08-24,United States ,-,1
+C1111,Customer 111,  Customer111@Mail.COM ,08/03/2025,Colombia,Mexico City ,Y
+C1327,Customer 327,  Customer327@Mail.COM ,2024-09-08,dominican republic,-,yes
+C1371,Customer 371,  Customer371@Mail.COM ,2025-08-06,COLOMBIA,Miami ,1
+C1054,Customer 054,  Customer054@Mail.COM ,29-Oct-2024, Colombia,SANTO DOMINGO,N
+C1004,Customer 004,  Customer004@Mail.COM ,2025-06-21,N/A,MEXICO CITY,N
+C1104,Customer 104,  Customer104@Mail.COM ,23-Feb-2025,dominican republic,MEXICO CITY,yes
+C1276,Customer 276,  Customer276@Mail.COM ,11/11/2024, United States, Mexico City,N
+C1164,Customer 164,  Customer164@Mail.COM ,06/06/2024,United States,Santiago,true
+C1105,Customer 105,  Customer105@Mail.COM ,16-Aug-2024,Dominican Republic,BOGOTA,Y
+C1085,Customer 085,  Customer085@Mail.COM ,2024-07-12, Mexico, Santiago,Y
+C1264,Customer 264,  Customer264@Mail.COM ,09/10/2024,United States, Madrid,Y
+C1367,Customer 367,  Customer367@Mail.COM ,2025-05-14, Dominican Republic, Santo Domingo,true
+C1171,Customer 171,  Customer171@Mail.COM ,27/01/2024,N/A,-,Y
+C1243,Customer 243,  Customer243@Mail.COM ,07/01/2024,COLOMBIA,MADRID,Y
+C1152,Customer 152,  Customer152@Mail.COM ,05-Apr-2024,DOMINICAN REPUBLIC,MADRID,Y
+C1166,Customer 166,  Customer166@Mail.COM ,2024-07-02,colombia,santiago,Y
+C1006,Customer 006,  Customer006@Mail.COM ,15-Jun-2024,N/A,Santiago,no
+C1331,Customer 331,  Customer331@Mail.COM ,07/03/2024,COLOMBIA, Mexico City,0
+C1090,Customer 090,  Customer090@Mail.COM ,12/03/2025,MEXICO,MEXICO CITY,Y
+C1320,Customer 320,  Customer320@Mail.COM ,20/12/2024,mexico, Bogota,1
+C1156,Customer 156,  Customer156@Mail.COM ,22/05/2025,Mexico,Mexico City,true
+C1253,Customer 253,  Customer253@Mail.COM ,20/08/2024,COLOMBIA,bogota,1
+C1082,Customer 082,  Customer082@Mail.COM ,2025-02-24, Spain,Miami,true
+C1398,Customer 398,  Customer398@Mail.COM ,08/12/2024,colombia,Santiago ,0
+C1071,Customer 071,  Customer071@Mail.COM ,07/02/2025,Mexico, Santo Domingo,Y
+C1328,Customer 328,  Customer328@Mail.COM ,08/02/2025,Colombia ,MEXICO CITY,N
+C1396,Customer 396,  Customer396@Mail.COM ,2024-07-13, United States,SANTIAGO,no
+C1087,Customer 087,  Customer087@Mail.COM ,2025-07-09, Mexico, Bogota,1
+C1300,Customer 300,  Customer300@Mail.COM ,28-Mar-2024,MEXICO,madrid,
+C1064,Customer 064,  Customer064@Mail.COM ,06/03/2025,N/A,Madrid,
+C1014,Customer 014,  Customer014@Mail.COM ,26-Aug-2025,COLOMBIA,SANTIAGO,no
+C1352,Customer 352,  Customer352@Mail.COM ,30/12/2024,mexico, Madrid,yes
+C1251,Customer 251,  Customer251@Mail.COM ,04-Mar-2024,Colombia , Santo Domingo,1
+C1018,Customer 018,  Customer018@Mail.COM ,17/05/2024, Mexico,Miami,
+C1324,Customer 324,  Customer324@Mail.COM ,01-May-2025,DOMINICAN REPUBLIC,Santo Domingo ,no
+C1330,Customer 330,  Customer330@Mail.COM ,13-Mar-2025,Spain,mexico city,Y
+C1262,Customer 262,  Customer262@Mail.COM ,2025-04-27,united states,bogota,0
+C1343,Customer 343,  Customer343@Mail.COM ,05/06/2024,MEXICO,Madrid,N
+C1153,Customer 153,  Customer153@Mail.COM ,24/04/2025,Mexico,Bogota,0
+C1370,Customer 370,  Customer370@Mail.COM ,07/05/2025,colombia,Bogota ,N
+C1103,Customer 103,  Customer103@Mail.COM ,02-Jun-2024,Spain , Santiago,yes
+C1364,Customer 364,  Customer364@Mail.COM ,07-Apr-2024,Dominican Republic ,santiago,yes
+C1154,Customer 154,  Customer154@Mail.COM ,09-Jun-2024,Colombia ,SANTIAGO,N
+C1313,Customer 313,  Customer313@Mail.COM ,2025-08-10,mexico,Miami ,yes
+C1120,Customer 120,  Customer120@Mail.COM ,26-May-2024,Mexico ,Santiago,1
+C1382,Customer 382,  Customer382@Mail.COM ,03-Feb-2024,Colombia ,Santo Domingo ,0
+C1277,Customer 277,  Customer277@Mail.COM ,06/12/2024,Colombia, Bogota,true
+C1144,Customer 144,  Customer144@Mail.COM ,02-Feb-2024,Colombia ,Mexico City ,true
+C1317,Customer 317,  Customer317@Mail.COM ,03/01/2024,Mexico ,Bogota ,true
+C1044,Customer 044,  Customer044@Mail.COM ,2025-02-02, Dominican Republic,MADRID,0
+C1113,Customer 113,  Customer113@Mail.COM ,17/05/2024,Spain,Madrid,true
+C1134,Customer 134,  Customer134@Mail.COM ,01-Jun-2025,Colombia ,santiago,true
+C1220,Customer 220,  Customer220@Mail.COM ,29/01/2024,united states,SANTO DOMINGO,Y
+C1140,Customer 140,  Customer140@Mail.COM ,05-Oct-2024,colombia,Santo Domingo,true
+C1093,Customer 093,  Customer093@Mail.COM ,24/12/2024, Spain,mexico city,yes
+C1101,Customer 101,  Customer101@Mail.COM ,11-Dec-2024,SPAIN, Bogota,Y
+C1210,Customer 210,  Customer210@Mail.COM ,2024-10-15,dominican republic,bogota,Y
+C1133,Customer 133,  Customer133@Mail.COM ,13-Feb-2024, Dominican Republic,miami,1
+C1005,Customer 005,  Customer005@Mail.COM ,30/01/2025,Dominican Republic,madrid,true
+C1269,Customer 269,  Customer269@Mail.COM ,31/03/2025,dominican republic,BOGOTA,Y
+C1130,Customer 130,  Customer130@Mail.COM ,2024-05-16,Colombia,Santiago,yes
+C1079,Customer 079,  Customer079@Mail.COM ,28-Mar-2024,Dominican Republic, Miami,
+C1339,Customer 339,  Customer339@Mail.COM ,28-Jun-2025,COLOMBIA,santo domingo,
+C1155,Customer 155,  Customer155@Mail.COM ,2025-05-18,Spain ,Madrid,Y
+C1115,Customer 115,  Customer115@Mail.COM ,15/06/2025,united states,mexico city,0
+C1285,Customer 285,  Customer285@Mail.COM ,12-Jan-2024, United States, Santo Domingo,Y
+C1298,Customer 298,  Customer298@Mail.COM ,29/03/2025,Spain ,miami,Y
+C1206,Customer 206,  Customer206@Mail.COM ,31-Jan-2024, Dominican Republic,Mexico City,true
+C1184,Customer 184,  Customer184@Mail.COM ,2024-04-21, Dominican Republic,-,true
+C1268,Customer 268,  Customer268@Mail.COM ,06/02/2025, Colombia,BOGOTA,Y
+C1270,Customer 270,  Customer270@Mail.COM ,01/04/2025,Mexico ,bogota,Y
+C1242,Customer 242,  Customer242@Mail.COM ,08/03/2025,Colombia,-,N
+C1333,Customer 333,  Customer333@Mail.COM ,17-May-2025,Mexico ,Miami,yes
+C1009,Customer 009,  Customer009@Mail.COM ,21/04/2024,Colombia , Miami,no
+C1045,Customer 045,  Customer045@Mail.COM ,12-Feb-2025,Spain, Madrid,N
+C1342,Customer 342,  Customer342@Mail.COM ,27/07/2024, Mexico,Miami,true
+C1349,Customer 349,  Customer349@Mail.COM ,23/03/2024,SPAIN,Mexico City,1
+C1242,Customer 242,  Customer242@Mail.COM ,08/03/2025,Colombia,-,N
+C1036,Customer 036,  Customer036@Mail.COM ,2024-09-21,N/A, Mexico City,N
+C1048,Customer 048,  Customer048@Mail.COM ,27/04/2024,Dominican Republic,bogota,Y
+C1145,Customer 145,  Customer145@Mail.COM ,2024-09-28,COLOMBIA,miami,1
+C1122,Customer 122,  Customer122@Mail.COM ,05/06/2024,UNITED STATES,BOGOTA,1
+C1388,Customer 388,  Customer388@Mail.COM ,01/01/2025,SPAIN,Mexico City ,true
+C1304,Customer 304,  Customer304@Mail.COM ,2025-01-14,spain,MIAMI,N
+C1309,Customer 309,  Customer309@Mail.COM ,06/04/2024,COLOMBIA,Mexico City ,true
+C1197,Customer 197,  Customer197@Mail.COM ,21-Jan-2025,United States ,Mexico City,N
+C1257,Customer 257,  Customer257@Mail.COM ,2024-09-26,United States ,Miami,true
+C1139,Customer 139,  Customer139@Mail.COM ,2024-09-08,Dominican Republic ,Santiago ,1
+C1390,Customer 390,  Customer390@Mail.COM ,18/03/2025,UNITED STATES,Santo Domingo ,true
+C1350,Customer 350,  Customer350@Mail.COM ,17-Apr-2025, Mexico,Mexico City ,Y
+C1107,Customer 107,  Customer107@Mail.COM ,28-Mar-2025,United States,Madrid ,Y
+C1008,Customer 008,  Customer008@Mail.COM ,2024-01-06, Colombia, Santo Domingo,Y
+C1342,Customer 342,  Customer342@Mail.COM ,27/07/2024, Mexico,Miami,true
+C1399,Customer 399,  Customer399@Mail.COM ,06/01/2025,Spain, Madrid,Y
+C1386,Customer 386,  Customer386@Mail.COM ,26/03/2024,United States , Santo Domingo,true
+C1191,Customer 191,  Customer191@Mail.COM ,2024-03-11,MEXICO,miami,yes
+C1234,Customer 234,  Customer234@Mail.COM ,19-Aug-2024,dominican republic, Mexico City,1
+C1021,Customer 021,  Customer021@Mail.COM ,18/03/2025,Spain,MADRID,N
+C1395,Customer 395,  Customer395@Mail.COM ,05-Dec-2024,colombia,Madrid,1
+C1272,Customer 272,  Customer272@Mail.COM ,2024-08-21, Colombia, Bogota,no
+C1366,Customer 366,  Customer366@Mail.COM ,04/03/2025, Colombia,santo domingo,no
+C1227,Customer 227,  Customer227@Mail.COM ,05/07/2024, United States,MEXICO CITY,Y
+C1307,Customer 307,  Customer307@Mail.COM ,01/05/2024,MEXICO, Madrid,Y
+C1078,Customer 078,  Customer078@Mail.COM ,2025-03-28,spain,Miami ,true
+C1046,Customer 046,  Customer046@Mail.COM ,05-Dec-2024,Spain , Miami,true
+C1356,Customer 356,  Customer356@Mail.COM ,03/01/2024,Dominican Republic, Mexico City,N
+C1375,Customer 375,  Customer375@Mail.COM ,2025-03-01, Spain,Bogota ,1
+C1337,Customer 337,  Customer337@Mail.COM ,05-Feb-2024,COLOMBIA,SANTO DOMINGO,Y
+C1381,Customer 381,  Customer381@Mail.COM ,02/12/2024,dominican republic,bogota,yes
+C1219,Customer 219,  Customer219@Mail.COM ,14-Feb-2024, Mexico,Miami ,no
+C1376,Customer 376,  Customer376@Mail.COM ,2024-03-13,mexico,mexico city,1
+C1249,Customer 249,  Customer249@Mail.COM ,2025-05-12,Dominican Republic ,Bogota,Y
+C1135,Customer 135,  Customer135@Mail.COM ,2024-11-10,Spain ,miami,yes
+C1201,Customer 201,  Customer201@Mail.COM ,2024-03-20,Mexico,Bogota,true
+C1394,Customer 394,  Customer394@Mail.COM ,10-Jul-2024,mexico,santiago,true
+C1110,Customer 110,  Customer110@Mail.COM ,21-Jul-2025, Mexico,mexico city,Y
+C1321,Customer 321,  Customer321@Mail.COM ,2024-01-10, Mexico,Bogota ,1
+C1063,Customer 063,  Customer063@Mail.COM ,08-Feb-2024,spain, Santiago,
+C1292,Customer 292,  Customer292@Mail.COM ,04/10/2024,Colombia ,mexico city,yes
+C1092,Customer 092,  Customer092@Mail.COM ,2025-03-30, Colombia,Bogota ,Y
+C1245,Customer 245,  Customer245@Mail.COM ,2024-11-12,spain,MADRID,Y
+C1062,Customer 062,  Customer062@Mail.COM ,30-Dec-2024,COLOMBIA,Madrid ,N
+C1000,Customer 000,  Customer000@Mail.COM ,27-Jun-2025,DOMINICAN REPUBLIC,Miami,1
+C1027,Customer 027,  Customer027@Mail.COM ,2025-01-11,United States,Santiago,1
+C1393,Customer 393,  Customer393@Mail.COM ,2025-08-27,Spain ,bogota,0
+C1250,Customer 250,  Customer250@Mail.COM ,01-Dec-2024, Spain,Mexico City ,Y
+C1177,Customer 177,  Customer177@Mail.COM ,2024-10-04,Colombia ,Santo Domingo ,N
+C1187,Customer 187,  Customer187@Mail.COM ,24-Mar-2025,Mexico ,Santiago ,yes
+C1148,Customer 148,  Customer148@Mail.COM ,18/12/2024,COLOMBIA,-,yes
+C1239,Customer 239,  Customer239@Mail.COM ,12-Jan-2025,N/A, Santo Domingo,yes
+C1377,Customer 377,  Customer377@Mail.COM ,17/11/2024, United States,Bogota ,yes
+C1374,Customer 374,  Customer374@Mail.COM ,28/08/2025, Mexico, Miami,Y
+C1078,Customer 078,  Customer078@Mail.COM ,2025-03-28,spain,Miami ,true
+C1158,Customer 158,  Customer158@Mail.COM ,2025-06-14,Spain ,mexico city,N
+C1143,Customer 143,  Customer143@Mail.COM ,11/01/2024,United States ,SANTIAGO,Y
+C1273,Customer 273,  Customer273@Mail.COM ,24-Sep-2024,Spain ,Madrid,true
+C1059,Customer 059,  Customer059@Mail.COM ,30-Jul-2025,MEXICO,miami,true
+C1202,Customer 202,  Customer202@Mail.COM ,2024-09-13,UNITED STATES,madrid,
+C1387,Customer 387,  Customer387@Mail.COM ,21-Aug-2025,spain,Miami ,Y
+C1208,Customer 208,  Customer208@Mail.COM ,26-Jun-2024,MEXICO,-,true
+C1362,Customer 362,  Customer362@Mail.COM ,02-Apr-2024,Dominican Republic,bogota,yes
+C1149,Customer 149,  Customer149@Mail.COM ,01/09/2025,DOMINICAN REPUBLIC,miami,no
+C1123,Customer 123,  Customer123@Mail.COM ,2024-10-20,SPAIN,-,Y
+C1311,Customer 311,  Customer311@Mail.COM ,2024-03-10,Mexico,-,
+C1016,Customer 016,  Customer016@Mail.COM ,27/02/2025,united states,Mexico City ,true
+C1224,Customer 224,  Customer224@Mail.COM ,10/03/2024, Dominican Republic,santiago,no
+C1378,Customer 378,  Customer378@Mail.COM ,10/10/2024,Colombia , Santo Domingo,no
+C1229,Customer 229,  Customer229@Mail.COM ,19-Jun-2024,Dominican Republic,Bogota,
+C1308,Customer 308,  Customer308@Mail.COM ,2024-06-08,COLOMBIA, Bogota,Y
+C1122,Customer 122,  Customer122@Mail.COM ,05/06/2024,UNITED STATES,BOGOTA,1
+C1097,Customer 097,  Customer097@Mail.COM ,2024-05-29,spain,Mexico City,Y
+C1125,Customer 125,  Customer125@Mail.COM ,2025-01-19,United States,Miami ,1
+C1061,Customer 061,  Customer061@Mail.COM ,2024-08-20,COLOMBIA,SANTO DOMINGO,1
+C1081,Customer 081,  Customer081@Mail.COM ,09-Sep-2024,SPAIN,MEXICO CITY,1
+C1017,Customer 017,  Customer017@Mail.COM ,12-Nov-2024, Dominican Republic, Santo Domingo,Y
+C1324,Customer 324,  Customer324@Mail.COM ,01-May-2025,DOMINICAN REPUBLIC,Santo Domingo ,no
+C1056,Customer 056,  Customer056@Mail.COM ,08-Jan-2025,UNITED STATES, Miami,N
+C1019,Customer 019,  Customer019@Mail.COM ,2025-06-15,mexico,santiago,true
+C1086,Customer 086,  Customer086@Mail.COM ,08/03/2025,SPAIN,Madrid,1
+C1326,Customer 326,  Customer326@Mail.COM ,02/03/2024,MEXICO, Bogota,Y
+C1246,Customer 246,  Customer246@Mail.COM ,2024-07-13,spain,Miami,yes
+C1137,Customer 137,  Customer137@Mail.COM ,10-May-2024,MEXICO, Santiago,yes
+C1316,Customer 316,  Customer316@Mail.COM ,07/05/2024, Spain,Mexico City,true
+C1034,Customer 034,  Customer034@Mail.COM ,28-Aug-2025, Colombia, Bogota,Y
+C1296,Customer 296,  Customer296@Mail.COM ,25/08/2025,SPAIN,santiago,1
+C1138,Customer 138,  Customer138@Mail.COM ,25-Aug-2024,Spain, Bogota,N
+C1254,Customer 254,  Customer254@Mail.COM ,26-Apr-2025,United States , Madrid,Y
+C1076,Customer 076,  Customer076@Mail.COM ,13/10/2024,Colombia, Santiago,yes
+C1026,Customer 026,  Customer026@Mail.COM ,23/05/2024,Spain , Santiago,1
+C1288,Customer 288,  Customer288@Mail.COM ,28-Sep-2024,united states, Bogota,Y
+C1043,Customer 043,  Customer043@Mail.COM ,09-Nov-2024,Dominican Republic , Madrid,yes
+C1096,Customer 096,  Customer096@Mail.COM ,17-Jan-2024,MEXICO,SANTIAGO,N
+C1083,Customer 083,  Customer083@Mail.COM ,2024-06-16,dominican republic,Santo Domingo ,yes
+C1252,Customer 252,  Customer252@Mail.COM ,2025-08-11, Dominican Republic, Santiago,Y
+C1361,Customer 361,  Customer361@Mail.COM ,2025-05-13,Spain,Santo Domingo ,no
+C1185,Customer 185,  Customer185@Mail.COM ,2024-05-29,Mexico,Madrid,Y
+C1073,Customer 073,  Customer073@Mail.COM ,28/09/2024,Spain,BOGOTA,0
+C1248,Customer 248,  Customer248@Mail.COM ,2024-07-25,united states,Santiago ,1
+C1247,Customer 247,  Customer247@Mail.COM ,28/06/2025,Mexico ,Miami,1
+C1233,Customer 233,  Customer233@Mail.COM ,2024-09-01,MEXICO,Bogota ,yes
+C1271,Customer 271,  Customer271@Mail.COM ,2024-03-17,Dominican Republic,santo domingo,true
+C1136,Customer 136,  Customer136@Mail.COM ,05/07/2024, Colombia, Santo Domingo,true
+C1295,Customer 295,  Customer295@Mail.COM ,31/05/2025,United States ,Bogota,no
+C1049,Customer 049,  Customer049@Mail.COM ,27/02/2024,MEXICO,SANTIAGO,yes
+C1207,Customer 207,  Customer207@Mail.COM ,2024-08-11,spain,SANTIAGO,Y
+C1372,Customer 372,  Customer372@Mail.COM ,19/07/2025,DOMINICAN REPUBLIC,Madrid,N
+C1284,Customer 284,  Customer284@Mail.COM ,19-May-2025,Mexico,MEXICO CITY,1
+C1132,Customer 132,  Customer132@Mail.COM ,02-Apr-2024, Mexico,Miami ,Y
+C1050,Customer 050,  Customer050@Mail.COM ,02/05/2025,united states, Santo Domingo,Y
+C1238,Customer 238,  Customer238@Mail.COM ,27-Apr-2025,Dominican Republic,miami,yes
+C1052,Customer 052,  Customer052@Mail.COM ,26/04/2024, Colombia,madrid,true
+C1080,Customer 080,  Customer080@Mail.COM ,03/07/2024,mexico,santo domingo,true
+C1031,Customer 031,  Customer031@Mail.COM ,2025-08-25,DOMINICAN REPUBLIC, Bogota,yes
+C1121,Customer 121,  Customer121@Mail.COM ,2025-01-02,DOMINICAN REPUBLIC,MIAMI,
+C1211,Customer 211,  Customer211@Mail.COM ,22-Sep-2024, Mexico, Bogota,Y
+C1351,Customer 351,  Customer351@Mail.COM ,2025-02-02,united states,Mexico City ,yes
+C1302,Customer 302,  Customer302@Mail.COM ,04-Jul-2024,SPAIN,Mexico City ,true
+C1196,Customer 196,  Customer196@Mail.COM ,2024-06-16,mexico,madrid,Y
+C1088,Customer 088,  Customer088@Mail.COM ,02/12/2024,Dominican Republic ,Mexico City,1
+C1325,Customer 325,  Customer325@Mail.COM ,12/07/2024,Colombia, Madrid,true
+C1323,Customer 323,  Customer323@Mail.COM ,2024-10-17,UNITED STATES,-,N
+C1255,Customer 255,  Customer255@Mail.COM ,2025-03-27, Colombia,MEXICO CITY,yes
+C1380,Customer 380,  Customer380@Mail.COM ,29/02/2024,COLOMBIA, Miami,true
+C1058,Customer 058,  Customer058@Mail.COM ,25-May-2024,Mexico ,santo domingo,0
+C1033,Customer 033,  Customer033@Mail.COM ,2025-05-10,COLOMBIA,Mexico City ,1
+C1038,Customer 038,  Customer038@Mail.COM ,2024-02-01,United States,Madrid ,1
+C1359,Customer 359,  Customer359@Mail.COM ,18-May-2025,United States , Madrid,Y
+C1051,Customer 051,  Customer051@Mail.COM ,2025-01-01,COLOMBIA,madrid,N
+C1363,Customer 363,  Customer363@Mail.COM ,03-Oct-2024, Mexico,bogota,Y
+C1260,Customer 260,  Customer260@Mail.COM ,08/03/2025,Spain ,santiago,true
+C1102,Customer 102,  Customer102@Mail.COM ,2025-02-06,COLOMBIA,Bogota ,true
+C1195,Customer 195,  Customer195@Mail.COM ,2024-08-05,Spain ,mexico city,N
+C1167,Customer 167,  Customer167@Mail.COM ,15-Mar-2025,Mexico , Madrid,yes
+C1293,Customer 293,  Customer293@Mail.COM ,04/10/2024,UNITED STATES,MEXICO CITY,
+C1116,Customer 116,  Customer116@Mail.COM ,08-Feb-2025,spain,Bogota ,Y
+C1124,Customer 124,  Customer124@Mail.COM ,28/08/2024,colombia, Miami,true
+C1172,Customer 172,  Customer172@Mail.COM ,24/07/2025,COLOMBIA,bogota,1
+C1218,Customer 218,  Customer218@Mail.COM ,10-Mar-2024,United States ,MADRID,1
+C1287,Customer 287,  Customer287@Mail.COM ,14-Aug-2025, Mexico,Santo Domingo,N
+C1319,Customer 319,  Customer319@Mail.COM ,06-Feb-2024,united states,MEXICO CITY,N
+C1047,Customer 047,  Customer047@Mail.COM ,29-Feb-2024,Colombia,mexico city,1
+C1213,Customer 213,  Customer213@Mail.COM ,2024-11-01, Spain,MADRID,Y
+C1223,Customer 223,  Customer223@Mail.COM ,13-Nov-2024,Spain,MEXICO CITY,Y
+C1095,Customer 095,  Customer095@Mail.COM ,22-Nov-2024, Spain,Mexico City,Y
+C1162,Customer 162,  Customer162@Mail.COM ,24-Feb-2024,Spain ,MIAMI,Y
+C1263,Customer 263,  Customer263@Mail.COM ,2024-02-14,Colombia ,SANTIAGO,
+C1360,Customer 360,  Customer360@Mail.COM ,2024-12-13,United States,santiago,yes
+C1075,Customer 075,  Customer075@Mail.COM ,2024-01-21,COLOMBIA,Mexico City ,true
+C1299,Customer 299,  Customer299@Mail.COM ,2024-03-06,Dominican Republic , Santo Domingo,Y
+C1022,Customer 022,  Customer022@Mail.COM ,2025-02-10,United States,SANTIAGO,true
+C1072,Customer 072,  Customer072@Mail.COM ,2025-08-10,spain,BOGOTA,Y
+C1015,Customer 015,  Customer015@Mail.COM ,29-Nov-2024,United States ,Santiago ,1
+C1168,Customer 168,  Customer168@Mail.COM ,2024-10-21,Dominican Republic ,Bogota ,yes

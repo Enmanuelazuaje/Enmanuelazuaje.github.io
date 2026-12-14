@@ -1,0 +1,41 @@
+product_id,product_name,category,unit_cost,launch_date
+P200,Sports item 00, Sports,USD 52.54,2023-09-10
+P201,Home item 01, Home,  34.49  ,2023-01-01
+P202,Clothing item 02,Clothing ,USD 21.21,27-Feb-2023
+P203,Electronics item 03, Electronics,  162.51  ,2023-08-15
+P204,Electronics item 04,ELECTRONICS,USD 165.55,20/05/2023
+P205,Books item 05,Books ,"$ 10,60",19-Dec-2022
+P206,Home item 06,HOME,31.54,16/03/2023
+P207,Books item 07, Books,11.56,2022-12-18
+P208,Clothing item 08,CLOTHING,"$ 31,32",25-Jan-2023
+P209,Clothing item 09,Clothing,"$ 19,92",2023-04-09
+P210,Books item 10, Books,8.82,10-Apr-2023
+P211,Sports item 11,Sports,  50.74  ,2022-12-31
+P212,Sports item 12,Sports,"$ 64,99",10-Feb-2023
+P213,Electronics item 13,Electronics ,182.98,17-Oct-2023
+P214,Sports item 14,Sports,"$ 56,43",21/10/2023
+P215,Home item 15,home,"$ 43,59",24-Sep-2023
+P216,Clothing item 16,clothing,  22.94  ,15-Nov-2023
+P217,Electronics item 17,electronics,  162.92  ,2022-12-07
+P218,Books item 18,Books,  11.31  ,05-Apr-2023
+P219,Sports item 19,Sports ,USD 71.87,11/02/2023
+P220,Electronics item 20,Electronics ,"$ 222,99",12-Dec-2023
+P221,Books item 21,Books,9.08,13/01/2023
+P222,Clothing item 22,Clothing ,USD 22.67,2023-04-30
+P223,Books item 23,Books ,  10.25  ,21-Mar-2023
+P224,Electronics item 24,Electronics ,USD 156.13,22-Dec-2023
+P225,Sports item 25,Sports ,"$ 48,42",20-Mar-2023
+P226,Sports item 26,Sports ,  56.19  ,2023-04-28
+P227,Books item 27,BOOKS,USD 8.19,2023-03-04
+P228,Electronics item 28,electronics,"$ 208,32",19/11/2023
+P229,Books item 29,Books,"$ 10,12",2023-07-12
+P230,Books item 30,Books ,USD 11.10,23/05/2023
+P231,Books item 31,Books ,USD 11.86,11/08/2023
+P232,Books item 32,Books ,"$ 11,51",2023-05-03
+P233,Clothing item 33,Clothing,  24.92  ,19-Jan-2023
+P234,Home item 34, Home,"$ 35,73",19-Dec-2023
+P235,Electronics item 35, Electronics,USD 247.11,27-Jun-2023
+P236,Sports item 36,Sports,USD 74.42,07-May-2023
+P237,Home item 37,HOME,33.83,13-Dec-2022
+P238,Books item 38,books,USD 11.00,21-Sep-2023
+P239,Books item 39, Books,"$ 10,87",2023-05-21

@@ -1,0 +1,28 @@
+{
+  // Notebook in presentation mode: no visual noise around the content
+  "notebook.output.scrolling": false,
+  "notebook.output.textLineLimit": 40,
+  "notebook.lineNumbers": "off",
+  "notebook.globalToolbar": true,
+  "notebook.markup.fontSize": 15,
+  "notebook.outline.showCodeCells": true,
+
+  // Readable from a distance (projector / screen share)
+  "editor.fontSize": 15,
+  "editor.minimap.enabled": false,
+  "editor.rulers": [],
+
+  // SQL files are the deliverable here — keep them legible
+  "[sql]": {
+    "editor.tabSize": 4,
+    "editor.wordWrap": "off"
+  },
+
+  "python.analysis.extraPaths": ["."],
+  "jupyter.notebookFileRoot": "${fileDirname}",
+
+  "files.exclude": {
+    "**/__pycache__": true,
+    "**/.ipynb_checkpoints": true
+  }
+}

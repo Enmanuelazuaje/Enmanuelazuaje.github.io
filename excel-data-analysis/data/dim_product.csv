@@ -1,0 +1,25 @@
+sku,product_name,category,sub_category,unit_cost,list_price,launch_date,lifecycle_status
+LAP-1001,UltraBook 14 Pro,Laptops,Ultraportable,720.00,1299.00,2023-03-14,Active
+LAP-1002,UltraBook 16 Max,Laptops,Ultraportable,980.00,1799.00,2023-09-05,Active
+LAP-1003,WorkMate 15,Laptops,Business,540.00,949.00,2022-06-21,Active
+LAP-1004,GameForce 17,Laptops,Gaming,1150.00,1999.00,2024-01-18,Active
+LAP-1005,EduBook 11,Laptops,Entry,260.00,0.00,2022-02-09,Discontinued
+MON-2001,ClearView 24 FHD,Monitors,Office,95.00,179.00,2022-04-12,Active
+MON-2002,ClearView 27 QHD,Monitors,Office,165.00,299.00,2023-01-30,Active
+MON-2003,ClearView 32 4K,Monitors,Creator,290.00,529.00,2023-11-07,Active
+MON-2004,UltraWide 34,Monitors,Creator,380.00,699.00,2024-04-22,Active
+AUD-3001,SoundPod Wireless,Audio,Headsets,38.00,89.00,2022-08-15,Active
+AUD-3002,SoundPod Pro ANC,Audio,Headsets,92.00,199.00,2023-05-26,Active
+AUD-3003,DeskMic Studio,Audio,Recording,61.00,129.00,2023-07-11,Active
+AUD-3004,BoomBar 2.1,Audio,Speakers,74.00,149.00,2022-10-03,Active
+ACC-4001,MechType K87,Accessories,Input,42.00,99.00,2023-02-17,Active
+ACC-4002,GlideMouse Ergo,Accessories,Input,21.00,49.00,2022-05-09,Active
+ACC-4003,DockHub 11-in-1,Accessories,Connectivity,55.00,119.00,2023-08-28,Active
+ACC-4004,Laptop Stand Alu,Accessories,Ergonomics,18.00,45.00,2022-09-19,Active
+ACC-4005,USB-C Cable 2m,Accessories,Connectivity,4.00,15.00,2022-01-25,Active
+ACC-4006,Webcam 1080p,Accessories,Video,26.00,69.00,2023-04-06,Active
+NET-5001,MeshRouter AX3000,Networking,Routers,88.00,179.00,2023-06-13,Active
+NET-5002,MeshNode Add-on,Networking,Routers,47.00,99.00,2023-06-13,Active
+NET-5003,Switch 8-Port GbE,Networking,Switching,29.00,69.00,2022-11-02,Active
+NET-5004,PowerLine Kit,Networking,Extenders,34.00,79.00,2022-07-30,Active
+NET-5005,WiFi6 USB Adapter,Networking,Adapters,12.00,35.00,2024-02-14,Active

@@ -1,0 +1,1266 @@
+Order ID,Purchase  Date,category ,City,Channel,Unit Price,QUANTITY,cost_unit,Customer Email,Rating
+P-10758,03-Apr-2024,home,La Romana,App,  89.74  ,2,52.84,  Customer212@Mail.COM ,4
+P-10065,25-Aug-2024, SPORTS,Santiago,App,149.23,2,69.79,  Customer179@Mail.COM ,2
+P-10485,18-Jun-2024, SPORTS,Bávaro,App,138.92,5,65.44,  Customer101@Mail.COM ,3
+P-10425,25-May-2024,CLOTHING,Bávaro,Store,29.94,4,15.65,  Customer163@Mail.COM ,5
+P-11198,2025-08-09,home,La Romana,App,  53.45  ,2,38.77,  Customer120@Mail.COM ,4
+P-10290,12-Aug-2025,Clothing,La Romana,-,  113.26  ,1,79.92,  Customer259@Mail.COM ,4
+P-10506,22-Jan-2025, Electronics,Santiago,App,  397.67  ,4,203.01,  Customer219@Mail.COM ,2
+P-10121,2025-05-02, Clothing,La Romana,Store,,5,43.15,  Customer186@Mail.COM ,4
+P-11015,2025-09-03,Electronics,Santiago,Web,USD 512.36,4,256.79,  Customer187@Mail.COM ,3
+P-10574,2024-01-06,home,Puerto Plata,Store,  74.51  ,5,37.87,  Customer195@Mail.COM ,3
+P-10563,12-May-2024,Electronics,Santo Domingo,App,USD 331.39,4,216.22,  Customer264@Mail.COM ,4
+P-10350,24-Jan-2025,HOME ,Santo Domingo,Web,  88.04  ,3,61.27,  Customer153@Mail.COM ,no data
+P-11082,30-Nov-2025,Sports,Santiago,Web,  92.85  ,1,60.86,  Customer248@Mail.COM ,4
+P-10263,06-Nov-2025,Home,Puerto Plata,App,USD 106.64,3,69.91,  Customer165@Mail.COM ,4
+P-10119,24-Mar-2024,Books,Puerto Plata,Web,USD 13.89,2,7.2,  Customer165@Mail.COM ,no data
+P-11111,2024-06-18, Clothing,Santiago,Store,USD 33.73,2,23.88,  Customer87@Mail.COM ,4
+P-10730,2025-06-16,Sports,Santiago,Web,  162.90  ,2,106.41,  Customer119@Mail.COM ,1
+P-10892,2025-01-16,HOME ,La Romana,Store,"$ 72,78",3,44.25,  Customer81@Mail.COM ,no data
+P-10694,2024-03-06,CLOTHING,La Romana,Web,  71.08  ,4,39.79,  Customer13@Mail.COM ,5
+P-10173,11-Jun-2025,sports,Bávaro,Web,110.52,2,64.26,  Customer74@Mail.COM ,no data
+P-10523,2025-08-25,electronics,Bávaro,Web,USD 265.01,4,197.22,  Customer69@Mail.COM ,5
+P-10216,27/02/2024, Books,Santo Domingo,Store,"$ 18,18",5,9.25,  Customer287@Mail.COM ,4
+P-10736,2025-06-17, Electronics,La Romana,Store,"$ 330,38",5,166.24,  Customer12@Mail.COM ,3
+P-10370,2024-09-01,clothing ,Santiago,Web,  59.17  ,4,42.69,  Customer153@Mail.COM ,4
+P-10193,2024-09-21,Electronics,Santo Domingo,Store,333.11,5,209.08,  Customer77@Mail.COM ,4
+P-11013,17-Aug-2024,CLOTHING,Puerto Plata,-,37.63,3,21.38,  Customer244@Mail.COM ,no data
+P-10585,06/11/2025,Sports,Santiago,-,120.38,3,75.92,  Customer276@Mail.COM ,4
+P-10843,27/01/2024,electronics,Bávaro,Web,USD 713.99,3,334.95,  Customer63@Mail.COM ,2
+P-10057,22/04/2024,clothing ,La Romana,App,72.38,4,52.75,  Customer29@Mail.COM ,5
+P-10229,2024-05-09,Clothing,Bávaro,Web,79.50,4,47.87,  Customer281@Mail.COM ,4
+P-10399,14/08/2024,Clothing,Santo Domingo,Store,USD 72.16,5,45.77,  Customer224@Mail.COM ,3
+P-10019,2024-11-24,electronics,Santo Domingo,Store,USD 456.10,5,295.55,  Customer217@Mail.COM ,5
+P-10934,2024-11-19, Electronics,N/A,Store,  635.46  ,5,315.33,  Customer15@Mail.COM ,4
+P-10143,25-Oct-2024,electronics,La Romana,Web,USD 688.29,4,391.1,  Customer74@Mail.COM ,5
+P-10197,27-Mar-2024,Electronics,Puerto Plata,-,293.93,3,180.67,  Customer48@Mail.COM ,5
+P-10314,27-Jun-2024,Books,Santiago,Web,  12.36  ,5000,7.57,  Customer225@Mail.COM ,3
+P-10456,18/04/2024, Books,Santo Domingo,Web,"$ 24,72",4,12.99,  Customer217@Mail.COM ,2
+P-10557,30-Sep-2025,electronics,Santiago,Web,412.32,3,,  Customer137@Mail.COM ,5
+P-10548,11-Jan-2025,Clothing,N/A,Web,"$ 67,53",4,42.84,  Customer247@Mail.COM ,3
+P-10913,2025-12-16,Sports ,Santo Domingo,Web,106.94,5000,79.27,  Customer138@Mail.COM ,1
+P-10708,13/12/2024,Electronics ,La Romana,Web,"$ 405,09",2,188.41,  Customer4@Mail.COM ,5
+P-10588,03/09/2025,ELECTRONICS ,Santiago,Store,"$ 638,44",4,344.4,  Customer21@Mail.COM ,5
+P-10854,29-Jul-2024, Clothing,Santiago,Store,  29.68  ,2,16.53,  Customer53@Mail.COM ,4
+P-11117,2025-03-04,home,Puerto Plata,Store,152.31,5,91.58,  Customer224@Mail.COM ,5
+P-10343,2025-01-10,CLOTHING,Santo Domingo,Web,USD 40.05,2,21.12,  Customer186@Mail.COM ,4
+P-11004,03-Apr-2024,Clothing,Puerto Plata,Store,"$ 35,11",2,,  Customer177@Mail.COM ,1
+P-11164,12/01/2025, Electronics,La Romana,App,"$ 422,63",1,311.51,  Customer54@Mail.COM ,2
+P-10362,12-Jun-2024,Electronics,Santo Domingo,-,  363.40  ,2,211.61,  Customer174@Mail.COM ,4
+P-10464,05-Jan-2024,Clothing,Puerto Plata,Web,"$ 63,88",3,47.49,  Customer130@Mail.COM ,4
+P-10380,04-Jan-2024,Books,La Romana,Store,"$ 17,28",1,8.7,  Customer31@Mail.COM ,5
+P-10686,23-Oct-2024,Clothing,Bávaro,App,  59.10  ,1,33.58,  Customer197@Mail.COM ,4
+P-10620,12-Nov-2024, Electronics,Bávaro,App,"$ 456,21",2,255.85,  Customer1@Mail.COM ,4
+P-10950,09-Mar-2024, Electronics,La Romana,Web,  442.25  ,2,328.52,  Customer165@Mail.COM ,4
+P-10989,28-Jul-2025,electronics,Bávaro,Store,298.83,3,212.79,  Customer61@Mail.COM ,5
+P-10238,2024-08-13,CLOTHING,La Romana,Web,  140.11  ,1,67.25,  Customer50@Mail.COM ,no data
+P-10596,26-Feb-2025,clothing ,Santo Domingo,Web,"$ 38,97",3,28.97,  Customer139@Mail.COM ,no data
+P-10751,2024-04-17, SPORTS,Puerto Plata,Web,USD 99.37,2,58.71,  Customer224@Mail.COM ,4
+P-10107,30-Apr-2025,sports,Santo Domingo,Web,USD 144.84,2,90.01,  Customer15@Mail.COM ,4
+P-10006,03/03/2024,sports,La Romana,Web,  129.64  ,4,88.26,  Customer220@Mail.COM ,4
+P-10993,10/11/2024,Clothing,Puerto Plata,Web,47.73,5,32.99,  Customer106@Mail.COM ,3
+P-10587,13-Mar-2024,BOOKS,Santiago,Web,USD 28.51,4,19.92,  Customer83@Mail.COM ,1
+P-10893,16-Dec-2025,Sports ,La Romana,Store,154.22,2,75.44,  Customer265@Mail.COM ,4
+P-11185,12/08/2024,sports,Bávaro,Web,130.37,3,96.59,  Customer142@Mail.COM ,4
+P-10264,23/12/2025,Electronics,Santiago,Web,"$ 395,16",5,260.64,  Customer292@Mail.COM ,5
+P-10729,25/04/2025, Electronics,Puerto Plata,App,397.36,3,196.54,  Customer138@Mail.COM ,4
+P-10706,2024-01-06,Home ,Bávaro,Web,  108.27  ,2,77.53,  Customer190@Mail.COM ,3
+P-10978,13/09/2024,books ,Bávaro,Web,  25.11  ,1,17.17,  Customer128@Mail.COM ,3
+P-10562,2024-12-25,Sports,La Romana,Store,  92.37  ,2,56.27,  Customer268@Mail.COM ,no data
+P-10583,2024-02-07, Electronics,Santo Domingo,Web,USD 419.77,2,232.35,  Customer119@Mail.COM ,5
+P-10744,03/08/2025,books ,La Romana,App,"$ 15,19",2,10.89,  Customer216@Mail.COM ,5
+P-10001,2025-07-18,sports,La Romana,Web,89.80,4,51.43,  Customer26@Mail.COM ,4
+P-10031,2024-06-14, SPORTS,La Romana,Web,USD 134.39,1,100.28,  Customer46@Mail.COM ,4
+P-10638,01-Aug-2025,Electronics,Santiago,App,  244.91  ,5,142.14,  Customer55@Mail.COM ,4
+P-10061,2025-06-27,books ,Santo Domingo,Web,28.83,4,17.32,  Customer125@Mail.COM ,4
+P-10201,25/10/2025,clothing ,La Romana,Store,55.47,2,39.76,  Customer228@Mail.COM ,3
+P-10953,08-Nov-2024, Clothing,Santo Domingo,Web,51.19,5,27.54,  Customer36@Mail.COM ,3
+P-10355,2025-12-25,books ,Santiago,Web,USD 21.29,3,10.18,  Customer22@Mail.COM ,3
+P-10786,24/01/2024,Sports,Santo Domingo,Web,  113.40  ,5,70.06,  Customer216@Mail.COM ,5
+P-10521,16-Apr-2024,Electronics ,N/A,App,514.64,2,239.82,  Customer178@Mail.COM ,4
+P-10667,2025-09-20,BOOKS,La Romana,Web,USD 15.54,3,7.8,  Customer110@Mail.COM ,4
+P-10248,28-Jul-2025,ELECTRONICS ,Santiago,App,"$ 264,89",4,158.26,  Customer146@Mail.COM ,5
+P-11126,2025-09-15,clothing ,Puerto Plata,Web,  50.82  ,4,29.13,  Customer161@Mail.COM ,3
+P-10529,2025-11-03, Books,La Romana,App,16.06,2,7.72,  Customer3@Mail.COM ,5
+P-10849,18/03/2025,Electronics ,La Romana,Store,358.31,1,187.2,  Customer217@Mail.COM ,4
+P-10069,08/12/2024,Clothing,Bávaro,Web,85.10,5,62.03,  Customer284@Mail.COM ,4
+P-11020,10/02/2024, Electronics,La Romana,App,"$ 411,29",2,272.7,  Customer49@Mail.COM ,4
+P-10390,29/06/2025,home,Puerto Plata ,Store,  74.46  ,4,42.79,  Customer75@Mail.COM ,4
+P-10908,27-Sep-2024, Electronics,Santiago,Web,"$ 473,87",2,229.83,  Customer172@Mail.COM ,4
+P-10850,2025-12-16, SPORTS,Puerto Plata,Web,  117.03  ,1,84.46,  Customer169@Mail.COM ,3
+P-10712,2025-06-15,Home ,La Romana,Store,"$ 40,62",1,22.84,  Customer20@Mail.COM ,no data
+P-10943,2024-12-12,ELECTRONICS ,La Romana,Web,999999.00,1,237.52,  Customer57@Mail.COM ,4
+P-10123,09/12/2024,BOOKS,La Romana,Web,USD 21.14,2,12.28,  Customer102@Mail.COM ,no data
+P-10759,16/06/2025,Electronics,La Romana,Web,USD 423.03,4,301.71,  Customer83@Mail.COM ,no data
+P-10879,04/04/2025,CLOTHING,Santo Domingo,App,USD 58.78,3,38.43,  Customer159@Mail.COM ,5
+P-10080,17-Nov-2025,electronics,Santiago,Web,"$ 288,04",5,190.43,  Customer62@Mail.COM ,5
+P-10175,2024-12-03,sports,Santiago,Store,USD 111.08,3,75.25,  Customer281@Mail.COM ,4
+P-10352,2024-08-06,Clothing,Santo Domingo,App,"$ 59,72",3,42.4,  Customer104@Mail.COM ,3
+P-10160,2025-12-28,sports,La Romana,Web,"$ 175,49",3,82.79,  Customer283@Mail.COM ,4
+P-10792,11/06/2025,Electronics,Bávaro,Web,"$ 676,12",2,401.42,  Customer77@Mail.COM ,5
+P-10186,01/05/2024,Sports ,Puerto Plata,Store,  97.50  ,4,44.09,  Customer49@Mail.COM ,2
+P-10536,28-Nov-2024,Clothing,Santo Domingo ,Store,"$ 45,96",1,32.42,  Customer14@Mail.COM ,4
+P-10389,21-Apr-2024,Sports,La Romana,Web,106.63,4,60.24,  Customer142@Mail.COM ,1
+P-10755,15-Nov-2024,ELECTRONICS ,La Romana,Store,USD 323.18,1,191.2,  Customer105@Mail.COM ,4
+P-10471,10/08/2025,home,N/A,Web,USD 70.34,5,46.21,  Customer53@Mail.COM ,3
+P-11105,2024-05-12,books ,Santo Domingo,Web,19.52,5,8.93,  Customer85@Mail.COM ,5
+P-10615,11/04/2025,home,Santo Domingo,Web,USD 80.56,3,55.25,  Customer177@Mail.COM ,4
+P-10528,30/10/2025,home,Santiago,Web,"$ 51,48",4,25.65,  Customer92@Mail.COM ,4
+P-10428,19-Jan-2024,Sports ,N/A,-,"$ 149,21",4,68.32,  Customer157@Mail.COM ,3
+P-10157,2025-02-10, Books,Bávaro,Web,31.17,3,15.96,  Customer56@Mail.COM ,1
+P-10081,15/11/2024,Electronics,Santo Domingo,Store,406.95,1,218.81,  Customer291@Mail.COM ,4
+P-10675,13/06/2025,CLOTHING,N/A,Web,USD 88.86,4,47.7,  Customer36@Mail.COM ,3
+P-10637,2024-08-04,CLOTHING,Santo Domingo,Store,45.95,1,26.07,  Customer239@Mail.COM ,4
+P-10600,25/03/2025,home,N/A,-,"$ 124,51",2,57.2,  Customer288@Mail.COM ,4
+P-10590,07-Aug-2025, Clothing,Santiago,Web,  49.31  ,2,31.0,  Customer125@Mail.COM ,5
+P-10239,02-Apr-2025,home,N/A,Store,USD 109.29,2,59.74,  Customer269@Mail.COM ,5
+P-10664,2025-03-12,HOME ,Puerto Plata,App,,4,67.19,  Customer211@Mail.COM ,no data
+P-11069,2024-01-08,Sports ,Bávaro,Store,210.71,3,110.59,  Customer228@Mail.COM ,4
+P-10671,24-Mar-2025, Clothing,Bávaro,Store,,4,30.08,  Customer30@Mail.COM ,5
+P-10614,15-May-2025,clothing ,Bávaro,Web,  61.24  ,3,30.7,  Customer152@Mail.COM ,no data
+P-10685,2025-08-07, Books,Puerto Plata,Web,18.84,1,9.88,  Customer93@Mail.COM ,3
+P-10303,16/10/2025, Clothing,Puerto Plata,Web,,4,40.54,  Customer193@Mail.COM ,2
+P-10558,01/08/2025,Clothing,Bávaro,Store,  37.11  ,3,21.32,  Customer195@Mail.COM ,4
+P-10198,04/09/2024,sports,Puerto Plata,Web,  102.60  ,1,63.07,  Customer169@Mail.COM ,4
+P-10144,25/12/2025,Home,Santiago,Store,"$ 84,02",4,52.3,  Customer140@Mail.COM ,4
+P-10247,2024-10-30,HOME ,Santo Domingo,Web,USD 91.31,1,52.62,  Customer27@Mail.COM ,4
+P-10689,25-Jul-2025,home,Puerto Plata,Web,77.88,3,50.02,  Customer164@Mail.COM ,4
+P-10550,2025-08-09,Electronics,Santo Domingo,Store,,1,250.97,  Customer180@Mail.COM ,2
+P-10537,25/03/2024, Clothing,La Romana,Store,83.61,2,42.39,  Customer265@Mail.COM ,3
+P-11159,2024-09-05,books ,Santiago,Web,USD 10.03,3,6.32,  Customer41@Mail.COM ,3
+P-11006,2025-09-12, Books,Santo Domingo,Web,  26.24  ,1,19.27,  Customer82@Mail.COM ,4
+P-10769,2024-10-01,Clothing,Santiago,Web,68.39,5,33.92,  Customer207@Mail.COM ,4
+P-10577,2025-01-17,CLOTHING,Bávaro,Store,55.90,5,37.22,  Customer54@Mail.COM ,no data
+P-10210,09/07/2024,electronics,Puerto Plata,Web,  411.41  ,2,240.19,  Customer123@Mail.COM ,5
+P-10321,19/03/2024,Sports,N/A,Store,213.92,5,158.83,  Customer77@Mail.COM ,no data
+P-10921,21/02/2025,Home,Puerto Plata,Store,111.15,3,53.07,  Customer51@Mail.COM ,5
+P-10097,2025-05-13,Home,Santo Domingo,Web,,1,60.37,  Customer296@Mail.COM ,5
+P-10072,03/12/2024,BOOKS,La Romana,Web,"$ 15,49",5,11.04,  Customer41@Mail.COM ,4
+P-10581,31-Aug-2025,ELECTRONICS ,Bávaro,Web,880.71,4,558.38,  Customer218@Mail.COM ,1
+P-10835,2025-07-21,books ,Bávaro,Web,USD 12.36,1,7.79,  Customer24@Mail.COM ,4
+P-11034,18-Feb-2024,BOOKS,Santiago,Store,  34.02  ,4,25.29,  Customer165@Mail.COM ,no data
+P-10493,2025-03-16,clothing ,Santo Domingo,Web,47.02,2,21.22,  Customer134@Mail.COM ,2
+P-10975,13/06/2024,clothing ,Santiago,Store,USD 44.43,3,22.99,  Customer74@Mail.COM ,4
+P-10150,16/09/2025, Clothing,Santo Domingo,App,  53.33  ,4,35.35,  Customer141@Mail.COM ,3
+P-10800,09-Jan-2024,CLOTHING,La Romana,Web,,4,38.87,  Customer79@Mail.COM ,5
+P-10058,2025-06-26,HOME ,Bávaro,Store,  49.39  ,2,22.73,  Customer231@Mail.COM ,4
+P-10623,31-Oct-2024,Home ,La Romana,Store,USD 84.55,2,45.73,  Customer100@Mail.COM ,3
+P-10888,12/01/2024,books ,Bávaro,Store,"$ 28,51",1,18.97,  Customer59@Mail.COM ,1
+P-10487,2025-01-22, SPORTS,Santo Domingo,Web,USD 91.52,2,59.9,  Customer15@Mail.COM ,no data
+P-10228,03/02/2025, SPORTS,La Romana,Web,"$ 103,31",1,77.0,  Customer203@Mail.COM ,5
+P-10249,31/01/2024,books ,Santo Domingo,Web,12.30,5,5.63,  Customer282@Mail.COM ,3
+P-10098,09-Apr-2025,HOME ,Puerto Plata,Web,  120.93  ,5,81.85,  Customer108@Mail.COM ,4
+P-10227,26-Feb-2025,Clothing,La Romana,Store,USD 43.58,2,22.08,  Customer23@Mail.COM ,5
+P-10975,13/06/2024,clothing ,Santiago,Store,USD 44.43,3,22.99,  Customer74@Mail.COM ,4
+P-11148,18-May-2025,Clothing,La Romana,Web,"$ 47,12",1,28.71,  Customer114@Mail.COM ,5
+P-10324,12/12/2025,ELECTRONICS ,Bávaro,Web,"$ 395,90",4,267.39,  Customer139@Mail.COM ,3
+P-10660,09/05/2024,Electronics ,Santo Domingo,App,"$ 535,08",2,400.4,  Customer140@Mail.COM ,3
+P-10085,2025-05-26,clothing ,Bávaro,Web,41.79,2,21.07,  Customer106@Mail.COM ,3
+P-10612,26/07/2025,Home,Bávaro,Web,"$ 85,88",5000,49.26,  Customer224@Mail.COM ,4
+P-10152,31-Oct-2025,Clothing,La Romana,Web,,5,51.85,  Customer297@Mail.COM ,4
+P-10554,19-Dec-2025,Home,Bávaro,Store,  77.72  ,5,54.62,  Customer186@Mail.COM ,4
+P-10549,11/05/2025,BOOKS,Santiago,Store,25.22,3,17.68,  Customer52@Mail.COM ,5
+P-10103,2024-01-06,Sports,N/A,Web,USD 171.34,4,87.28,  Customer229@Mail.COM ,5
+P-11167,17/10/2024, Electronics,Bávaro,Store,USD 529.42,2,333.04,  Customer242@Mail.COM ,no data
+P-10943,2024-12-12,ELECTRONICS ,La Romana,Web,999999.00,1,237.52,  Customer57@Mail.COM ,4
+P-11128,10/02/2025,Electronics,Bávaro,Web,"$ 523,96",2,350.41,  Customer193@Mail.COM ,2
+P-11197,17/12/2025,CLOTHING,Santiago,App,66.24,5,40.22,  Customer228@Mail.COM ,no data
+P-10972,14/12/2024,home,Santiago,App,"$ 105,92",2,64.46,  Customer80@Mail.COM ,5
+P-10146,26-Jan-2024,clothing ,La Romana,Web,  98.24  ,1,67.8,  Customer256@Mail.COM ,4
+P-10454,2025-03-11,CLOTHING,Santo Domingo ,App,  32.60  ,3,15.55,  Customer200@Mail.COM ,no data
+P-10633,04/10/2024,Home,Santo Domingo,Store,90.52,5,52.69,  Customer250@Mail.COM ,2
+P-10774,09/09/2025,Books,Puerto Plata,Web,  26.83  ,3,12.44,  Customer237@Mail.COM ,3
+P-10046,2024-11-21,electronics,La Romana,Web,  353.38  ,4,162.31,  Customer118@Mail.COM ,4
+P-10997,2024-09-20,Electronics ,Puerto Plata,Web,413.65,3,211.81,  Customer237@Mail.COM ,5
+P-10411,16/06/2024,Home,Puerto Plata,Web,USD 75.26,5,43.01,  Customer257@Mail.COM ,5
+P-10617,13-Jul-2024,HOME ,Santiago,-,,4,47.79,  Customer75@Mail.COM ,4
+P-10639,23/11/2025,electronics,Puerto Plata,App,USD 558.07,1,299.47,  Customer61@Mail.COM ,5
+P-10180,15/11/2025,CLOTHING,La Romana,App,"$ 71,58",3,36.97,  Customer8@Mail.COM ,2
+P-10593,16-Dec-2025,BOOKS,La Romana,Web,20.29,3,13.09,  Customer204@Mail.COM ,5
+P-11189,2024-01-06,Electronics,Bávaro,Store,462.21,1,335.41,  Customer215@Mail.COM ,4
+P-10164,01-Nov-2024,BOOKS,La Romana,App,"$ 17,92",4,13.09,  Customer116@Mail.COM ,2
+P-11088,20-Apr-2025,home,Santiago,Web,"$ 55,87",2,34.34,  Customer62@Mail.COM ,4
+P-10374,08-Oct-2025,CLOTHING,Bávaro,App,  77.59  ,1,45.36,  Customer248@Mail.COM ,3
+P-10003,16/11/2024, SPORTS,Puerto Plata,Store,USD 236.20,1,172.05,  Customer148@Mail.COM ,4
+P-10393,13/03/2025,Electronics,N/A,Web,193.43,4,110.5,  Customer161@Mail.COM ,5
+P-10995,01-Apr-2025,HOME ,Puerto Plata,Web,USD 100.99,4,53.04,  Customer166@Mail.COM ,4
+P-10095,29-Jul-2024,home,Puerto Plata,Web,,4,73.42,  Customer110@Mail.COM ,5
+P-10318,16/11/2025,CLOTHING,Puerto Plata ,Web,  84.50  ,2,58.35,  Customer280@Mail.COM ,4
+P-10959,27-Oct-2024,sports,La Romana,Store,USD 141.44,4,93.51,  Customer121@Mail.COM ,5
+P-10678,16/01/2025,Sports ,Santo Domingo,Store,  148.92  ,4,70.8,  Customer289@Mail.COM ,4
+P-11066,2025-11-06, SPORTS,Puerto Plata,App,  135.92  ,3,76.37,  Customer18@Mail.COM ,5
+P-10488,12-Jul-2025,Clothing,Santiago,Web,"$ 73,96",1,50.57,  Customer86@Mail.COM ,1
+P-10688,2024-11-20,clothing ,Puerto Plata,Web,"$ 38,61",3,24.93,  Customer104@Mail.COM ,4
+P-10312,27/03/2024,BOOKS,Puerto Plata,Web,"$ 19,28",1,9.67,  Customer128@Mail.COM ,3
+P-10957,08/04/2025,CLOTHING,Santo Domingo,App,75.56,3,42.56,  Customer44@Mail.COM ,4
+P-10190,2025-05-14,electronics,Santo Domingo,Store,  313.97  ,4,180.68,  Customer97@Mail.COM ,5
+P-10477,14/01/2024,clothing ,Bávaro,Web,61.49,5,39.85,  Customer43@Mail.COM ,3
+P-10168,01/09/2024,Electronics ,N/A,Web,"$ 396,19",2,260.71,  Customer12@Mail.COM ,4
+P-10387,29/08/2025, Electronics,Santo Domingo,Store,USD 444.45,4,283.58,  Customer128@Mail.COM ,4
+P-10914,08-Mar-2025,books ,Puerto Plata,Web,  30.24  ,3,22.05,  Customer219@Mail.COM ,5
+P-10317,14-Jun-2025,Electronics ,Puerto Plata,Store,308.29,4,208.87,  Customer297@Mail.COM ,5
+P-10147,19/06/2024,CLOTHING,Bávaro,Web,USD 52.09,4,27.17,  Customer201@Mail.COM ,4
+P-10416,08-Dec-2025,Home,Santo Domingo,App,"$ 82,25",2,50.67,  Customer103@Mail.COM ,4
+P-10570,23/11/2025,CLOTHING,Bávaro,Web,  51.50  ,4,32.86,  Customer56@Mail.COM ,no data
+P-10243,19/04/2025,Clothing,Puerto Plata,Web,USD 39.02,2,,  Customer102@Mail.COM ,3
+P-10381,14/11/2025,Sports,Santiago,Store,83.84,1,45.86,  Customer177@Mail.COM ,4
+P-10112,2025-02-09,sports,Bávaro,Web,"$ 117,83",2,54.8,  Customer43@Mail.COM ,4
+P-10304,2025-01-31,BOOKS,La Romana,Web,"$ 31,76",3,18.25,  Customer177@Mail.COM ,5
+P-10073,2024-04-04,sports,La Romana,Web,157.54,3,73.76,  Customer111@Mail.COM ,4
+P-10232,2024-01-15,CLOTHING,La Romana,App,"$ 58,69",2,28.07,  Customer47@Mail.COM ,5
+P-11000,2025-08-13,Books,Bávaro,-,"$ 21,50",-2,13.54,  Customer33@Mail.COM ,4
+P-11061,16-May-2025,HOME ,Bávaro,App,49.70,5,36.69,  Customer129@Mail.COM ,4
+P-10445,2025-04-28,clothing ,Puerto Plata,Web,25.44,3,16.3,  Customer237@Mail.COM ,5
+P-10137,23-Jan-2024,clothing ,Santiago,Web,39.56,1,24.45,  Customer103@Mail.COM ,3
+P-11063,2025-05-29,electronics,Santiago,-,USD 353.40,5,242.11,  Customer99@Mail.COM ,3
+P-10293,30-Aug-2024,Electronics ,La Romana,Web,664.32,4,395.19,  Customer251@Mail.COM ,5
+P-10602,23-Jun-2025,Sports ,Santo Domingo ,Web,  99.41  ,2,72.41,  Customer180@Mail.COM ,4
+P-10339,26/11/2025, Electronics,Santo Domingo,Store,USD 387.87,3,245.3,  Customer287@Mail.COM ,5
+P-10091,2025-08-10,Books,Puerto Plata,App,USD 16.92,1,7.73,  Customer17@Mail.COM ,3
+P-11101,08/12/2024,Books,Puerto Plata,Web,23.80,2,16.37,  Customer282@Mail.COM ,3
+P-11165,2024-03-17,Electronics,Puerto Plata,Web,549.40,3,340.85,  Customer117@Mail.COM ,4
+P-10733,2025-07-19,BOOKS,La Romana,Web,13.80,2,6.81,  Customer153@Mail.COM ,4
+P-10831,24/06/2024,Home ,Puerto Plata,Web,USD 50.32,1,,  Customer280@Mail.COM ,1
+P-10857,11-Feb-2024,Clothing,Santo Domingo,App,68.13,-3,46.72,  Customer211@Mail.COM ,5
+P-10328,2024-04-13,HOME ,Puerto Plata,App,"$ 225,67",3,106.85,  Customer227@Mail.COM ,2
+P-10809,28-Dec-2025,Sports ,La Romana,Web,150.29,5,92.79,  Customer143@Mail.COM ,2
+P-10853,2024-06-23,BOOKS,N/A,Web,32.96,5,21.92,  Customer143@Mail.COM ,4
+P-10592,2024-06-24,Sports ,Santo Domingo,Web,"$ 101,80",2,71.1,  Customer95@Mail.COM ,5
+P-10674,29-Mar-2025, Electronics,Santiago,Store,  230.81  ,5,126.86,  Customer248@Mail.COM ,2
+P-11102,2025-11-01,Clothing,Santiago,App,  43.51  ,3,20.61,  Customer285@Mail.COM ,4
+P-10115,2025-02-19,Electronics,Puerto Plata,Store,USD 462.66,1,336.35,  Customer265@Mail.COM ,no data
+P-10756,22/06/2025,Home ,Bávaro,Web,"$ 88,04",5,49.1,  Customer130@Mail.COM ,4
+P-11187,12-Mar-2025,home,Puerto Plata,Web,USD 70.48,4,35.26,  Customer152@Mail.COM ,5
+P-10597,23/07/2025,home,Santo Domingo,Store,122.14,2,80.17,  Customer13@Mail.COM ,3
+P-10616,2024-07-01,clothing ,Santiago,Web,"$ 62,81",4,30.34,  Customer294@Mail.COM ,3
+P-11139,28-Jan-2025,Sports ,Puerto Plata,Store,USD 158.21,1,103.1,  Customer233@Mail.COM ,3
+P-10946,2025-12-11,clothing ,Puerto Plata,Web,  48.40  ,5,22.07,  Customer18@Mail.COM ,4
+P-10318,16/11/2025,CLOTHING,Puerto Plata,Web,  84.50  ,2,58.35,  Customer280@Mail.COM ,4
+P-10078,16/02/2025, Electronics,La Romana,App,  249.71  ,3,158.25,  Customer226@Mail.COM ,5
+P-11178,08-Jul-2024,clothing ,N/A,-,  33.83  ,5,20.31,  Customer186@Mail.COM ,no data
+P-10027,23/08/2025,Electronics,Bávaro,Store,USD 601.32,3,404.05,  Customer23@Mail.COM ,5
+P-11192,2024-05-04,ELECTRONICS ,Santo Domingo,Web,"$ 162,69",1,118.77,  Customer250@Mail.COM ,5
+P-10566,15-Jun-2024,sports,N/A,App,  92.39  ,5,48.37,  Customer288@Mail.COM ,4
+P-10586,2025-05-18,CLOTHING,La Romana,Web,  50.66  ,2,26.55,  Customer49@Mail.COM ,5
+P-11052,01-Jan-2025,CLOTHING,Santiago,Web,"$ 51,32",2,,  Customer261@Mail.COM ,3
+P-10711,16/01/2025,books ,N/A,Web,USD 33.77,5,22.58,  Customer20@Mail.COM ,no data
+P-10594,22/08/2024,Sports ,Puerto Plata,Store,  236.48  ,3,121.96,  Customer209@Mail.COM ,3
+P-11170,04/04/2025,Home ,Santo Domingo,Web,  94.49  ,5,59.41,  Customer21@Mail.COM ,2
+P-11022,26-Sep-2025,Sports ,Puerto Plata,App,  121.65  ,2,87.57,  Customer251@Mail.COM ,5
+P-10969,27/01/2024, Clothing,Santo Domingo,Store,57.94,2,39.57,  Customer43@Mail.COM ,no data
+P-11083,09/02/2025,Clothing,N/A,Web,USD 93.30,3,57.84,  Customer201@Mail.COM ,5
+P-10841,2025-04-24,Electronics,Puerto Plata,Web,555.98,5,260.68,  Customer196@Mail.COM ,5
+P-10131,08-Feb-2025,ELECTRONICS ,Puerto Plata,App,USD 347.43,2,198.28,  Customer230@Mail.COM ,4
+P-10235,2025-06-09,Home,Santiago,Web,USD 179.48,4,121.04,  Customer107@Mail.COM ,3
+P-11132,2025-08-02,Sports,Bávaro,Web,"$ 135,79",3,80.61,  Customer78@Mail.COM ,4
+P-10288,30/01/2025,electronics,Puerto Plata,Web,"$ 540,60",4,339.31,  Customer47@Mail.COM ,5
+P-10042,26/05/2025,Electronics ,Santo Domingo,App,  284.70  ,5000,155.78,  Customer144@Mail.COM ,4
+P-10749,25-Apr-2024,ELECTRONICS ,Puerto Plata,Web,738.96,5,465.62,  Customer70@Mail.COM ,5
+P-10931,2025-05-25, Electronics,Bávaro,Web,USD 185.06,1,93.64,  Customer297@Mail.COM ,4
+P-10109,2025-05-29,CLOTHING,Santo Domingo,Store,67.28,1,32.32,  Customer82@Mail.COM ,5
+P-10474,08/04/2025,Sports ,Santo Domingo,Store,  50.63  ,4,,  Customer33@Mail.COM ,3
+P-10376,2025-06-21,Clothing,Bávaro,Store,"$ 38,29",2,26.3,  Customer85@Mail.COM ,5
+P-10898,2024-02-21,Clothing,Puerto Plata,App,  70.91  ,4,38.7,  Customer58@Mail.COM ,4
+P-10713,11-Jul-2025,ELECTRONICS ,La Romana,App,439.52,3,223.86,  Customer253@Mail.COM ,4
+P-10883,2024-04-23,CLOTHING,La Romana,Store,USD 68.36,3,33.55,  Customer70@Mail.COM ,no data
+P-10960,22/04/2024,BOOKS,La Romana,App,"$ 13,85",1,8.62,  Customer269@Mail.COM ,5
+P-10301,2025-08-26,CLOTHING,La Romana,Web,52.88,5,34.81,  Customer110@Mail.COM ,no data
+P-10995,01-Apr-2025,HOME ,Puerto Plata ,Web,USD 100.99,4,53.04,  Customer166@Mail.COM ,4
+P-10266,22-Nov-2024, SPORTS,Santo Domingo,App,  178.76  ,3,129.09,  Customer263@Mail.COM ,4
+P-10330,03/02/2025,clothing ,Santo Domingo,Web,  54.04  ,5,35.64,  Customer67@Mail.COM ,1
+P-10670,2025-11-26,books ,Bávaro,Store,  27.13  ,2,14.92,  Customer81@Mail.COM ,4
+P-10323,30-Oct-2025,home,Bávaro,Web,USD 65.52,2,46.71,  Customer93@Mail.COM ,2
+P-10458,05-Sep-2025,Home,Bávaro,Web,  56.22  ,2,,  Customer297@Mail.COM ,3
+P-10046,2024-11-21,electronics,La Romana,Web,  353.38  ,4,162.31,  Customer118@Mail.COM ,4
+P-10855,12/09/2025,ELECTRONICS ,Puerto Plata,Store,USD 475.68,5,290.81,  Customer52@Mail.COM ,4
+P-10220,2024-04-03,Electronics,Santiago,Web,"$ 691,25",1,351.09,  Customer162@Mail.COM ,4
+P-10741,10/07/2025,sports,Bávaro,Web,111.57,5,57.61,  Customer178@Mail.COM ,1
+P-11130,23-Oct-2024,Books,Bávaro ,Web,  19.78  ,1,12.93,  Customer103@Mail.COM ,4
+P-10805,2025-07-24, Clothing,Bávaro,App,57.32,5,30.18,  Customer214@Mail.COM ,4
+P-10631,2024-08-27,Home ,La Romana,Web,USD 81.11,3,49.84,  Customer167@Mail.COM ,4
+P-10992,23-May-2024,BOOKS,Santo Domingo,App,,5,19.16,  Customer73@Mail.COM ,4
+P-11160,01-Mar-2025,Clothing,Santiago,Store,"$ 51,74",4,26.58,  Customer234@Mail.COM ,1
+P-10083,30-Aug-2025, Clothing,Santiago,Web,999999.00,5,55.99,  Customer142@Mail.COM ,4
+P-10745,2024-09-22,Home,Santiago,Store,178.84,4,123.19,  Customer241@Mail.COM ,3
+P-10423,28/02/2025,Home ,La Romana,Web,USD 97.28,3,58.94,  Customer249@Mail.COM ,2
+P-10565,2024-06-21,Sports,Puerto Plata,App,92.12,2,42.0,  Customer16@Mail.COM ,2
+P-10004,2024-11-12,Books,N/A,App,"$ 36,70",1,22.19,  Customer144@Mail.COM ,4
+P-10051,22/05/2024,books ,Santo Domingo,Store,USD 13.26,3,6.61,  Customer156@Mail.COM ,3
+P-11027,2024-07-23, Electronics,La Romana,App,USD 479.26,5,316.65,  Customer164@Mail.COM ,5
+P-10386,19-Feb-2024, Clothing,Santo Domingo,Web,  58.91  ,3,29.21,  Customer156@Mail.COM ,5
+P-10763,2025-11-14, Electronics,La Romana,Store,USD 311.59,3,160.02,  Customer6@Mail.COM ,4
+P-10539,16-Jan-2024,Home,Puerto Plata,Web,USD 136.78,5,101.77,  Customer68@Mail.COM ,4
+P-10126,27/02/2024,clothing ,Puerto Plata,Store,  60.01  ,2,27.56,  Customer185@Mail.COM ,5
+P-10920,29-Sep-2025,clothing ,La Romana,Store,"$ 56,44",1,36.5,  Customer144@Mail.COM ,5
+P-10139,2024-11-14,Clothing,Santiago,Store,USD 39.25,4,27.35,  Customer60@Mail.COM ,5
+P-10697,2025-03-06,Electronics,Bávaro,App,497.29,-4,298.18,  Customer196@Mail.COM ,5
+P-10516,05/10/2025,electronics,Santiago,Web,"$ 514,40",3,250.09,  Customer140@Mail.COM ,5
+P-10316,2025-06-17,Electronics,Bávaro,Store,"$ 637,35",3,,  Customer100@Mail.COM ,no data
+P-10186,01/05/2024,Sports ,Puerto Plata,Store,  97.50  ,4,44.09,  Customer49@Mail.COM ,2
+P-10269,07-Mar-2025,Electronics ,Santiago,Web,758.16,2,419.02,  Customer198@Mail.COM ,3
+P-10649,2025-09-11,Books,La Romana,App,16.36,4,8.34,  Customer248@Mail.COM ,2
+P-10162,25/10/2024,electronics,La Romana,Web,  409.15  ,4,263.73,  Customer154@Mail.COM ,3
+P-10287,21-Feb-2025,Electronics,Santo Domingo,Web,,3,269.13,  Customer142@Mail.COM ,5
+P-10948,22/11/2025,Clothing,Santiago,-,"$ 66,82",4,31.82,  Customer117@Mail.COM ,4
+P-10255,15/04/2024,CLOTHING,Puerto Plata,Store,USD 40.47,2,28.93,  Customer88@Mail.COM ,4
+P-10169,2024-01-17,HOME ,Santo Domingo,Web,93.66,4,54.36,  Customer277@Mail.COM ,4
+P-10620,12-Nov-2024, Electronics,Bávaro,App,"$ 456,21",2,255.85,  Customer1@Mail.COM ,4
+P-10981,27/05/2025,CLOTHING,Bávaro,Web,51.36,5,25.45,  Customer196@Mail.COM ,4
+P-10407,15-Apr-2024,Clothing,La Romana,App,USD 41.01,2,20.75,  Customer159@Mail.COM ,2
+P-11155,04/03/2025,HOME ,Santo Domingo,Web,USD 65.78,3,44.45,  Customer203@Mail.COM ,4
+P-10687,09/03/2025,Clothing,Puerto Plata,Web,USD 81.33,-5,56.51,  Customer12@Mail.COM ,2
+P-10378,04/10/2024,HOME ,Santo Domingo,Web,  82.30  ,3,51.21,  Customer47@Mail.COM ,4
+P-10170,18-Mar-2024, Clothing,Puerto Plata,Web,  74.63  ,5,55.54,  Customer221@Mail.COM ,3
+P-10221,28-Nov-2024,home,La Romana,Web,60.42,1,43.52,  Customer30@Mail.COM ,5
+P-10099,12/04/2024,clothing ,La Romana,Store,USD 39.17,5,19.85,  Customer38@Mail.COM ,4
+P-11107,24/10/2025, Clothing,La Romana,Web,USD 63.34,2,44.43,  Customer282@Mail.COM ,no data
+P-11116,27/12/2025,Clothing,Santo Domingo,Web,"$ 97,40",4,51.34,  Customer55@Mail.COM ,4
+P-10979,2025-02-17, SPORTS,Bávaro,Web,USD 150.63,1,105.33,  Customer230@Mail.COM ,3
+P-10852,04/12/2025, SPORTS,Puerto Plata,Store,"$ 86,39",5,57.41,  Customer267@Mail.COM ,5
+P-10377,29-Jun-2025,clothing ,Bávaro,Web,61.01,4,39.3,  Customer126@Mail.COM ,1
+P-11124,05-Sep-2025,Clothing,La Romana,Store,"$ 27,70",3,16.1,  Customer146@Mail.COM ,4
+P-10311,05-May-2025,Sports ,Santiago,Store,USD 98.26,5,70.11,  Customer97@Mail.COM ,3
+P-10132,07/03/2024,Electronics ,Santiago,App,"$ 605,61",4,288.65,  Customer122@Mail.COM ,5
+P-11012,2024-06-28,Sports ,Bávaro,Web,"$ 63,08",5,46.94,  Customer265@Mail.COM ,5
+P-10447,28/11/2025,Sports ,Santo Domingo,Web,USD 161.00,2,77.63,  Customer82@Mail.COM ,4
+P-10007,2025-05-24,Electronics ,La Romana,Web,USD 398.79,1,199.48,  Customer188@Mail.COM ,4
+P-10206,11-Jul-2025,home,Bávaro,Web,,5,64.25,  Customer229@Mail.COM ,5
+P-11011,06/08/2025, SPORTS,N/A,Web,USD 192.46,1,107.52,  Customer295@Mail.COM ,4
+P-10768,12/04/2024,Electronics ,Bávaro,App,"$ 544,85",-5,339.17,  Customer148@Mail.COM ,5
+P-10204,29/11/2024, Electronics,La Romana,Web,"$ 831,38",1,,  Customer237@Mail.COM ,3
+P-11181,08-Nov-2025,sports,Puerto Plata,Web,212.47,5,117.96,  Customer183@Mail.COM ,3
+P-10421,2025-05-21,Sports,Puerto Plata,Store,199.90,-4,91.05,  Customer8@Mail.COM ,5
+P-10349,2024-04-30,CLOTHING,Santo Domingo,Store,49.43,4,30.11,  Customer112@Mail.COM ,5
+P-10904,2024-12-01, SPORTS,Bávaro,Web,"$ 176,63",5,80.67,  Customer169@Mail.COM ,4
+P-10829,2024-01-22, Clothing,Puerto Plata,Web,58.96,1,34.04,  Customer236@Mail.COM ,3
+P-10838,2024-01-11, Books,Santo Domingo,Store,  20.17  ,5,9.59,  Customer98@Mail.COM ,4
+P-10028,2025-02-02,HOME ,Puerto Plata,Store,"$ 133,61",4,72.64,  Customer290@Mail.COM ,no data
+P-10646,2024-12-02,Home,Bávaro,Web,  158.93  ,1,114.46,  Customer256@Mail.COM ,5
+P-11172,12-Oct-2024,Home,Puerto Plata,Store,"$ 82,73",2,44.78,  Customer264@Mail.COM ,3
+P-10439,2024-10-17,Electronics,N/A,Web,USD 384.83,3,226.06,  Customer115@Mail.COM ,no data
+P-11070,07-May-2025, Clothing,N/A,App,  66.53  ,4,48.69,  Customer200@Mail.COM ,5
+P-10189,08/08/2024,Home,Santo Domingo,Web,61.81,5,28.02,  Customer296@Mail.COM ,5
+P-10108,10/12/2024,CLOTHING,Santo Domingo,Store,"$ 67,58",2,45.01,  Customer192@Mail.COM ,4
+P-10498,07/11/2025,Sports,Santiago,App,  104.52  ,1,48.48,  Customer139@Mail.COM ,5
+P-10698,06-Feb-2024,Sports ,Puerto Plata,Store,  263.42  ,2,174.11,  Customer4@Mail.COM ,2
+P-10644,16-Jul-2025,CLOTHING,Puerto Plata,Web,"$ 61,90",4,35.66,  Customer5@Mail.COM ,3
+P-10916,2025-01-31,electronics,Santo Domingo,Web,"$ 565,62",3,407.54,  Customer193@Mail.COM ,3
+P-11199,28-Mar-2025,Home ,Puerto Plata,Web,USD 60.48,3,37.39,  Customer108@Mail.COM ,2
+P-11156,2024-03-28,Electronics ,Santiago,Web,"$ 492,52",2,256.7,  Customer179@Mail.COM ,5
+P-10022,2024-05-13, Books,Santo Domingo,Web,  23.59  ,3,15.65,  Customer31@Mail.COM ,4
+P-11109,02-Feb-2024,Clothing,Santo Domingo,Web,47.51,1,,  Customer167@Mail.COM ,1
+P-10357,12/10/2025,home,Bávaro,Store,78.02,1,57.56,  Customer283@Mail.COM ,2
+P-11151,03-Jan-2025, Electronics,La Romana,Web,USD 309.84,1,190.12,  Customer217@Mail.COM ,5
+P-11119,26/12/2024, SPORTS,La Romana,App,USD 115.67,2,77.63,  Customer90@Mail.COM ,4
+P-10927,07/08/2024,CLOTHING,Santo Domingo,Store,USD 57.45,5,30.24,  Customer97@Mail.COM ,4
+P-10205,2024-07-13,Electronics ,Bávaro,Web,239.91,1,158.78,  Customer185@Mail.COM ,3
+P-10093,09/10/2024, Clothing,Santiago,App,60.27,3,28.06,  Customer143@Mail.COM ,4
+P-11043,28-Sep-2024,Electronics,La Romana,-,USD 544.43,4,274.34,  Customer224@Mail.COM ,4
+P-10224,10-Jun-2025,Sports ,Santiago,Store,"$ 170,25",1,86.0,  Customer1@Mail.COM ,4
+P-11118,11-Jun-2025,HOME ,Santiago,Store,  125.28  ,2,80.79,  Customer239@Mail.COM ,5
+P-11133,10-Jul-2025,clothing ,Santiago,Web,51.77,1,38.67,  Customer18@Mail.COM ,4
+P-10740,19-Aug-2025,ELECTRONICS ,Santo Domingo,App,"$ 328,59",4,230.51,  Customer23@Mail.COM ,1
+P-11122,15/07/2024,Sports ,Bávaro,Web,  144.06  ,3,87.5,  Customer7@Mail.COM ,4
+P-10560,26-Jan-2025,Electronics,Santiago,Web,"$ 486,37",4,225.94,  Customer58@Mail.COM ,no data
+P-10064,2024-10-26, Clothing,Santiago,App,"$ 73,96",-2,46.24,  Customer79@Mail.COM ,2
+P-11158,07/10/2024, Books,Santo Domingo,Store,  14.49  ,5,10.24,  Customer99@Mail.COM ,4
+P-10469,2025-11-12,Clothing,Santiago,Web,49.71,3,31.66,  Customer254@Mail.COM ,no data
+P-10448,2025-01-15,Sports ,N/A,Web,"$ 94,11",2,64.1,  Customer6@Mail.COM ,no data
+P-10895,2025-03-22,Home,La Romana,Store,USD 107.46,5,68.45,  Customer154@Mail.COM ,4
+P-10468,12/05/2024,ELECTRONICS ,Santiago,App,"$ 655,59",3,395.75,  Customer65@Mail.COM ,4
+P-10178,2025-10-19,Sports,Puerto Plata,Web,  66.49  ,1,,  Customer36@Mail.COM ,3
+P-11047,14/03/2025,Sports ,La Romana,Store,USD 238.68,5,132.91,  Customer126@Mail.COM ,4
+P-10070,2025-08-03,ELECTRONICS ,La Romana,Web,  288.04  ,4,146.04,  Customer269@Mail.COM ,5
+P-10075,13/12/2024,clothing ,N/A,-,USD 51.70,1,32.38,  Customer289@Mail.COM ,5
+P-10478,2025-04-29,Home ,Puerto Plata,-,  112.68  ,4,82.62,  Customer14@Mail.COM ,5
+P-10663,27/05/2024,BOOKS,Puerto Plata,Store,USD 25.12,3,14.29,  Customer124@Mail.COM ,5
+P-10969,27/01/2024, Clothing,Santo Domingo,Store,57.94,2,39.57,  Customer43@Mail.COM ,no data
+P-10885,20/06/2025, Electronics,Santiago,Store,614.46,2,410.76,  Customer180@Mail.COM ,no data
+P-10128,23-Feb-2025,Clothing,Bávaro,App,"$ 72,90",2,45.0,  Customer225@Mail.COM ,4
+P-10450,02/12/2025,HOME ,Puerto Plata,Web,  140.38  ,4,84.89,  Customer263@Mail.COM ,no data
+P-10942,29/10/2025, Clothing,Puerto Plata,-,  42.59  ,1,28.67,  Customer100@Mail.COM ,4
+P-10048,09/05/2025,home,Santo Domingo,Web,"$ 68,90",4,48.63,  Customer172@Mail.COM ,5
+P-10211,2025-06-07,Electronics,Santo Domingo,Store,USD 559.51,2,413.59,  Customer244@Mail.COM ,5
+P-10540,01/06/2025, Clothing,Santo Domingo,Store,"$ 100,82",3,53.68,  Customer165@Mail.COM ,4
+P-10087,16/08/2024,books ,Santiago,Web,USD 30.23,2,22.55,  Customer63@Mail.COM ,4
+P-11053,30/11/2025,electronics,Santo Domingo,Web,302.88,4,186.54,  Customer70@Mail.COM ,4
+P-10499,2024-11-06,ELECTRONICS ,La Romana,Store,USD 392.29,4,227.87,  Customer174@Mail.COM ,4
+P-10246,06/07/2025,CLOTHING,Santo Domingo,Web,  63.91  ,4,29.4,  Customer83@Mail.COM ,3
+P-11169,31-Oct-2025,Sports ,Puerto Plata,Web,118.33,2,87.21,  Customer76@Mail.COM ,3
+P-11136,13-Jun-2025,BOOKS,Santiago,-,"$ 18,41",1,10.64,  Customer82@Mail.COM ,5
+P-10104,04-Aug-2025,Clothing,Puerto Plata ,Store,"$ 23,42",1,15.4,  Customer189@Mail.COM ,5
+P-11154,10-Aug-2024, Clothing,Santo Domingo,-,  46.28  ,1,34.49,  Customer169@Mail.COM ,no data
+P-11080,02/11/2025,Sports,La Romana,Web,"$ 179,54",5,,  Customer260@Mail.COM ,4
+P-10784,2024-12-15,books ,La Romana,Store,"$ 15,82",3,7.93,  Customer37@Mail.COM ,4
+P-10130,2025-02-16,Clothing,Santiago,Web,  29.29  ,2,14.89,  Customer2@Mail.COM ,4
+P-10335,13-Aug-2025, Electronics,Bávaro,Store,USD 324.65,1,228.0,  Customer230@Mail.COM ,4
+P-11140,05/10/2025, Clothing,La Romana,Web,"$ 31,05",4,22.03,  Customer74@Mail.COM ,5
+P-10270,03/08/2024,Sports,Bávaro,App,,4,112.03,  Customer277@Mail.COM ,4
+P-10327,28/01/2024,Sports ,La Romana,App,USD 136.37,4,100.69,  Customer204@Mail.COM ,5
+P-10837,24/05/2024,home,Santo Domingo,Web,81.94,1,42.61,  Customer99@Mail.COM ,2
+P-10868,2024-11-21,Sports ,Santiago,Store,"$ 78,47",5,44.3,  Customer98@Mail.COM ,3
+P-10391,2024-05-10, SPORTS,La Romana,Web,USD 166.88,4,75.41,  Customer272@Mail.COM ,4
+P-10911,13-May-2024,ELECTRONICS ,Santo Domingo,Store,USD 503.21,2,294.75,  Customer22@Mail.COM ,2
+P-10440,11-Dec-2025,Electronics ,Bávaro,Store,"$ 476,14",1,353.34,  Customer196@Mail.COM ,4
+P-10514,2025-12-01,BOOKS,Bávaro,Web,  13.93  ,5,9.98,  Customer237@Mail.COM ,3
+P-10954,27/07/2025,Clothing,Santo Domingo,App,  53.68  ,5,34.36,  Customer271@Mail.COM ,4
+P-10746,23-Jan-2025,Clothing,N/A,Web,  26.74  ,5,16.04,  Customer156@Mail.COM ,5
+P-10804,22/06/2025,Electronics ,Santiago,Web,"$ 321,01",4,220.35,  Customer127@Mail.COM ,5
+P-10155,28-Apr-2025,clothing ,La Romana,Web,USD 70.05,1,37.24,  Customer138@Mail.COM ,4
+P-10459,18/03/2024,Sports,Puerto Plata,Web,USD 106.27,1,68.88,  Customer226@Mail.COM ,4
+P-10877,2025-06-27,Books,Puerto Plata,Store,13.37,4,7.38,  Customer77@Mail.COM ,2
+P-10610,2025-08-31,Sports,Santo Domingo,Store,  155.09  ,1,79.54,  Customer135@Mail.COM ,5
+P-10522,20/05/2024, SPORTS,Puerto Plata,Store,  169.50  ,1,116.1,  Customer197@Mail.COM ,3
+P-10573,05/02/2024,sports,La Romana,App,142.56,2,98.54,  Customer225@Mail.COM ,4
+P-10030,24/11/2024,books ,Bávaro,Store,  38.57  ,4,27.21,  Customer73@Mail.COM ,5
+P-11060,2025-07-16,electronics,Puerto Plata,Web,"$ 218,73",5,137.35,  Customer90@Mail.COM ,4
+P-11089,13/04/2024,CLOTHING,La Romana,Web,,2,45.69,  Customer123@Mail.COM ,4
+P-10502,2025-12-03,sports,Puerto Plata,Store,  150.70  ,2,75.9,  Customer124@Mail.COM ,5
+P-10845,04-Jan-2024,home,Bávaro,Store,80.15,5,47.55,  Customer245@Mail.COM ,5
+P-10194,01-Dec-2025,ELECTRONICS ,Santiago,Store,  345.19  ,1,174.32,  Customer141@Mail.COM ,no data
+P-10806,01-Feb-2025, Books,Santiago,Store,  34.09  ,5,19.1,  Customer96@Mail.COM ,no data
+P-11130,23-Oct-2024,Books,Bávaro,Web,  19.78  ,1,12.93,  Customer103@Mail.COM ,4
+P-11183,2024-11-23,Electronics,Santiago,Store,,4,257.29,  Customer21@Mail.COM ,5
+P-10578,14-Oct-2025,Electronics ,Puerto Plata,Web,  337.58  ,5,190.23,  Customer60@Mail.COM ,5
+P-11127,10-Apr-2025, SPORTS,Puerto Plata,Store,USD 87.12,3,50.15,  Customer67@Mail.COM ,3
+P-11031,06-May-2024,Sports ,Santo Domingo,Web,USD 157.74,2,98.99,  Customer177@Mail.COM ,4
+P-10179,31-Dec-2024, SPORTS,Santo Domingo,Web,USD 112.21,2,50.53,  Customer49@Mail.COM ,no data
+P-10887,20-May-2024,Clothing,Santiago,Store,USD 45.22,1,28.3,  Customer135@Mail.COM ,5
+P-11196,04-Jun-2025,HOME ,La Romana,App,"$ 82,07",4,57.03,  Customer91@Mail.COM ,5
+P-11115,23-Dec-2024,Sports,Santo Domingo,Web,USD 141.29,5,103.1,  Customer222@Mail.COM ,2
+P-11113,01/08/2024,BOOKS,Bávaro,Web,26.02,3,14.56,  Customer290@Mail.COM ,3
+P-10010,2025-01-19,Home ,Santo Domingo,Store,  76.56  ,4,57.2,  Customer158@Mail.COM ,5
+P-10354,08/12/2025,BOOKS,Bávaro,Web,  13.56  ,2,6.25,  Customer149@Mail.COM ,4
+P-10067,2024-09-27,books ,Santiago,Web,USD 27.15,2,17.0,  Customer215@Mail.COM ,3
+P-10899,25-Mar-2025,Home,Bávaro,Store,USD 179.01,4,100.63,  Customer182@Mail.COM ,4
+P-10209,22-Jul-2025,Books,Santiago,Web,23.68,5,12.57,  Customer179@Mail.COM ,3
+P-10145,2025-09-14,clothing ,Santiago,Web,47.94,3,29.94,  Customer150@Mail.COM ,5
+P-10724,2025-07-27,CLOTHING,Puerto Plata ,Store,"$ 53,19",4,31.28,  Customer104@Mail.COM ,5
+P-10415,2025-05-09, Electronics,N/A,App,USD 469.49,2,277.72,  Customer214@Mail.COM ,4
+P-10626,03-Sep-2024, Clothing,Santo Domingo,App,  54.89  ,2,30.07,  Customer39@Mail.COM ,4
+P-10962,05-Sep-2025,books ,Santiago,Store,  19.59  ,2,13.57,  Customer88@Mail.COM ,5
+P-11032,17/06/2025,Home,Bávaro,Web,"$ 83,14",3,59.02,  Customer129@Mail.COM ,2
+P-10949,2024-07-21,CLOTHING,Santo Domingo,Web,88.86,4,61.92,  Customer39@Mail.COM ,5
+P-10859,2025-08-07,Clothing,Santo Domingo,App,USD 55.86,3,27.28,  Customer78@Mail.COM ,no data
+P-10437,08-Nov-2025, Clothing,Bávaro,Store,64.88,5,36.44,  Customer173@Mail.COM ,5
+P-10092,06-Sep-2025,clothing ,Puerto Plata,Store,"$ 47,24",4,32.53,  Customer147@Mail.COM ,5
+P-11121,02-Mar-2024,CLOTHING,Santiago,App,74.67,5,51.39,  Customer188@Mail.COM ,5
+P-10214,2025-06-21,ELECTRONICS ,N/A,App,  336.78  ,4,244.41,  Customer262@Mail.COM ,5
+P-10359,30-Jun-2025,HOME ,Puerto Plata,Web,USD 90.55,1,48.19,  Customer104@Mail.COM ,4
+P-10654,07/02/2025, Electronics,Santo Domingo,App,  455.12  ,2,214.04,  Customer55@Mail.COM ,5
+P-10929,25-Feb-2025,Clothing,Bávaro,App,79.78,4,50.14,  Customer197@Mail.COM ,3
+P-10195,04/03/2024,CLOTHING,Santo Domingo,Store,USD 82.04,5,57.09,  Customer196@Mail.COM ,5
+P-10296,12-Sep-2025, Clothing,Puerto Plata,Web,"$ 87,36",2,60.3,  Customer117@Mail.COM ,5
+P-11103,19-Apr-2024,Home ,La Romana,App,USD 110.01,1,71.14,  Customer197@Mail.COM ,4
+P-10449,28-Jul-2024,Clothing,Bávaro,Web,35.30,1,20.09,  Customer124@Mail.COM ,5
+P-10472,2024-11-11,clothing ,Santiago,App,"$ 54,85",1,25.32,  Customer82@Mail.COM ,5
+P-10475,2025-07-26, Clothing,Santo Domingo,Store,USD 43.22,5000,25.35,  Customer25@Mail.COM ,no data
+P-10819,30/12/2025,BOOKS,Santo Domingo,Web,USD 12.55,1,7.36,  Customer207@Mail.COM ,no data
+P-10542,22-May-2024, SPORTS,Santiago,Store,  122.87  ,5,68.47,  Customer83@Mail.COM ,3
+P-10509,21-Jun-2024,electronics,Puerto Plata,Web,290.77,2,169.45,  Customer190@Mail.COM ,3
+P-10727,2024-03-05,Home,Santo Domingo,Web,USD 108.87,4,72.77,  Customer216@Mail.COM ,4
+P-10360,09/09/2025,home,Bávaro,Web,"$ 78,14",1,,  Customer286@Mail.COM ,4
+P-10807,21/03/2024,Electronics,N/A,Web,USD 345.34,1,200.54,  Customer267@Mail.COM ,4
+P-10851,08-Aug-2025,home,Santiago,Web,USD 167.13,5,102.71,  Customer179@Mail.COM ,5
+P-11146,22/01/2025, SPORTS,La Romana,Web,  114.20  ,1,52.75,  Customer240@Mail.COM ,5
+P-11150,2024-09-27,Home,Puerto Plata,Web,  73.57  ,4,49.1,  Customer170@Mail.COM ,no data
+P-10429,06/06/2025, Clothing,La Romana,Web,90.04,1,65.24,  Customer91@Mail.COM ,5
+P-10385,2024-03-30,books ,Bávaro,Store,12.82,5,7.63,  Customer285@Mail.COM ,no data
+P-10188,23-Jun-2024, SPORTS,Puerto Plata,Web,"$ 155,41",5,111.05,  Customer200@Mail.COM ,4
+P-10603,08/04/2024,sports,Santiago,App,USD 136.27,2,91.23,  Customer28@Mail.COM ,3
+P-11187,12-Mar-2025,home,Puerto Plata,Web,USD 70.48,4,35.26,  Customer152@Mail.COM ,5
+P-10606,23/08/2024,HOME ,Puerto Plata,App,  90.69  ,1,61.15,  Customer53@Mail.COM ,4
+P-10086,11-Mar-2024,clothing ,Puerto Plata,Web,  51.03  ,5,37.04,  Customer10@Mail.COM ,4
+P-10034,2025-10-10,Electronics ,Santiago,Web,  342.11  ,2,204.16,  Customer43@Mail.COM ,4
+P-10199,2025-12-03,Sports ,Bávaro,Store,USD 100.12,5,48.0,  Customer248@Mail.COM ,3
+P-11011,06/08/2025, SPORTS,N/A,Web,USD 192.46,1,107.52,  Customer295@Mail.COM ,4
+P-10976,2024-03-10,Sports,N/A,Store,"$ 99,18",2,61.82,  Customer48@Mail.COM ,4
+P-11137,24/09/2024,Electronics,La Romana,Store,344.47,5,222.86,  Customer137@Mail.COM ,4
+P-10347,14-Nov-2025,Sports,La Romana,Store,USD 127.75,3,82.91,  Customer155@Mail.COM ,5
+P-10552,27/08/2025,ELECTRONICS ,Bávaro,App,"$ 455,95",4,234.42,  Customer275@Mail.COM ,3
+P-10400,2025-12-29,ELECTRONICS ,Bávaro,Web,"$ 510,68",3,260.83,  Customer210@Mail.COM ,4
+P-10045,09/12/2025,sports,Puerto Plata,Store,77.66,1,54.88,  Customer117@Mail.COM ,5
+P-10031,2024-06-14, SPORTS,La Romana ,Web,USD 134.39,1,100.28,  Customer46@Mail.COM ,4
+P-11064,03-Jul-2025,BOOKS,Santo Domingo,Store,"$ 23,04",5,11.49,  Customer284@Mail.COM ,3
+P-10987,18/08/2024,HOME ,Puerto Plata,Web,USD 84.13,3,37.96,  Customer218@Mail.COM ,5
+P-10116,28-Jan-2024,Home ,Santo Domingo,Store,"$ 116,59",4,69.91,  Customer11@Mail.COM ,5
+P-10897,09/02/2024,Home,Santo Domingo,Web,134.61,2,68.58,  Customer157@Mail.COM ,4
+P-10869,30-Jan-2024,electronics,Puerto Plata,Web,274.77,2,154.08,  Customer129@Mail.COM ,4
+P-10000,06/03/2024,CLOTHING,Santiago,Store,"$ 121,63",1,59.66,  Customer208@Mail.COM ,4
+P-10747,17/08/2024,CLOTHING,Santo Domingo,Store,USD 36.39,1,25.64,  Customer105@Mail.COM ,3
+P-10665,22-May-2025, SPORTS,Bávaro,-,131.29,5,62.02,  Customer204@Mail.COM ,4
+P-10777,27/03/2024,Sports ,N/A,Web,111.62,2,55.6,  Customer254@Mail.COM ,4
+P-10005,18-Sep-2025,Sports ,La Romana,Web,198.75,-3,116.3,  Customer55@Mail.COM ,2
+P-10785,05-Mar-2025,Electronics ,Santo Domingo,Store,333.29,2,174.65,  Customer276@Mail.COM ,3
+P-10648,02/12/2025,Books,La Romana,Store,"$ 12,73",4,8.08,  Customer231@Mail.COM ,5
+P-10613,2024-10-08,clothing ,Santiago,App,110.55,5,78.28,  Customer75@Mail.COM ,4
+P-10101,25-May-2024,clothing ,La Romana,App,61.60,5,44.94,  Customer204@Mail.COM ,4
+P-10526,2025-11-05,HOME ,Santo Domingo,App,  69.52  ,3,32.76,  Customer95@Mail.COM ,4
+P-10039,06/04/2025,Sports ,N/A,Store,USD 80.76,1,59.17,  Customer7@Mail.COM ,5
+P-11145,18-Dec-2024,Home ,Santiago,Web,91.58,2,60.87,  Customer2@Mail.COM ,no data
+P-10431,23-Jun-2025,Sports,Santiago,Store,USD 96.02,4,65.0,  Customer47@Mail.COM ,5
+P-10016,2025-01-09,sports,Santo Domingo,Store,"$ 140,96",5,66.18,  Customer17@Mail.COM ,1
+P-10985,2025-04-21, Books,Puerto Plata,App,19.44,1,13.7,  Customer127@Mail.COM ,2
+P-10427,2025-08-10,CLOTHING,N/A,Web,USD 82.49,3,41.22,  Customer177@Mail.COM ,no data
+P-10884,16-Aug-2025,HOME ,La Romana,App,"$ 105,56",2,71.74,  Customer29@Mail.COM ,5
+P-10452,30-Dec-2024, Clothing,La Romana,Store,"$ 61,33",5,43.25,  Customer220@Mail.COM ,5
+P-10894,01/07/2025,Clothing,Puerto Plata,Web,  71.94  ,5,53.57,  Customer182@Mail.COM ,4
+P-10148,2025-08-22,sports,Santiago,App,"$ 92,05",2,65.61,  Customer296@Mail.COM ,3
+P-10124,2025-09-16,Electronics ,Bávaro,Web,"$ 419,67",1,210.62,  Customer96@Mail.COM ,4
+P-10177,27/04/2024,ELECTRONICS ,Santiago,Web,589.74,5,363.92,  Customer279@Mail.COM ,4
+P-10136,2025-03-16,Electronics ,Puerto Plata,Web,"$ 707,54",5,504.65,  Customer287@Mail.COM ,5
+P-10336,04/12/2025,BOOKS,Santiago,Web,"$ 18,55",3,11.38,  Customer81@Mail.COM ,5
+P-10803,01-Nov-2025, Clothing,La Romana,Store,USD 48.80,3,31.76,  Customer158@Mail.COM ,4
+P-10118,2024-06-28,home,Puerto Plata,Web,,5,53.49,  Customer36@Mail.COM ,3
+P-11174,2024-01-07,Home,Puerto Plata,Web,  112.89  ,4,71.07,  Customer233@Mail.COM ,5
+P-10505,2024-11-27,sports,Santo Domingo,Web,141.74,4,80.57,  Customer91@Mail.COM ,4
+P-10669,06/04/2024,CLOTHING,Puerto Plata,Store,60.00,4,28.74,  Customer262@Mail.COM ,4
+P-10192,19/03/2025,Clothing,Santiago,App,"$ 41,31",4,18.74,  Customer75@Mail.COM ,5
+P-11131,04/05/2025,ELECTRONICS ,Santiago,Store,USD 368.47,2,261.39,  Customer153@Mail.COM ,1
+P-10707,21-Feb-2025,home,Santiago,Web,USD 82.68,5,58.79,  Customer146@Mail.COM ,3
+P-10602,23-Jun-2025,Sports ,Santo Domingo,Web,  99.41  ,2,72.41,  Customer180@Mail.COM ,4
+P-11007,02-Jan-2025,Clothing,Bávaro,Web,USD 71.31,1,39.78,  Customer90@Mail.COM ,5
+P-10815,02-Sep-2025,Sports,Santo Domingo,Web,USD 103.27,1,59.61,  Customer117@Mail.COM ,3
+P-10937,2024-04-18,Sports,La Romana,Web,194.60,4,140.47,  Customer285@Mail.COM ,3
+P-10041,07-Jul-2025, SPORTS,Bávaro,App,102.97,5,50.87,  Customer101@Mail.COM ,no data
+P-10358,2024-03-07, Clothing,Bávaro,Web,  30.17  ,2,22.15,  Customer32@Mail.COM ,4
+P-10297,16/11/2024,Electronics ,Santiago,Web,491.25,3,269.41,  Customer241@Mail.COM ,1
+P-10517,2024-02-18,Sports ,N/A,App,95.51,1,64.44,  Customer200@Mail.COM ,4
+P-10811,2025-10-03,BOOKS,Santiago,App,USD 19.87,3,10.34,  Customer187@Mail.COM ,2
+P-10465,06/12/2025,BOOKS,Bávaro,Store,24.64,3,17.91,  Customer295@Mail.COM ,no data
+P-10410,07-May-2024,Home ,La Romana,App,  111.31  ,1,83.42,  Customer144@Mail.COM ,5
+P-11045,2024-04-22, Clothing,Puerto Plata,App,57.32,5,38.31,  Customer38@Mail.COM ,4
+P-11048,2025-05-02,BOOKS,Santo Domingo,App,"$ 17,02",5,12.27,  Customer240@Mail.COM ,3
+P-10726,10/06/2025,clothing ,Santo Domingo,-,  96.94  ,5,56.15,  Customer11@Mail.COM ,5
+P-10783,30/03/2024,BOOKS,Santiago,App,USD 20.10,1,9.55,  Customer82@Mail.COM ,5
+P-10782,30-Mar-2024,Home,Santo Domingo,App,  116.37  ,2,60.03,  Customer103@Mail.COM ,4
+P-10527,15-Apr-2024,home,Bávaro,App,USD 82.90,1,42.48,  Customer243@Mail.COM ,5
+P-11073,18-Jan-2025,ELECTRONICS ,La Romana,Store,297.03,3,186.52,  Customer118@Mail.COM ,no data
+P-10703,2024-05-05,clothing ,Bávaro,App,USD 64.02,3,28.92,  Customer233@Mail.COM ,4
+P-10420,08/11/2025, Books,Bávaro,Web,"$ 17,41",2,8.37,  Customer281@Mail.COM ,no data
+P-10827,16-Oct-2025,ELECTRONICS ,Puerto Plata,Store,USD 403.51,1,275.12,  Customer57@Mail.COM ,3
+P-10873,01/04/2024,clothing ,La Romana,Web,36.09,2,18.71,  Customer298@Mail.COM ,5
+P-11179,19/01/2024,CLOTHING,Santo Domingo,Store,USD 50.99,4,26.3,  Customer260@Mail.COM ,4
+P-10457,2025-04-07,Electronics,Santiago,Store,487.23,2,318.03,  Customer75@Mail.COM ,5
+P-10111,23/07/2025,HOME ,Bávaro,App,USD 144.70,5,79.81,  Customer134@Mail.COM ,5
+P-11099,2024-11-12,sports,La Romana,Web,USD 122.77,2,84.66,  Customer281@Mail.COM ,5
+P-10890,13-Mar-2024,Electronics ,La Romana,Web,,5,359.87,  Customer98@Mail.COM ,4
+P-10618,14/02/2024,Home ,Santo Domingo,App,  99.52  ,5,53.93,  Customer60@Mail.COM ,5
+P-10990,07/09/2024,ELECTRONICS ,Santiago,App,  362.57  ,3,187.41,  Customer114@Mail.COM ,4
+P-10102,10/08/2025,ELECTRONICS ,N/A,Store,  496.89  ,5,239.59,  Customer71@Mail.COM ,2
+P-10454,2025-03-11,CLOTHING,Santo Domingo,App,  32.60  ,3,15.55,  Customer200@Mail.COM ,no data
+P-11029,31/08/2024, Clothing,Santiago,Store,77.93,3,51.66,  Customer99@Mail.COM ,3
+P-10910,2025-07-16,Electronics ,Santiago,Store,  256.46  ,4,164.88,  Customer137@Mail.COM ,no data
+P-10881,13-Sep-2025,Electronics ,Puerto Plata,Web,639.12,3,343.37,  Customer299@Mail.COM ,4
+P-10761,07-Feb-2025, Clothing,Santo Domingo,App,,3,25.86,  Customer167@Mail.COM ,no data
+P-10457,2025-04-07,Electronics,Santiago,Store,487.23,2,318.03,  Customer75@Mail.COM ,5
+P-10635,15-May-2025, Electronics,Bávaro,Web,USD 552.56,4,258.43,  Customer91@Mail.COM ,3
+P-10737,31-Aug-2024,Home ,Santiago,Web,128.48,2,94.95,  Customer185@Mail.COM ,5
+P-10068,25-Feb-2024, Clothing,Santiago,Web,"$ 39,53",4,23.19,  Customer261@Mail.COM ,5
+P-10796,2025-12-07,Home,La Romana,Store,"$ 111,37",2,74.01,  Customer77@Mail.COM ,2
+P-10546,09/11/2024,sports,Puerto Plata,Web,  115.72  ,5,78.42,  Customer103@Mail.COM ,no data
+P-11182,19/05/2025, Clothing,Puerto Plata,-,  76.86  ,4,56.69,  Customer66@Mail.COM ,4
+P-10682,2025-12-01,CLOTHING,Bávaro,Store,  133.73  ,3,71.11,  Customer79@Mail.COM ,5
+P-10742,2025-04-08,Clothing,Santo Domingo,Web,  33.09  ,4,21.41,  Customer225@Mail.COM ,5
+P-10656,13-Jul-2025,Sports,La Romana,Web,"$ 315,70",2,188.78,  Customer72@Mail.COM ,2
+P-10252,17/05/2024,Sports,Santiago,Web,"$ 191,97",1,104.31,  Customer4@Mail.COM ,5
+P-10677,02-Mar-2024, Electronics,Santiago,Web,503.97,3,371.9,  Customer148@Mail.COM ,3
+P-10753,14/11/2025,clothing ,Puerto Plata,Store,100.22,3,64.28,  Customer286@Mail.COM ,4
+P-10134,03-Aug-2025,electronics,Santo Domingo,App,  851.91  ,5,553.58,  Customer106@Mail.COM ,5
+P-10636,20/06/2024,Electronics,La Romana,Web,"$ 353,43",1,171.05,  Customer200@Mail.COM ,5
+P-10867,03/09/2025, Clothing,Santo Domingo,-,USD 56.49,2,,  Customer60@Mail.COM ,3
+P-10720,11/04/2024,Clothing,Santiago,Store,"$ 59,48",4,38.19,  Customer184@Mail.COM ,5
+P-10127,2025-07-12, Electronics,La Romana,Web,USD 476.20,4,270.87,  Customer13@Mail.COM ,4
+P-11028,16-Feb-2025,Electronics ,Santo Domingo,Web,"$ 160,41",2,106.82,  Customer203@Mail.COM ,1
+P-11147,2025-07-15,HOME ,N/A,-,USD 90.10,4,65.56,  Customer297@Mail.COM ,2
+P-11128,10/02/2025,Electronics,Bávaro,Web,"$ 523,96",2,350.41,  Customer193@Mail.COM ,2
+P-10237,11/11/2024,BOOKS,Santiago,Web,24.18,5,,  Customer194@Mail.COM ,4
+P-11141,2024-09-04,Clothing,Bávaro,Web,56.88,1,39.68,  Customer152@Mail.COM ,1
+P-10813,26/07/2024, Books,Santo Domingo,Store,,4,15.17,  Customer189@Mail.COM ,5
+P-10891,02/06/2025,sports,Santo Domingo,Web,USD 166.50,2,78.29,  Customer121@Mail.COM ,4
+P-10871,2024-05-27,Electronics,Santo Domingo,Store,USD 401.89,1,226.28,  Customer243@Mail.COM ,5
+P-10055,2024-02-01, Clothing,Santo Domingo,Store,USD 58.14,3,42.36,  Customer151@Mail.COM ,4
+P-11008,19/06/2025,CLOTHING,La Romana,Web,"$ 69,13",1,50.0,  Customer31@Mail.COM ,4
+P-10105,28/07/2025,HOME ,Puerto Plata,App,118.68,5,64.89,  Customer209@Mail.COM ,4
+P-10163,2024-10-23,Electronics,Santiago,Web,USD 604.28,4,387.55,  Customer106@Mail.COM ,4
+P-10923,15-Apr-2024,Sports,La Romana,Web,,1,89.73,  Customer128@Mail.COM ,4
+P-10721,2025-11-10, Clothing,Bávaro,Store,74.42,4,49.86,  Customer241@Mail.COM ,no data
+P-10650,23-Dec-2024, Electronics,Santiago,App,  346.21  ,4,162.48,  Customer21@Mail.COM ,no data
+P-10932,06-Jul-2024,Home ,Bávaro,-,"$ 75,52",5,48.66,  Customer214@Mail.COM ,1
+P-11067,12-Apr-2025, Clothing,La Romana,Web,USD 39.07,1,19.55,  Customer47@Mail.COM ,4
+P-10780,02/10/2025, Clothing,Bávaro,Store,"$ 83,37",4,41.23,  Customer54@Mail.COM ,3
+P-10518,13-Dec-2024,clothing ,Bávaro,Web,  55.49  ,4,39.62,  Customer142@Mail.COM ,3
+P-10591,20/10/2025,Clothing,Bávaro,App,USD 50.59,1,24.92,  Customer270@Mail.COM ,5
+P-10692,10-Nov-2025,HOME ,Santo Domingo,Web,"$ 67,75",4,50.72,  Customer290@Mail.COM ,5
+P-10870,29/11/2024,Books,Santiago,Web,  12.11  ,5,7.57,  Customer122@Mail.COM ,1
+P-11193,28-May-2025,Home ,Santo Domingo,Web,79.63,4,41.71,  Customer147@Mail.COM ,1
+P-10555,03/01/2025,electronics,Santo Domingo,-,USD 615.84,2,431.39,  Customer268@Mail.COM ,5
+P-10543,07/05/2024,sports,La Romana,Web,USD 193.06,2,116.17,  Customer295@Mail.COM ,4
+P-10794,10-Nov-2024,sports,Santo Domingo,Web,  200.79  ,5,95.98,  Customer118@Mail.COM ,2
+P-10624,17/03/2025,electronics,Santiago,App,"$ 597,34",2,286.94,  Customer53@Mail.COM ,3
+P-10760,2024-05-08,Home,Puerto Plata,Web,"$ 71,37",3,45.52,  Customer96@Mail.COM ,4
+P-10963,07/06/2024,books ,La Romana,Web,USD 28.63,3,19.26,  Customer32@Mail.COM ,4
+P-10406,2024-11-12,books ,Santiago,Web,,3,31.23,  Customer7@Mail.COM ,5
+P-11091,23-Nov-2024,books ,Santo Domingo,Web,,3,25.23,  Customer201@Mail.COM ,4
+P-11014,14/01/2025,Sports,Santiago,Store,  92.34  ,2,,  Customer2@Mail.COM ,3
+P-10446,17-Aug-2024, Electronics,Bávaro,-,  468.55  ,2,226.6,  Customer87@Mail.COM ,4
+P-10479,20-Mar-2024,clothing ,Bávaro,Web,USD 61.33,2,43.36,  Customer218@Mail.COM ,3
+P-10818,30-Apr-2025,books ,Bávaro,Web,  37.03  ,1,17.34,  Customer3@Mail.COM ,2
+P-10717,25/12/2024,Electronics,N/A,Web,257.11,5,140.22,  Customer74@Mail.COM ,4
+P-11108,2025-11-17,Sports,Puerto Plata,App,"$ 91,41",2,66.68,  Customer121@Mail.COM ,4
+P-10261,04/05/2024,Sports ,Santiago,Web,106.01,5,52.89,  Customer152@Mail.COM ,1
+P-10294,01/02/2025,sports,Santiago,-,  119.64  ,2,69.84,  Customer97@Mail.COM ,5
+P-11104,11/08/2024,clothing ,Bávaro,Web,"$ 54,13",1,,  Customer157@Mail.COM ,no data
+P-10938,03-Dec-2024,Sports ,Santiago,App,  157.26  ,5,98.98,  Customer54@Mail.COM ,4
+P-10715,2025-08-06,home,La Romana,-,USD 87.36,3,64.26,  Customer124@Mail.COM ,4
+P-10991,2025-02-04,ELECTRONICS ,Santiago,Store,USD 580.63,4,302.92,  Customer214@Mail.COM ,3
+P-10159,26/07/2025,CLOTHING,N/A,Store,USD 89.75,3,58.54,  Customer158@Mail.COM ,5
+P-10723,28/03/2024, SPORTS,Puerto Plata,Store,USD 95.95,1,59.35,  Customer102@Mail.COM ,no data
+P-10609,18/09/2025,Clothing,Bávaro,App,57.38,4,36.71,  Customer19@Mail.COM ,3
+P-10778,2024-07-16,home,Bávaro,Web,  48.21  ,1,30.18,  Customer274@Mail.COM ,4
+P-10333,28/08/2025, SPORTS,Bávaro,Store,152.46,3,97.4,  Customer280@Mail.COM ,no data
+P-10279,01/03/2024,home,Santo Domingo,Store,USD 120.13,2,79.47,  Customer251@Mail.COM ,4
+P-10140,18-Dec-2025,Electronics ,Puerto Plata,Store,"$ 473,04",2,254.17,  Customer264@Mail.COM ,5
+P-10533,26-Jul-2024,Sports,Bávaro,Web,158.11,1,105.6,  Customer59@Mail.COM ,4
+P-11068,31/08/2024,electronics,Puerto Plata,App,"$ 510,12",3,250.73,  Customer219@Mail.COM ,4
+P-10014,07-Jun-2025,clothing ,La Romana,App,  40.13  ,3,19.59,  Customer57@Mail.COM ,4
+P-10719,13-Mar-2025,Sports ,Puerto Plata,Web,USD 61.82,2,31.35,  Customer55@Mail.COM ,3
+P-10392,25-Sep-2024, SPORTS,La Romana,Web,"$ 104,33",4,55.72,  Customer258@Mail.COM ,4
+P-10422,13-Jul-2025,Books,Santo Domingo,Store,  22.24  ,1,13.8,  Customer71@Mail.COM ,5
+P-11076,03-Jun-2025,Sports,Puerto Plata,Web,"$ 107,82",5,59.66,  Customer211@Mail.COM ,3
+P-10462,30/06/2025, Clothing,Bávaro,Store,  60.19  ,5,44.8,  Customer201@Mail.COM ,4
+P-11035,26/06/2025, Clothing,Bávaro,Store,USD 55.26,5,36.52,  Customer280@Mail.COM ,4
+P-10980,06-Mar-2025,Books,Bávaro,Web,"$ 37,88",2,21.58,  Customer257@Mail.COM ,2
+P-10619,2024-04-12,Electronics ,Puerto Plata,App,USD 226.60,3,137.24,  Customer104@Mail.COM ,5
+P-10822,09/04/2024,CLOTHING,Santiago,App,  50.65  ,5,35.44,  Customer143@Mail.COM ,4
+P-10236,29-Apr-2025,sports,Santo Domingo,Store,"$ 113,10",5,78.44,  Customer228@Mail.COM ,3
+P-10466,2024-05-01, Clothing,Bávaro,App,  32.67  ,5,16.84,  Customer32@Mail.COM ,5
+P-10291,13/07/2024,books ,Puerto Plata,App,USD 19.78,2,13.64,  Customer149@Mail.COM ,4
+P-10233,07-Jul-2025,Home ,La Romana,Web,103.99,5,67.05,  Customer278@Mail.COM ,no data
+P-11087,2025-12-23,HOME ,Puerto Plata,Store,USD 60.05,2,44.7,  Customer36@Mail.COM ,4
+P-10409,2024-01-11, Clothing,Bávaro,Web,61.18,3,40.12,  Customer154@Mail.COM ,5
+P-10933,18/04/2025,Sports,Santo Domingo,App,116.80,5,65.1,  Customer67@Mail.COM ,5
+P-10319,2025-07-15,Home ,Bávaro,Store,USD 84.76,4,49.11,  Customer246@Mail.COM ,5
+P-10109,2025-05-29,CLOTHING,Santo Domingo,Store,67.28,1,32.32,  Customer82@Mail.COM ,5
+P-10903,07/10/2025,clothing ,Puerto Plata,Web,USD 48.93,2,35.35,  Customer213@Mail.COM ,5
+P-10709,2024-12-06,BOOKS,Puerto Plata,App,20.20,4,,  Customer21@Mail.COM ,3
+P-10718,2024-06-21,sports,Santiago,Web,  54.60  ,1,35.07,  Customer217@Mail.COM ,4
+P-10710,10-May-2025,CLOTHING,Puerto Plata,App,  59.93  ,1,28.47,  Customer29@Mail.COM ,4
+P-10059,13-May-2025,Clothing,Puerto Plata,Web,USD 38.12,2,20.31,  Customer124@Mail.COM ,4
+P-11005,03/11/2025,clothing ,La Romana,Web,66.26,5,31.48,  Customer163@Mail.COM ,4
+P-10928,2024-11-01,Electronics ,Puerto Plata,Web,,1,272.18,  Customer177@Mail.COM ,5
+P-10461,12-Apr-2024,Home ,Puerto Plata,Web,99.89,2,47.32,  Customer147@Mail.COM ,4
+P-11098,31/01/2024,Books,La Romana,Store,  17.39  ,1,7.96,  Customer264@Mail.COM ,5
+P-10534,25/02/2025,BOOKS,La Romana,App,  27.28  ,3,15.86,  Customer275@Mail.COM ,5
+P-10628,2025-01-03, Books,Santo Domingo,Web,"$ 40,70",3,25.26,  Customer89@Mail.COM ,4
+P-10063,07/12/2025, Electronics,La Romana,Web,USD 951.94,1,704.7,  Customer251@Mail.COM ,4
+P-10700,2025-01-14,Electronics,Santo Domingo,App,"$ 369,99",4,263.99,  Customer251@Mail.COM ,3
+P-11106,27-Jun-2024,electronics,Santo Domingo,Web,  623.96  ,1,432.54,  Customer6@Mail.COM ,5
+P-10401,21-Jul-2025,CLOTHING,Santo Domingo,Web,77.36,3,39.12,  Customer204@Mail.COM ,5
+P-10679,2025-11-14,Home,Santiago,App,USD 66.89,3,45.7,  Customer35@Mail.COM ,4
+P-10371,28-Apr-2025,Electronics,Bávaro,App,USD 377.56,-2,214.39,  Customer94@Mail.COM ,4
+P-10399,14/08/2024,Clothing,Santo Domingo,Store,USD 72.16,5,45.77,  Customer224@Mail.COM ,3
+P-10673,2024-03-10,HOME ,La Romana,-,94.93,3,49.91,  Customer180@Mail.COM ,4
+P-10986,26-Mar-2025,clothing ,Puerto Plata,App,  66.78  ,2,41.38,  Customer106@Mail.COM ,3
+P-10988,2024-06-28,Clothing,Bávaro,App,"$ 76,42",3,36.51,  Customer27@Mail.COM ,4
+P-10037,2025-08-27,Sports,Santiago,App,140.27,3,82.33,  Customer118@Mail.COM ,4
+P-10589,2025-09-07,Home,La Romana,Store,103.24,4,74.74,  Customer226@Mail.COM ,4
+P-10743,16-Jul-2024,home,Puerto Plata,Store,USD 85.64,4,40.76,  Customer251@Mail.COM ,4
+P-10106,2025-07-23,sports,Santiago,Web,  164.27  ,3,111.18,  Customer299@Mail.COM ,3
+P-10322,2025-03-24,Home,Santo Domingo,Store,  121.32  ,4,61.47,  Customer257@Mail.COM ,no data
+P-10351,02/02/2024,clothing ,La Romana,Store,USD 53.79,3,29.13,  Customer156@Mail.COM ,4
+P-10356,20-Apr-2024,Sports,Santiago,Web,"$ 80,94",5,57.83,  Customer63@Mail.COM ,5
+P-10251,26-Dec-2024,ELECTRONICS ,La Romana,Web,USD 354.46,3,225.08,  Customer88@Mail.COM ,5
+P-10958,2025-12-10,home,Puerto Plata,App,  65.43  ,1,47.22,  Customer246@Mail.COM ,4
+P-11049,28-Mar-2024, SPORTS,La Romana,Web,156.42,2,72.46,  Customer231@Mail.COM ,3
+P-10390,29/06/2025,home,Puerto Plata,Store,  74.46  ,4,42.79,  Customer75@Mail.COM ,4
+P-10443,22-Dec-2024,Home ,Santo Domingo,Web,USD 73.05,5,38.03,  Customer271@Mail.COM ,4
+P-11161,30/12/2024,Electronics ,Puerto Plata,App,560.82,2,400.5,  Customer247@Mail.COM ,4
+P-10215,17-Jul-2024,books ,Santiago,Web,USD 14.33,-2,6.65,  Customer25@Mail.COM ,3
+P-10338,27-May-2024,BOOKS,Bávaro,Web,  17.06  ,4,7.88,  Customer238@Mail.COM ,4
+P-10056,02-Feb-2025,Sports ,La Romana,Web,"$ 153,13",1,107.69,  Customer268@Mail.COM ,5
+P-10668,01-Nov-2025,CLOTHING,Santiago,Web,,2,71.29,  Customer201@Mail.COM ,4
+P-10632,12-Nov-2024, Electronics,La Romana,Web,"$ 308,49",2,143.18,  Customer213@Mail.COM ,4
+P-10681,10/04/2024,CLOTHING,La Romana,Web,999999.00,3,33.78,  Customer88@Mail.COM ,5
+P-10181,2024-04-21,Books,La Romana,Store,22.07,1,16.43,  Customer185@Mail.COM ,5
+P-10053,06-Dec-2024,clothing ,Santiago,Web,27.53,2,12.66,  Customer84@Mail.COM ,4
+P-11041,17/09/2025,ELECTRONICS ,Santo Domingo,Web,340.77,3,163.78,  Customer102@Mail.COM ,3
+P-11177,2024-05-19, Clothing,Puerto Plata,App,73.06,2,38.11,  Customer122@Mail.COM ,4
+P-10346,2025-12-24,Sports ,La Romana,App,  77.52  ,2,35.8,  Customer296@Mail.COM ,5
+P-10231,17/09/2025,Home,N/A,Store,USD 116.97,2,53.58,  Customer166@Mail.COM ,4
+P-10151,2024-07-24,CLOTHING,Santo Domingo,Web,USD 45.95,3,34.08,  Customer74@Mail.COM ,3
+P-10500,24-Mar-2024,Electronics ,Santo Domingo,Web,"$ 402,58",2,232.86,  Customer5@Mail.COM ,4
+P-11074,06/12/2024,sports,Santo Domingo,Web,  161.18  ,1,116.77,  Customer105@Mail.COM ,5
+P-10230,04-Dec-2024,Home,Puerto Plata,App,  67.71  ,1,32.11,  Customer218@Mail.COM ,3
+P-10524,20-Aug-2024,clothing ,Santiago,-,"$ 27,17",1,18.05,  Customer48@Mail.COM ,4
+P-10918,04/07/2024,electronics,La Romana,Web,  445.30  ,1,264.07,  Customer80@Mail.COM ,1
+P-10021,27/09/2024,CLOTHING,Santiago,Store,90.47,3,41.21,  Customer132@Mail.COM ,4
+P-10405,31/12/2024,CLOTHING,Puerto Plata,Web,184.24,4,126.19,  Customer248@Mail.COM ,4
+P-10257,16-Mar-2024,Sports ,Puerto Plata,Web,189.81,5,107.78,  Customer10@Mail.COM ,1
+P-10388,2025-10-13,CLOTHING,Bávaro,Store,"$ 52,17",1,36.87,  Customer213@Mail.COM ,no data
+P-10915,30/11/2024,clothing ,La Romana,App,USD 64.04,1,37.01,  Customer64@Mail.COM ,4
+P-10525,14/08/2024,Home,Santo Domingo,Web,52.57,2,23.8,  Customer111@Mail.COM ,no data
+P-10185,21-Nov-2024,clothing ,Puerto Plata,App,,1,35.96,  Customer73@Mail.COM ,1
+P-10043,2024-09-15, Clothing,Bávaro,Web,USD 54.80,4,29.03,  Customer151@Mail.COM ,4
+P-10473,07-Dec-2024,books ,Santiago,App,31.86,4,18.77,  Customer253@Mail.COM ,2
+P-10944,04-Apr-2024, Clothing,Bávaro,Store,"$ 22,45",2,15.82,  Customer186@Mail.COM ,4
+P-10142,2024-07-20,Sports ,La Romana,Web,  97.47  ,5,55.39,  Customer170@Mail.COM ,3
+P-11018,2024-01-31,BOOKS,Santiago,Web,  23.79  ,5,15.09,  Customer266@Mail.COM ,5
+P-10889,2024-07-16,CLOTHING,Santo Domingo,Web,55.66,2,37.33,  Customer195@Mail.COM ,1
+P-11123,2024-06-26,HOME ,Santiago,Web,USD 84.85,3,47.39,  Customer160@Mail.COM ,5
+P-10842,25-Oct-2025,Electronics ,Bávaro,Store,  296.85  ,4,171.48,  Customer80@Mail.COM ,4
+P-10787,2025-05-15, Clothing,Puerto Plata,Web,USD 92.51,1,43.81,  Customer48@Mail.COM ,5
+P-10750,02/12/2025, SPORTS,Puerto Plata,Store,  206.79  ,4,104.49,  Customer254@Mail.COM ,4
+P-10919,2025-04-09,Electronics ,Santo Domingo,Web,USD 354.00,3,220.41,  Customer147@Mail.COM ,5
+P-10329,09-Feb-2025,Sports ,Santiago,App,203.67,2,105.47,  Customer157@Mail.COM ,5
+P-10512,05-Sep-2025,Home ,Santo Domingo,-,"$ 63,66",1,,  Customer208@Mail.COM ,no data
+P-10888,12/01/2024,books ,Bávaro ,Store,"$ 28,51",1,18.97,  Customer59@Mail.COM ,1
+P-10941,21-Oct-2024,clothing ,La Romana,Web,45.29,2,20.65,  Customer49@Mail.COM ,5
+P-10579,15/03/2024,electronics,Bávaro,Web,USD 305.96,5,193.53,  Customer100@Mail.COM ,5
+P-10128,23-Feb-2025,Clothing,Bávaro,App,"$ 72,90",2,45.0,  Customer225@Mail.COM ,4
+P-10683,30-Nov-2025,Home ,La Romana,Web,USD 81.65,4,43.92,  Customer140@Mail.COM ,5
+P-10752,03-Mar-2024,Clothing,La Romana,App,"$ 27,88",3,18.52,  Customer262@Mail.COM ,no data
+P-10880,2024-03-03,CLOTHING,Santiago,Web,"$ 53,28",3,27.65,  Customer195@Mail.COM ,1
+P-10905,01-Jun-2025,Home ,Santiago,App,,2,,  Customer258@Mail.COM ,1
+P-11149,13/09/2025,CLOTHING,Santo Domingo,Store,66.82,4,36.79,  Customer235@Mail.COM ,1
+P-10977,21-Feb-2025,sports,Santo Domingo,Web,124.08,1,74.8,  Customer55@Mail.COM ,4
+P-11092,07/09/2025,Clothing,Bávaro,-,"$ 66,95",3,40.98,  Customer164@Mail.COM ,5
+P-11022,26-Sep-2025,Sports ,Puerto Plata,App,  121.65  ,2,87.57,  Customer251@Mail.COM ,5
+P-10151,2024-07-24,CLOTHING,Santo Domingo,Web,USD 45.95,3,34.08,  Customer74@Mail.COM ,3
+P-11135,2024-02-12,Sports ,Santiago,Web,USD 170.06,5,82.63,  Customer103@Mail.COM ,3
+P-10643,2024-12-17,ELECTRONICS ,Santiago,App,USD 518.57,5,350.72,  Customer111@Mail.COM ,4
+P-11110,06/04/2025,Sports,La Romana,Web,  108.60  ,4,68.38,  Customer204@Mail.COM ,4
+P-10283,2024-12-24,clothing ,Bávaro,Web,USD 39.05,4,27.06,  Customer204@Mail.COM ,5
+P-10645,27/08/2024, Clothing,Santo Domingo,Store,,1,31.77,  Customer32@Mail.COM ,5
+P-10417,29/03/2024,Sports ,N/A,Web,144.42,5,,  Customer246@Mail.COM ,4
+P-11071,01/06/2024,HOME ,Puerto Plata,Web,USD 145.83,4,80.91,  Customer146@Mail.COM ,5
+P-10642,15/09/2025, Clothing,Bávaro,Store,  40.22  ,3,22.46,  Customer165@Mail.COM ,5
+P-10808,2024-10-12,Sports ,N/A,Web,"$ 150,24",1,94.37,  Customer247@Mail.COM ,4
+P-10114,04/01/2025,Sports ,La Romana,Store,  134.75  ,5,93.09,  Customer34@Mail.COM ,5
+P-10886,2024-02-08,BOOKS,Santo Domingo,App,  11.45  ,5,7.93,  Customer223@Mail.COM ,5
+P-10289,2024-12-11,Home ,Santo Domingo,Web,117.93,3,61.04,  Customer99@Mail.COM ,4
+P-10861,08/11/2025,Home ,Santo Domingo,App,36.77,1,23.15,  Customer159@Mail.COM ,4
+P-11142,10-Nov-2025, Electronics,Santiago,Web,  371.56  ,1,221.79,  Customer45@Mail.COM ,3
+P-10271,2024-01-17,Electronics ,Bávaro,Store,USD 372.21,5,195.18,  Customer23@Mail.COM ,4
+P-10781,2025-04-10, Electronics,Bávaro,Web,315.56,4,203.65,  Customer63@Mail.COM ,5
+P-10313,2024-07-24,books ,Bávaro,Web,30.87,3,22.71,  Customer184@Mail.COM ,1
+P-11051,2024-09-23, Clothing,La Romana,Store,USD 61.46,1,29.37,  Customer154@Mail.COM ,4
+P-10284,18-Nov-2024,Electronics ,La Romana,Store,"$ 554,26",1,410.92,  Customer275@Mail.COM ,4
+P-10129,08/04/2025,HOME ,Puerto Plata,App,49.44,2,34.99,  Customer37@Mail.COM ,no data
+P-10395,30-Sep-2025,CLOTHING,Santo Domingo,Web,USD 74.33,5,53.49,  Customer217@Mail.COM ,4
+P-11152,10/11/2024,Books,Santiago,Web,"$ 47,21",2,24.62,  Customer81@Mail.COM ,4
+P-10326,21-Jun-2024,Electronics,Puerto Plata,Web,  291.12  ,5,200.0,  Customer154@Mail.COM ,4
+P-10042,26/05/2025,Electronics ,Santo Domingo ,App,  284.70  ,5000,155.78,  Customer144@Mail.COM ,4
+P-10722,08-Sep-2025,ELECTRONICS ,La Romana,Web,  393.19  ,5,188.38,  Customer135@Mail.COM ,1
+P-10982,2025-02-03, Clothing,La Romana,Web,  96.03  ,1,54.64,  Customer221@Mail.COM ,2
+P-10825,07/03/2024,Clothing,Santo Domingo,Web,99.15,2,64.11,  Customer151@Mail.COM ,no data
+P-10856,2024-06-27,clothing ,Puerto Plata,Store,"$ 62,92",5,33.01,  Customer285@Mail.COM ,1
+P-10040,2024-04-30,Sports ,Santiago,App,"$ 149,12",4,95.39,  Customer278@Mail.COM ,1
+P-10306,08/08/2024,Clothing,Santiago,Web,  41.19  ,3,27.88,  Customer105@Mail.COM ,no data
+P-11095,28/02/2024,HOME ,Santiago,App,USD 90.02,2,48.46,  Customer27@Mail.COM ,5
+P-10373,2024-09-29,Books,Santiago,Store,21.50,4,11.38,  Customer110@Mail.COM ,5
+P-10716,12-Jan-2025,Home ,Santiago,Web,"$ 88,42",3,39.8,  Customer17@Mail.COM ,4
+P-10909,07/03/2024,Sports ,La Romana,App,138.75,1,68.45,  Customer194@Mail.COM ,4
+P-10495,28/10/2024,CLOTHING,Puerto Plata,Web,USD 74.99,2,55.5,  Customer260@Mail.COM ,5
+P-10272,20-Apr-2024,Books,Santiago,Web,"$ 23,31",3,14.66,  Customer79@Mail.COM ,1
+P-10008,27-May-2024,Sports ,Santiago,Store,"$ 112,64",2,58.48,  Customer271@Mail.COM ,5
+P-10925,2025-11-21,Electronics,Puerto Plata,Web,425.90,3,220.31,  Customer78@Mail.COM ,3
+P-10816,01/02/2024,HOME ,La Romana,App,"$ 89,77",1,62.11,  Customer163@Mail.COM ,5
+P-10652,2024-05-27, Electronics,Bávaro,App,"$ 393,22",1,282.61,  Customer47@Mail.COM ,no data
+P-11056,24/11/2024,CLOTHING,Puerto Plata,Store,"$ 40,80",4,23.16,  Customer77@Mail.COM ,4
+P-10397,2024-05-23,Electronics,Puerto Plata,App,277.42,2,185.07,  Customer166@Mail.COM ,3
+P-10414,14/01/2024,CLOTHING,La Romana,Web,  38.71  ,4,26.82,  Customer121@Mail.COM ,4
+P-10935,17-Nov-2025,Clothing,Santiago,Store,USD 68.23,3,37.13,  Customer126@Mail.COM ,5
+P-10832,2024-11-26,ELECTRONICS ,Bávaro,Store,"$ 679,58",2,308.86,  Customer258@Mail.COM ,5
+P-11009,2025-01-14,CLOTHING,Bávaro,Web,47.65,3,22.5,  Customer287@Mail.COM ,4
+P-10504,19/07/2024,Electronics,Puerto Plata,App,"$ 464,44",3,,  Customer47@Mail.COM ,4
+P-10724,2025-07-27,CLOTHING,Puerto Plata,Store,"$ 53,19",4,31.28,  Customer104@Mail.COM ,5
+P-10532,2024-04-23, Electronics,Puerto Plata,Web,"$ 490,16",4,316.27,  Customer210@Mail.COM ,3
+P-10762,23/11/2025,Home,Santo Domingo,Store,  133.93  ,1,81.35,  Customer59@Mail.COM ,5
+P-11042,2024-10-30,Clothing,La Romana,Store,  112.27  ,3,79.45,  Customer24@Mail.COM ,4
+P-10902,08-Jun-2024,CLOTHING,Santiago,Store,  76.99  ,4,46.52,  Customer256@Mail.COM ,4
+P-10951,10/08/2024,Clothing,Santiago,Store,USD 46.78,2,21.15,  Customer265@Mail.COM ,3
+P-11038,14/11/2024,clothing ,Puerto Plata,Web,  70.57  ,1,43.05,  Customer68@Mail.COM ,5
+P-10491,25-Sep-2025,Home ,Puerto Plata,App,USD 72.61,5,43.6,  Customer151@Mail.COM ,4
+P-10079,2025-05-03,CLOTHING,Santo Domingo,Store,USD 59.70,1,30.74,  Customer258@Mail.COM ,4
+P-10874,2025-05-24,Home ,Puerto Plata,Store,  105.95  ,2,72.94,  Customer63@Mail.COM ,5
+P-10342,29/03/2025,ELECTRONICS ,Puerto Plata,Web,,1,165.1,  Customer203@Mail.COM ,5
+P-10407,15-Apr-2024,Clothing,La Romana,App,USD 41.01,2,20.75,  Customer159@Mail.COM ,2
+P-10049,2025-07-22,Electronics,La Romana,Web,283.50,4,169.64,  Customer38@Mail.COM ,5
+P-10250,2024-05-11,Electronics,La Romana,Web,  520.98  ,5,238.43,  Customer180@Mail.COM ,5
+P-11055,27-Dec-2025,CLOTHING,Santo Domingo,App,USD 44.40,2,27.17,  Customer23@Mail.COM ,4
+P-10020,31-Dec-2024,sports,Bávaro,Web,"$ 68,55",3,40.66,  Customer108@Mail.COM ,1
+P-10569,20-Feb-2025,Electronics,Puerto Plata,App,425.41,2,221.54,  Customer240@Mail.COM ,4
+P-10901,2024-01-31,books ,Santo Domingo,Web,25.65,1,19.14,  Customer263@Mail.COM ,5
+P-10135,09/08/2024,Home ,Santo Domingo,Web,USD 43.38,2,23.05,  Customer148@Mail.COM ,5
+P-10536,28-Nov-2024,Clothing,Santo Domingo,Store,"$ 45,96",1,32.42,  Customer14@Mail.COM ,4
+P-10567,01/07/2024,home,Santiago,Web,USD 56.30,2,25.97,  Customer88@Mail.COM ,2
+P-10653,10-Aug-2025,Home ,N/A,Store,112.31,1,63.37,  Customer216@Mail.COM ,5
+P-10696,10/06/2025,ELECTRONICS ,N/A,App,"$ 416,87",4,289.63,  Customer258@Mail.COM ,4
+P-11077,01/05/2024, Clothing,La Romana,Store,87.83,4,42.67,  Customer207@Mail.COM ,4
+P-10481,2025-08-28, Books,Puerto Plata,Web,19.84,5,14.75,  Customer133@Mail.COM ,4
+P-10033,08/02/2025,CLOTHING,Santo Domingo,App,43.75,4,30.75,  Customer134@Mail.COM ,4
+P-10790,2024-03-10,BOOKS,Puerto Plata,Store,  20.65  ,2,12.59,  Customer193@Mail.COM ,4
+P-10998,03-Dec-2025,Sports ,Santiago,Store,  175.62  ,1,115.17,  Customer27@Mail.COM ,4
+P-10382,2025-11-22,sports,La Romana,Web,  116.73  ,3,75.6,  Customer168@Mail.COM ,5
+P-10025,2025-04-15,Clothing,Bávaro,App,36.64,3,24.88,  Customer291@Mail.COM ,5
+P-10047,13-Oct-2025,HOME ,La Romana,Web,USD 127.56,3,67.48,  Customer107@Mail.COM ,5
+P-11072,2025-07-06,sports,Puerto Plata,Store,"$ 95,92",5,53.85,  Customer127@Mail.COM ,5
+P-10174,23/05/2025,Electronics,Bávaro,-,  609.93  ,3,414.91,  Customer113@Mail.COM ,4
+P-10029,19-Nov-2024,Sports,La Romana,Store,167.99,2,98.98,  Customer282@Mail.COM ,3
+P-10571,2024-10-30,Sports,Santo Domingo,Web,USD 172.21,2,92.65,  Customer92@Mail.COM ,4
+P-10153,02/08/2024, Clothing,Bávaro,Web,51.64,5,28.74,  Customer123@Mail.COM ,5
+P-10820,2024-01-18,Sports ,Puerto Plata,Store,"$ 123,71",3,71.94,  Customer25@Mail.COM ,5
+P-10866,21-Aug-2025,Clothing,La Romana,Web,  97.94  ,3,48.95,  Customer188@Mail.COM ,5
+P-11062,15/04/2024,Sports,Bávaro,Store,  194.37  ,2,91.14,  Customer255@Mail.COM ,4
+P-10161,29-Apr-2025,Electronics ,Santiago,App,483.17,5,240.88,  Customer240@Mail.COM ,1
+P-10244,2025-04-03,Electronics ,Puerto Plata,Store,"$ 432,87",2,213.0,  Customer287@Mail.COM ,4
+P-10510,27/12/2025,ELECTRONICS ,Santiago,Web,  784.45  ,2,475.22,  Customer166@Mail.COM ,4
+P-10158,03-Jan-2025, Electronics,Santo Domingo,App,  658.95  ,1,462.07,  Customer25@Mail.COM ,5
+P-10530,12-Mar-2025,BOOKS,Puerto Plata,Web,  13.71  ,4,7.09,  Customer51@Mail.COM ,4
+P-10863,17-Jul-2025,CLOTHING,Puerto Plata,Web,USD 53.04,2,27.74,  Customer290@Mail.COM ,1
+P-10501,20/04/2025,CLOTHING,La Romana,Store,72.59,5,48.23,  Customer83@Mail.COM ,5
+P-10432,25/08/2025,Home,Bávaro,Store,,3,86.12,  Customer141@Mail.COM ,5
+P-10253,2024-08-28,BOOKS,Puerto Plata,App,,3,11.53,  Customer122@Mail.COM ,4
+P-11144,2024-08-29,Sports,Bávaro,Web,"$ 172,32",3,79.55,  Customer11@Mail.COM ,5
+P-10332,14-Aug-2024,Clothing,Santo Domingo,Web,"$ 52,24",1,26.75,  Customer94@Mail.COM ,1
+P-11002,11/02/2025,home,Santiago,Web,  131.11  ,1,90.15,  Customer59@Mail.COM ,5
+P-10779,12-Sep-2025, Clothing,Puerto Plata,Web,USD 55.59,5,25.69,  Customer282@Mail.COM ,4
+P-10366,08/12/2024,BOOKS,Santo Domingo,Web,  51.36  ,2,25.95,  Customer149@Mail.COM ,3
+P-11173,09/05/2024,BOOKS,Puerto Plata,Web,999999.00,1,10.21,  Customer190@Mail.COM ,4
+P-10054,29/12/2024,sports,Santiago,Web,  132.47  ,5,72.64,  Customer27@Mail.COM ,no data
+P-10584,21-Oct-2024,electronics,Bávaro,App,"$ 512,77",4,244.05,  Customer190@Mail.COM ,1
+P-10766,2025-03-23,Electronics,Santo Domingo,Web,  427.65  ,2,243.12,  Customer140@Mail.COM ,4
+P-10680,12-Jun-2025, Clothing,Bávaro,Store,"$ 44,65",2,20.46,  Customer42@Mail.COM ,4
+P-11037,11-Jan-2024, Books,Santo Domingo,Web,21.55,3,10.71,  Customer39@Mail.COM ,2
+P-11040,30-May-2025,Sports,Bávaro,App,"$ 80,07",2,,  Customer38@Mail.COM ,5
+P-10812,14-May-2025,sports,La Romana,Store,"$ 86,27",5,43.14,  Customer159@Mail.COM ,3
+P-10847,2024-02-07,HOME ,Bávaro,-,USD 108.16,1,57.77,  Customer178@Mail.COM ,5
+P-10024,24/07/2025, Books,N/A,Web,"$ 15,10",3,7.71,  Customer278@Mail.COM ,5
+P-10298,2024-07-26,Electronics ,Santiago,Web,  612.02  ,3,,  Customer285@Mail.COM ,3
+P-10556,2025-06-21, Electronics,Puerto Plata,Web,"$ 395,72",1,188.52,  Customer142@Mail.COM ,2
+P-10575,29-Sep-2024,sports,Bávaro,App,USD 121.97,5,56.71,  Customer99@Mail.COM ,no data
+P-10018,05/09/2025,Electronics ,La Romana,App,  601.06  ,4,272.46,  Customer54@Mail.COM ,4
+P-10572,25-Jul-2024,CLOTHING,La Romana,App,"$ 49,03",1,25.03,  Customer31@Mail.COM ,4
+P-10824,31-Mar-2025,CLOTHING,La Romana,Web,"$ 68,42",1,38.07,  Customer217@Mail.COM ,4
+P-10254,27-Apr-2025,Electronics ,Bávaro,Web,  256.84  ,1,136.77,  Customer8@Mail.COM ,4
+P-10225,11/08/2024,Electronics,Santo Domingo,Web,606.11,2,333.07,  Customer21@Mail.COM ,5
+P-10599,14-Apr-2025,Sports ,Santo Domingo,Web,USD 91.78,3,48.67,  Customer232@Mail.COM ,3
+P-10955,2025-03-22,Sports,Santo Domingo,App,USD 165.88,4,92.53,  Customer3@Mail.COM ,5
+P-10419,04-Jan-2025,Clothing,Puerto Plata,Web,USD 172.81,4,88.21,  Customer165@Mail.COM ,5
+P-10930,27/01/2025,clothing ,Santo Domingo,Web,999999.00,4,26.73,  Customer32@Mail.COM ,3
+P-11079,02-Sep-2025,Home ,Bávaro,Web,USD 76.39,2,54.32,  Customer92@Mail.COM ,1
+P-10222,28/05/2025, Clothing,Santo Domingo,Web,  58.97  ,3,27.54,  Customer233@Mail.COM ,4
+P-10208,2024-07-11,HOME ,Bávaro,Web,"$ 154,57",5,105.86,  Customer184@Mail.COM ,4
+P-10846,24/04/2024,books ,Santiago,Store,  17.87  ,4,,  Customer181@Mail.COM ,5
+P-10424,2024-10-31,Home,Santiago,App,"$ 81,95",3,58.82,  Customer207@Mail.COM ,4
+P-10218,22-Nov-2024,HOME ,Santo Domingo,Store,  87.03  ,2,56.3,  Customer135@Mail.COM ,3
+P-10307,2025-02-08,electronics,Puerto Plata,Web,USD 755.26,4,387.49,  Customer93@Mail.COM ,4
+P-10936,25/04/2024, SPORTS,Puerto Plata,Store,"$ 152,72",3,105.7,  Customer34@Mail.COM ,4
+P-11157,12-Sep-2025,BOOKS,Santiago,Store,22.25,3,,  Customer185@Mail.COM ,4
+P-10171,06/03/2024,HOME ,Puerto Plata,Web,USD 70.59,3,36.47,  Customer135@Mail.COM ,5
+P-10442,2024-04-06,home,Bávaro,Web,  79.27  ,2,58.72,  Customer53@Mail.COM ,3
+P-11093,2024-10-13, SPORTS,Bávaro,App,90.55,3,45.35,  Customer176@Mail.COM ,5
+P-10705,16/02/2025, Books,Santiago,Web,28.27,1,14.63,  Customer9@Mail.COM ,3
+P-10770,20-Apr-2025,electronics,Puerto Plata,Web,  431.06  ,1,230.79,  Customer147@Mail.COM ,4
+P-10286,2024-04-27,CLOTHING,Bávaro,Web,  55.90  ,4,32.41,  Customer33@Mail.COM ,5
+P-10066,23/10/2025,sports,Santiago,App,  135.93  ,2,88.2,  Customer36@Mail.COM ,5
+P-10453,19/01/2024,electronics,Bávaro,Web,329.23,5,202.55,  Customer231@Mail.COM ,4
+P-11163,22-Jan-2025,electronics,Bávaro,Store,USD 368.89,1,210.27,  Customer192@Mail.COM ,no data
+P-10071,18-May-2024,Home,Santo Domingo,Store,USD 107.50,3,69.46,  Customer102@Mail.COM ,2
+P-10965,05-Mar-2025, Clothing,Santiago,Web,80.52,5,50.17,  Customer35@Mail.COM ,4
+P-10412,2024-07-22,clothing ,Bávaro,App,"$ 56,55",5,35.89,  Customer39@Mail.COM ,3
+P-10082,2024-04-27,electronics,Santo Domingo,Web,  584.15  ,4,269.79,  Customer218@Mail.COM ,1
+P-10156,02/04/2024,CLOTHING,Santiago,Web,"$ 95,14",1,45.47,  Customer253@Mail.COM ,5
+P-11132,2025-08-02,Sports,Bávaro,Web,"$ 135,79",3,80.61,  Customer78@Mail.COM ,4
+P-10015,27/07/2025,Sports ,Santo Domingo,Web,,1,39.26,  Customer7@Mail.COM ,3
+P-10801,08/08/2024,electronics,Bávaro,Web,538.70,1,246.24,  Customer245@Mail.COM ,4
+P-10265,2025-02-28,Books,Santo Domingo,Store,32.73,5,15.81,  Customer207@Mail.COM ,no data
+P-10535,2024-04-22,CLOTHING,Bávaro,Web,USD 55.50,2,35.12,  Customer131@Mail.COM ,4
+P-11094,27-Aug-2024,Home,Puerto Plata,Store,  140.85  ,2,93.49,  Customer264@Mail.COM ,4
+P-10451,2025-11-06,ELECTRONICS ,Bávaro,Web,USD 400.60,4,216.15,  Customer229@Mail.COM ,2
+P-10971,01-Nov-2024,HOME ,La Romana,-,USD 125.99,3,76.04,  Customer297@Mail.COM ,5
+P-10896,06-Jan-2025,Sports ,Puerto Plata,Store,"$ 85,03",3,40.0,  Customer207@Mail.COM ,3
+P-10404,30-Dec-2024,HOME ,Bávaro,Web,"$ 72,72",3,49.59,  Customer21@Mail.COM ,4
+P-11166,17-Jan-2024,Books,Santo Domingo,Web,  37.14  ,5,24.45,  Customer54@Mail.COM ,3
+P-10490,2025-11-12,clothing ,Santiago,Web,  36.15  ,1,26.29,  Customer163@Mail.COM ,5
+P-11129,2025-04-18,CLOTHING,Puerto Plata,Store,53.34,4,34.98,  Customer54@Mail.COM ,5
+P-10541,2024-02-10,Sports,Puerto Plata,Web,166.07,3,82.76,  Customer91@Mail.COM ,5
+P-10693,21/11/2025,Clothing,Puerto Plata,Store,33.38,5,21.69,  Customer150@Mail.COM ,5
+P-10739,2025-10-17,clothing ,Santo Domingo,Web,USD 129.47,5,67.79,  Customer265@Mail.COM ,2
+P-10364,2024-03-25,Books,Santo Domingo,Web,"$ 24,62",4,13.47,  Customer72@Mail.COM ,2
+P-10629,24-Sep-2024, Electronics,La Romana,Store,522.55,4,,  Customer3@Mail.COM ,4
+P-10459,18/03/2024,Sports,Puerto Plata,Web,USD 106.27,1,68.88,  Customer226@Mail.COM ,4
+P-10104,04-Aug-2025,Clothing,Puerto Plata,Store,"$ 23,42",1,15.4,  Customer189@Mail.COM ,5
+P-10833,14-Apr-2024, Electronics,Bávaro,Web,988.01,3,520.92,  Customer292@Mail.COM ,3
+P-10268,2025-03-23,electronics,La Romana,Store,"$ 385,24",3,200.18,  Customer186@Mail.COM ,2
+P-10608,06-Dec-2025,CLOTHING,Santiago,Store,"$ 72,66",4,33.9,  Customer243@Mail.COM ,3
+P-11171,2025-04-05,sports,Bávaro,App,USD 144.07,3,92.85,  Customer165@Mail.COM ,1
+P-11036,2025-10-21,CLOTHING,Santo Domingo,Web,"$ 48,48",5,34.64,  Customer194@Mail.COM ,4
+P-11100,16-Dec-2024,books ,Puerto Plata,Web,,1,8.35,  Customer259@Mail.COM ,4
+P-10661,2025-06-20, Clothing,Bávaro,Web,31.49,5,21.87,  Customer243@Mail.COM ,5
+P-10241,2025-03-02,Sports ,La Romana,Web,170.62,1,105.09,  Customer82@Mail.COM ,1
+P-10430,2024-03-02,Home,Santiago,Store,  70.10  ,3,47.53,  Customer156@Mail.COM ,4
+P-10814,2025-07-21,Electronics ,Santiago,Web,  155.75  ,3,99.3,  Customer135@Mail.COM ,4
+P-11039,2025-08-26,Sports,La Romana,App,USD 175.15,4,91.56,  Customer293@Mail.COM ,3
+P-10203,25-May-2025,home,Santo Domingo,Web,USD 37.31,3,23.18,  Customer94@Mail.COM ,3
+P-10544,2025-08-29,clothing ,N/A,Store,"$ 56,56",1,37.62,  Customer53@Mail.COM ,4
+P-10595,2025-08-08, Electronics,Santo Domingo,Web,,1,118.74,  Customer58@Mail.COM ,5
+P-10630,21/06/2025,ELECTRONICS ,La Romana,Store,  298.55  ,1,185.8,  Customer143@Mail.COM ,2
+P-10096,23/06/2024,Sports,Puerto Plata,Web,"$ 217,46",3,143.12,  Customer254@Mail.COM ,3
+P-10467,11-Mar-2025,HOME ,Puerto Plata,Web,USD 117.00,1,69.04,  Customer97@Mail.COM ,3
+P-10984,04/03/2025,HOME ,Santo Domingo,App,"$ 153,77",1,98.93,  Customer87@Mail.COM ,5
+P-10492,03/07/2025,clothing ,Santo Domingo,Web,"$ 42,08",4,27.25,  Customer171@Mail.COM ,5
+P-10166,2024-08-22, Electronics,Santo Domingo,Web,  301.78  ,4,226.17,  Customer148@Mail.COM ,4
+P-10999,09/01/2025,clothing ,Santiago,Web,,2,59.23,  Customer222@Mail.COM ,5
+P-10701,25-Mar-2025,Home ,La Romana,Web,179.65,3,90.21,  Customer111@Mail.COM ,2
+P-10694,2024-03-06,CLOTHING,La Romana,Web,  71.08  ,4,39.79,  Customer13@Mail.COM ,5
+P-10009,09/03/2024, Clothing,Bávaro,Web,76.98,2,39.81,  Customer86@Mail.COM ,no data
+P-10604,2025-08-26,Electronics,Santiago,App,"$ 498,91",4,243.84,  Customer243@Mail.COM ,5
+P-10878,04-Feb-2025,Clothing,Puerto Plata,Web,  50.75  ,2,32.6,  Customer170@Mail.COM ,no data
+P-10315,26/04/2025,Books,Bávaro,Web,USD 17.96,3,10.4,  Customer265@Mail.COM ,4
+P-10773,07-Jun-2025,Sports ,Bávaro,Store,73.79,4,52.38,  Customer121@Mail.COM ,5
+P-10361,2025-10-12,Clothing,Puerto Plata,Web,89.99,3,45.96,  Customer17@Mail.COM ,4
+P-10138,10/09/2024,clothing ,La Romana,Store,  68.81  ,3,49.29,  Customer189@Mail.COM ,no data
+P-10823,2025-04-19,CLOTHING,Puerto Plata,Store,USD 68.85,1,40.58,  Customer293@Mail.COM ,4
+P-10276,06/12/2024,Clothing,Bávaro,Store,"$ 43,52",2,23.35,  Customer225@Mail.COM ,4
+P-10384,24/01/2024, Electronics,Santiago,Web,"$ 589,28",5,353.62,  Customer230@Mail.COM ,4
+P-10568,2025-04-14,Sports,La Romana,Web,"$ 93,32",5,44.88,  Customer144@Mail.COM ,3
+P-11125,07/09/2025,Electronics ,Santiago,Store,448.02,2,262.97,  Customer24@Mail.COM ,4
+P-10772,2024-01-04,CLOTHING,Santo Domingo,App,"$ 95,30",2,50.51,  Customer167@Mail.COM ,3
+P-10922,2024-11-21,books ,Puerto Plata,App,  15.12  ,3,10.62,  Customer161@Mail.COM ,4
+P-10088,2025-07-14, SPORTS,Santiago,Web,"$ 64,92",5,36.55,  Customer248@Mail.COM ,4
+P-10090,13/11/2024,CLOTHING,Santo Domingo,Web,  82.01  ,3,43.99,  Customer217@Mail.COM ,5
+P-10765,23/07/2025,home,N/A,Store,60.93,1,37.07,  Customer201@Mail.COM ,2
+P-10280,2024-07-20,Clothing,Santiago,Web,"$ 98,71",4,59.18,  Customer176@Mail.COM ,5
+P-10882,23/11/2024,home,La Romana,Web,  172.02  ,3,100.66,  Customer200@Mail.COM ,4
+P-10651,21/04/2025, Electronics,La Romana,Web,USD 429.78,4,234.99,  Customer271@Mail.COM ,3
+P-10235,2025-06-09,Home,Santiago ,Web,USD 179.48,4,121.04,  Customer107@Mail.COM ,3
+P-10460,2025-06-12,books ,Puerto Plata,Web,"$ 31,07",3,22.15,  Customer49@Mail.COM ,no data
+P-10973,2024-12-12,Sports ,La Romana,App,83.59,2,54.41,  Customer136@Mail.COM ,1
+P-10799,2024-11-18,CLOTHING,Santiago,Store,USD 48.23,3,24.62,  Customer210@Mail.COM ,2
+P-10300,22/09/2024,Clothing,Santiago,Web,"$ 31,58",4,16.35,  Customer197@Mail.COM ,4
+P-10947,07-Apr-2024,Sports,La Romana,Store,USD 109.70,2,56.94,  Customer234@Mail.COM ,4
+P-10202,2024-12-27, Books,La Romana,Web,  28.36  ,4,13.54,  Customer98@Mail.COM ,4
+P-10402,21/08/2024,Electronics,Bávaro,Web,  475.85  ,3,216.14,  Customer101@Mail.COM ,no data
+P-10340,2025-04-08,Clothing,La Romana,Web,"$ 63,20",3,33.81,  Customer127@Mail.COM ,4
+P-10365,13-Jan-2025,clothing ,Bávaro,-,129.48,4,65.27,  Customer215@Mail.COM ,5
+P-10023,07-Nov-2025,Clothing,La Romana,Web,USD 25.86,1,13.37,  Customer137@Mail.COM ,3
+P-10345,05/07/2024,Clothing,Santiago,App,102.59,1,59.05,  Customer215@Mail.COM ,no data
+P-10676,2025-02-27, Electronics,Santo Domingo,Web,"$ 225,12",3,113.22,  Customer214@Mail.COM ,4
+P-10051,22/05/2024,books ,Santo Domingo,Store,USD 13.26,3,6.61,  Customer156@Mail.COM ,3
+P-10334,2024-12-01, SPORTS,Bávaro,Web,  125.49  ,5,58.79,  Customer129@Mail.COM ,4
+P-10310,2025-05-01,sports,Puerto Plata,Store,  133.62  ,5,83.21,  Customer108@Mail.COM ,3
+P-10141,05/06/2024,Electronics ,Santo Domingo,App,522.55,1,390.83,  Customer126@Mail.COM ,no data
+P-10640,2025-05-04, SPORTS,La Romana,Store,"$ 122,90",4,70.74,  Customer5@Mail.COM ,3
+P-10353,13-Nov-2024,ELECTRONICS ,N/A,App,693.08,2,484.18,  Customer42@Mail.COM ,4
+P-10735,04/05/2025,sports,Bávaro,-,USD 88.42,3,41.78,  Customer126@Mail.COM ,5
+P-10756,22/06/2025,Home ,Bávaro,Web,"$ 88,04",5,49.1,  Customer130@Mail.COM ,4
+P-10240,12/04/2024,Electronics,Santiago,App,"$ 304,62",-4,187.91,  Customer104@Mail.COM ,no data
+P-10666,02/01/2025,electronics,Santiago,Web,,2,232.54,  Customer105@Mail.COM ,4
+P-10318,16/11/2025,CLOTHING,Puerto Plata,Web,  84.50  ,2,58.35,  Customer280@Mail.COM ,4
+P-11112,20-May-2024,books ,Bávaro,Web,"$ 13,99",3,8.66,  Customer278@Mail.COM ,no data
+P-10262,2024-08-06,sports,Santo Domingo,App,  157.61  ,3,116.05,  Customer86@Mail.COM ,5
+P-10940,2025-05-19, SPORTS,Santo Domingo,Store,"$ 119,31",3,86.49,  Customer165@Mail.COM ,3
+P-10098,09-Apr-2025,HOME ,Puerto Plata,Web,  120.93  ,5,81.85,  Customer108@Mail.COM ,4
+P-10167,01-May-2024,electronics,La Romana,-,USD 313.95,2,172.24,  Customer219@Mail.COM ,3
+P-10496,2024-03-27, Electronics,Puerto Plata,Web,"$ 405,22",1,242.05,  Customer6@Mail.COM ,5
+P-10725,26-Mar-2024,sports,Bávaro,App,999999.00,3,89.54,  Customer128@Mail.COM ,5
+P-10275,18-Dec-2024, Books,Santo Domingo,Store,USD 19.95,2,14.38,  Customer7@Mail.COM ,4
+P-10089,30-Aug-2025,Home ,La Romana,Web,102.19,2,57.32,  Customer170@Mail.COM ,3
+P-10714,02/11/2025,Electronics ,Santo Domingo,Store,  257.06  ,2,125.64,  Customer110@Mail.COM ,2
+P-10515,17-Mar-2024,Electronics ,Puerto Plata,App,USD 468.65,5,310.74,  Customer172@Mail.COM ,2
+P-11054,2024-02-25,BOOKS,Puerto Plata,Web,  25.85  ,4,19.2,  Customer61@Mail.COM ,5
+P-10331,2024-09-27,CLOTHING,La Romana,Store,USD 51.67,1,33.38,  Customer195@Mail.COM ,4
+P-10219,20/10/2025,clothing ,Bávaro,Web,USD 46.30,5,24.62,  Customer49@Mail.COM ,4
+P-10433,2024-04-05, Books,La Romana,Web,22.08,2,11.02,  Customer112@Mail.COM ,5
+P-10034,2025-10-10,Electronics ,Santiago,Web,  342.11  ,2,204.16,  Customer43@Mail.COM ,4
+P-11075,2024-04-29,books ,La Romana,Web,USD 27.92,1,12.64,  Customer206@Mail.COM ,4
+P-10486,31/08/2024,sports,La Romana,Web,  260.96  ,4,142.21,  Customer274@Mail.COM ,3
+P-10658,2024-02-22,home,Puerto Plata,App,  44.76  ,4,30.16,  Customer240@Mail.COM ,3
+P-10841,2025-04-24,Electronics,Puerto Plata,Web,555.98,5,260.68,  Customer196@Mail.COM ,5
+P-10531,30/04/2024,Home,Santiago,Web,USD 108.08,2,70.13,  Customer230@Mail.COM ,1
+P-10840,29/07/2024,clothing ,La Romana,Web,"$ 34,59",1,17.92,  Customer150@Mail.COM ,4
+P-11090,2025-01-02,Sports,La Romana,Web,  141.01  ,2,76.68,  Customer52@Mail.COM ,5
+P-10260,02-Aug-2025, SPORTS,Santiago,Web,"$ 112,77",3,72.65,  Customer41@Mail.COM ,5
+P-10956,19-Oct-2024,Books,Santo Domingo,App,"$ 16,95",4,9.49,  Customer78@Mail.COM ,3
+P-10810,02/02/2024,Sports ,Santo Domingo,Web,  139.90  ,5,82.1,  Customer84@Mail.COM ,2
+P-10305,12-Apr-2024,Home ,N/A,Web,49.57,2,30.25,  Customer83@Mail.COM ,5
+P-10876,29/01/2025, Clothing,Santo Domingo,Web,"$ 40,95",3,26.73,  Customer79@Mail.COM ,4
+P-11081,2025-12-23,Sports ,Santiago,Store,206.38,4,122.32,  Customer58@Mail.COM ,2
+P-10702,02/05/2024,Sports ,La Romana,Web,  119.06  ,5,84.89,  Customer273@Mail.COM ,3
+P-10771,21/12/2025,books ,Puerto Plata,Store,USD 14.73,4,9.83,  Customer153@Mail.COM ,no data
+P-11194,18/01/2025,Books,Puerto Plata,Web,,5,21.91,  Customer209@Mail.COM ,4
+P-10196,2024-09-07, Electronics,Bávaro,Store,"$ 419,84",1,223.97,  Customer30@Mail.COM ,2
+P-10140,18-Dec-2025,Electronics ,Puerto Plata,Store,"$ 473,04",2,254.17,  Customer264@Mail.COM ,5
+P-10594,22/08/2024,Sports ,Puerto Plata,Store,  236.48  ,3,121.96,  Customer209@Mail.COM ,3
+P-10122,22-Apr-2025,Electronics ,Santo Domingo,Web,  380.78  ,1,,  Customer234@Mail.COM ,1
+P-10494,30-Jul-2024,Home,Bávaro,Web,  64.66  ,3,34.44,  Customer196@Mail.COM ,no data
+P-10821,30-Apr-2025,Clothing,Santiago,App,62.89,5,29.13,  Customer177@Mail.COM ,4
+P-10110,21-Jul-2024,Books,Santo Domingo,Store,,2,11.45,  Customer67@Mail.COM ,5
+P-10084,04/04/2025,HOME ,Santiago,App,"$ 59,50",4,34.47,  Customer179@Mail.COM ,5
+P-11138,2025-06-26,Home,Bávaro,Web,  82.40  ,1,45.72,  Customer295@Mail.COM ,2
+P-10513,19/08/2025,books ,La Romana,Store,41.87,5,24.39,  Customer81@Mail.COM ,4
+P-10691,2025-08-03,Home ,Santiago,Store,USD 218.05,1,116.86,  Customer186@Mail.COM ,no data
+P-10482,01-Jul-2024,books ,La Romana,Web,  20.66  ,5,9.83,  Customer128@Mail.COM ,4
+P-11191,21/07/2024,Clothing,Santo Domingo,Web,USD 36.76,1,20.81,  Customer264@Mail.COM ,3
+P-10369,17/07/2025,electronics,Bávaro,App,322.41,3,232.36,  Customer239@Mail.COM ,4
+P-10611,03-Dec-2024,Sports,N/A,App,USD 121.23,1,67.3,  Customer110@Mail.COM ,5
+P-10793,2025-08-25,ELECTRONICS ,Bávaro,Web,164.82,2,86.74,  Customer208@Mail.COM ,5
+P-10074,16-May-2025,home,Santiago,Web,  47.00  ,4,29.99,  Customer117@Mail.COM ,4
+P-10189,08/08/2024,Home,Santo Domingo,Web,61.81,5,28.02,  Customer296@Mail.COM ,5
+P-11078,2024-10-31,Sports ,Santiago,Web,  97.41  ,5,53.07,  Customer10@Mail.COM ,3
+P-10926,30-Jan-2025, Clothing,La Romana,Web,,5,23.58,  Customer117@Mail.COM ,5
+P-10273,30/11/2025, Clothing,Santo Domingo,Store,35.12,1,19.35,  Customer204@Mail.COM ,4
+P-10791,27-Nov-2024,Sports ,Santo Domingo,App,USD 240.54,5,178.16,  Customer287@Mail.COM ,4
+P-10396,02/02/2024,Home ,Bávaro,-,"$ 49,36",3,34.16,  Customer32@Mail.COM ,2
+P-10154,2024-11-13,Home,La Romana,Web,  77.63  ,2,44.1,  Customer267@Mail.COM ,3
+P-11175,04-Sep-2024,Home ,Santo Domingo ,Web,USD 146.74,4,76.81,  Customer118@Mail.COM ,3
+P-10191,05-Apr-2025,Clothing,Santo Domingo,App,USD 54.96,5,37.54,  Customer45@Mail.COM ,4
+P-10797,30-Nov-2024,Books,Santo Domingo,Web,38.81,4,22.26,  Customer255@Mail.COM ,3
+P-10280,2024-07-20,Clothing,Santiago,Web,"$ 98,71",4,59.18,  Customer176@Mail.COM ,5
+P-10187,2024-10-05,CLOTHING,La Romana,Store,USD 32.89,2,20.6,  Customer110@Mail.COM ,4
+P-10050,08-Jul-2025, Clothing,Santiago,Store,  56.05  ,2,40.98,  Customer182@Mail.COM ,5
+P-10038,21-Jul-2024, SPORTS,Bávaro,Web,  119.02  ,2,54.34,  Customer155@Mail.COM ,4
+P-10961,2024-10-25,home,La Romana,Store,85.42,2,61.41,  Customer230@Mail.COM ,4
+P-10418,2024-08-04, Electronics,Bávaro,-,  641.36  ,5,452.86,  Customer119@Mail.COM ,4
+P-10375,09/03/2024,home,N/A,Store,USD 76.75,1,52.96,  Customer290@Mail.COM ,3
+P-10463,2024-11-01,HOME ,Puerto Plata,Web,USD 104.66,1,,  Customer71@Mail.COM ,5
+P-10470,22-Jun-2025,sports,Bávaro,Web,  123.88  ,2,72.37,  Customer98@Mail.COM ,4
+P-10559,2025-09-13,Sports,Bávaro,-,USD 210.16,2,115.49,  Customer215@Mail.COM ,no data
+P-10302,08-Jan-2024, Electronics,Bávaro,App,  263.16  ,3,140.33,  Customer135@Mail.COM ,4
+P-10582,18/03/2024,Electronics ,N/A,Web,  411.23  ,1,,  Customer55@Mail.COM ,4
+P-10798,18/08/2024,home,Santo Domingo,-,  80.41  ,2,36.25,  Customer128@Mail.COM ,5
+P-10011,13-Dec-2025,Home,Bávaro,Web,USD 117.81,2,71.69,  Customer250@Mail.COM ,4
+P-11059,15/08/2024, Electronics,La Romana,Web,USD 472.02,4,242.54,  Customer134@Mail.COM ,1
+P-10538,2025-01-29,electronics,La Romana,App,  373.21  ,1,212.5,  Customer74@Mail.COM ,3
+P-10627,25/09/2024, Clothing,La Romana,Web,USD 31.39,4,20.7,  Customer115@Mail.COM ,5
+P-10281,21-Dec-2024,Home,Santiago,Store,44.34,2,30.81,  Customer215@Mail.COM ,4
+P-10983,18-Apr-2025,CLOTHING,N/A,App,USD 69.90,3,41.06,  Customer245@Mail.COM ,5
+P-10562,2024-12-25,Sports,La Romana ,Store,  92.37  ,2,56.27,  Customer268@Mail.COM ,no data
+P-10223,2024-05-27,Home ,Santiago,Store,USD 104.81,3,49.17,  Customer248@Mail.COM ,5
+P-10672,09/04/2025,Clothing,La Romana,App,"$ 32,44",1,17.04,  Customer13@Mail.COM ,no data
+P-10966,15/03/2025,ELECTRONICS ,Santo Domingo,App,  285.21  ,3,160.25,  Customer10@Mail.COM ,4
+P-11188,17/02/2025,Sports ,Puerto Plata ,Web,"$ 102,10",3,57.9,  Customer248@Mail.COM ,3
+P-10994,2025-01-21,Sports ,Santiago,Web,  173.95  ,3,95.99,  Customer283@Mail.COM ,3
+P-10580,2024-03-09,Sports ,Santiago,Web,"$ 167,63",5,104.78,  Customer297@Mail.COM ,3
+P-10077,14-Jun-2024,CLOTHING,Bávaro,Store,999999.00,3,50.01,  Customer225@Mail.COM ,5
+P-10547,2025-03-07, SPORTS,Bávaro,App,USD 111.20,1,71.51,  Customer248@Mail.COM ,4
+P-11057,2025-07-17,sports,Puerto Plata ,Web,114.30,3,83.28,  Customer112@Mail.COM ,no data
+P-10748,2024-08-16, Clothing,Santo Domingo,Store,"$ 38,29",1,18.98,  Customer207@Mail.COM ,4
+P-10826,2025-05-11,Electronics ,Bávaro,Store,  399.88  ,2,224.91,  Customer98@Mail.COM ,4
+P-10125,16-Feb-2025, Electronics,Santiago,Store,,1,669.21,  Customer86@Mail.COM ,1
+P-10757,2024-10-06, Clothing,Puerto Plata,Web,44.19,2,29.22,  Customer86@Mail.COM ,3
+P-10576,06/11/2025, Clothing,La Romana,App,"$ 95,79",3,68.26,  Customer247@Mail.COM ,4
+P-10621,14/12/2024,ELECTRONICS ,La Romana,App,551.30,3,339.16,  Customer87@Mail.COM ,4
+P-10767,15-Dec-2024,Electronics,La Romana,Web,USD 478.64,2,347.01,  Customer180@Mail.COM ,4
+P-10455,09-Feb-2025,Home,N/A ,Web,,5,80.53,  Customer296@Mail.COM ,4
+P-11030,2024-12-21, Clothing,La Romana,Web,  51.45  ,2,29.53,  Customer74@Mail.COM ,4
+P-10365,13-Jan-2025,clothing ,Bávaro ,-,129.48,4,65.27,  Customer215@Mail.COM ,5
+P-10802,2025-01-11,Books,Santiago,App,  21.64  ,1,10.21,  Customer8@Mail.COM ,4
+P-10844,2024-01-04,Electronics,La Romana,Web,"$ 619,44",3,390.59,  Customer284@Mail.COM ,4
+P-11065,10/10/2024,Sports ,Puerto Plata,Web,73.55,4,46.51,  Customer268@Mail.COM ,5
+P-11067,12-Apr-2025, Clothing,La Romana,Web,USD 39.07,1,19.55,  Customer47@Mail.COM ,4
+P-11085,04-Sep-2025, Clothing,La Romana,Store,51.70,4,26.36,  Customer158@Mail.COM ,4
+P-10259,2025-03-04,home,N/A,Store,USD 74.05,5,41.01,  Customer175@Mail.COM ,no data
+P-10282,04/05/2025,books ,Santiago,Store,  30.62  ,5,19.02,  Customer1@Mail.COM ,5
+P-10634,2024-05-13,electronics,Santo Domingo,Web,  297.44  ,2,191.1,  Customer184@Mail.COM ,4
+P-10474,08/04/2025,Sports ,Santo Domingo,Store,  50.63  ,4,,  Customer33@Mail.COM ,3
+P-10455,09-Feb-2025,Home,N/A,Web,,5,80.53,  Customer296@Mail.COM ,4
+P-10320,22-Aug-2024, Electronics,La Romana,App,"$ 243,64",3,164.96,  Customer280@Mail.COM ,4
+P-10434,12-Nov-2024,clothing ,Puerto Plata,Web,  61.65  ,4,42.08,  Customer160@Mail.COM ,1
+P-10669,06/04/2024,CLOTHING,Puerto Plata,Store,60.00,4,28.74,  Customer262@Mail.COM ,4
+P-10299,16-Jan-2024,HOME ,La Romana,Web,USD 88.13,1,45.48,  Customer280@Mail.COM ,3
+P-10436,2025-02-18,Clothing,Santo Domingo,Web,"$ 56,96",3,27.99,  Customer71@Mail.COM ,4
+P-11153,2025-10-25, SPORTS,Puerto Plata,Store,180.81,5,86.88,  Customer81@Mail.COM ,4
+P-10438,29/02/2024,clothing ,La Romana,Web,  78.64  ,2,42.51,  Customer13@Mail.COM ,5
+P-10325,2024-06-17, Clothing,Santo Domingo,Web,65.24,1,32.59,  Customer296@Mail.COM ,2
+P-10403,2025-12-10, Electronics,Puerto Plata,Web,USD 298.34,4,150.05,  Customer167@Mail.COM ,5
+P-10564,11/10/2025, Electronics,Puerto Plata,Web,"$ 647,98",4,397.12,  Customer77@Mail.COM ,3
+P-10292,2025-11-27,CLOTHING,Santo Domingo,Web,"$ 50,87",3,30.58,  Customer271@Mail.COM ,no data
+P-10278,17-Feb-2024,HOME ,Puerto Plata,App,  111.07  ,2,64.39,  Customer248@Mail.COM ,5
+P-10655,2025-01-23,Sports,Santiago,Store,USD 170.27,2,96.16,  Customer228@Mail.COM ,2
+P-11097,05-Jul-2025,sports,La Romana,Web,,1,58.31,  Customer237@Mail.COM ,5
+P-10732,03/11/2025,HOME ,Santiago,Web,"$ 101,86",4,67.09,  Customer59@Mail.COM ,4
+P-10553,2024-08-20,electronics,Santiago,Store,552.02,4,327.53,  Customer262@Mail.COM ,no data
+P-10094,2025-10-17,books ,Santo Domingo,Store,  25.01  ,4,14.4,  Customer110@Mail.COM ,4
+P-10810,02/02/2024,Sports ,Santo Domingo,Web,  139.90  ,5,82.1,  Customer84@Mail.COM ,2
+P-10245,02-Mar-2024,BOOKS,N/A,Store,31.49,3,21.92,  Customer145@Mail.COM ,4
+P-10945,28/03/2024,Clothing,La Romana,Store,69.61,2,45.91,  Customer215@Mail.COM ,5
+P-10775,2025-11-25, Electronics,Puerto Plata,Store,999999.00,4,489.73,  Customer260@Mail.COM ,no data
+P-10426,22/09/2025,books ,La Romana,Web,  18.68  ,2,11.71,  Customer44@Mail.COM ,3
+P-10149,12-Feb-2024,Sports,Puerto Plata,Store,198.37,3,112.67,  Customer261@Mail.COM ,no data
+P-10226,2025-08-13,Home ,N/A,Store,  116.58  ,4,86.19,  Customer43@Mail.COM ,4
+P-10865,2025-05-24,home,Puerto Plata,Web,174.23,1,110.4,  Customer270@Mail.COM ,3
+P-10967,2024-08-19, Electronics,La Romana,Web,USD 343.43,4,180.7,  Customer20@Mail.COM ,4
+P-10900,04/01/2024,home,Puerto Plata,Web,"$ 90,85",5,63.95,  Customer171@Mail.COM ,5
+P-10699,10/03/2024,Clothing,La Romana,App,USD 81.13,5,56.55,  Customer223@Mail.COM ,5
+P-10601,2025-07-22,home,Santo Domingo,App,93.28,5,63.96,  Customer2@Mail.COM ,4
+P-11058,05-Nov-2024,CLOTHING,Santo Domingo,App,  44.82  ,1,31.6,  Customer35@Mail.COM ,5
+P-10217,2024-03-11,home,La Romana,App,109.94,3,70.79,  Customer56@Mail.COM ,4
+P-11096,2025-09-01,electronics,Santiago,App,"$ 285,82",1,136.64,  Customer84@Mail.COM ,4
+P-10817,2024-03-18,Home ,Puerto Plata,Store,135.55,4,61.6,  Customer179@Mail.COM ,4
+P-10220,2024-04-03,Electronics,Santiago,Web,"$ 691,25",1,351.09,  Customer162@Mail.COM ,4
+P-10213,24/11/2024,HOME ,Puerto Plata,Web,205.56,2,140.66,  Customer228@Mail.COM ,3
+P-11175,04-Sep-2024,Home ,Santo Domingo,Web,USD 146.74,4,76.81,  Customer118@Mail.COM ,3
+P-10907,2024-05-06,CLOTHING,Bávaro,Web,USD 34.54,1,16.43,  Customer48@Mail.COM ,5
+P-10394,2025-06-09, Books,Bávaro,Store,  16.48  ,2,8.87,  Customer236@Mail.COM ,4
+P-10367,2024-08-18,electronics,Santo Domingo,Web,USD 334.39,2,167.77,  Customer279@Mail.COM ,4
+P-10924,30/06/2024,Sports ,La Romana,Store,,4,62.53,  Customer36@Mail.COM ,4
+P-10012,21/06/2025, Books,La Romana,Web,"$ 37,96",3,27.4,  Customer239@Mail.COM ,4
+P-11168,2025-12-29,electronics,N/A,Store,"$ 220,95",2,109.37,  Customer41@Mail.COM ,4
+P-10234,25/12/2024,Sports,Bávaro,-,  104.51  ,2,50.02,  Customer106@Mail.COM ,5
+P-10695,03-Jul-2024,Clothing,Bávaro,App,USD 80.07,4,52.55,  Customer289@Mail.COM ,4
+P-11084,2024-05-26, Electronics,Santo Domingo,Web,"$ 402,48",2,198.13,  Customer7@Mail.COM ,5
+P-11186,2024-04-13,Clothing,La Romana,Web,  62.55  ,3,39.75,  Customer73@Mail.COM ,5
+P-11120,2024-01-11,Electronics ,La Romana,Web,"$ 195,53",5,102.48,  Customer125@Mail.COM ,5
+P-10063,07/12/2025, Electronics,La Romana,Web,USD 951.94,1,704.7,  Customer251@Mail.COM ,4
+P-10734,01-Jun-2024,books ,La Romana,Web,  16.09  ,2,9.33,  Customer272@Mail.COM ,5
+P-11023,06/09/2025,electronics,La Romana,App,USD 517.59,4,372.07,  Customer278@Mail.COM ,5
+P-10964,2025-11-23,Sports ,Puerto Plata,App,"$ 196,03",1,141.25,  Customer15@Mail.COM ,4
+P-10607,2025-01-10,CLOTHING,Santo Domingo,Store,USD 62.99,1,31.97,  Customer19@Mail.COM ,2
+P-10013,2025-07-09,BOOKS,La Romana,-,25.44,1,15.31,  Customer191@Mail.COM ,5
+P-10839,26-Oct-2025,Books,Bávaro,Store,USD 19.88,4,12.81,  Customer169@Mail.COM ,4
+P-10435,31/03/2024,home,La Romana,Web,USD 88.36,2,44.54,  Customer184@Mail.COM ,4
+P-10017,03-Apr-2024,Clothing,N/A,Web,79.25,1,50.08,  Customer133@Mail.COM ,2
+P-10764,20-Sep-2024,CLOTHING,Santo Domingo,Web,,3,38.91,  Customer135@Mail.COM ,5
+P-10348,11/05/2024,sports,Puerto Plata,Web,"$ 51,87",4,29.57,  Customer40@Mail.COM ,3
+P-10207,08/12/2025,ELECTRONICS ,Bávaro,Web,USD 262.34,1,168.62,  Customer275@Mail.COM ,5
+P-11114,2024-05-21, Clothing,Puerto Plata,Web,  28.73  ,1,18.92,  Customer224@Mail.COM ,4
+P-10341,31-Jul-2024, SPORTS,Santiago,Web,127.07,3,65.56,  Customer241@Mail.COM ,5
+P-10344,23-Oct-2025,Clothing,La Romana,Web,"$ 39,51",1,19.2,  Customer299@Mail.COM ,no data
+P-11134,24/03/2025, SPORTS,La Romana,Store,  126.02  ,4,66.08,  Customer138@Mail.COM ,4
+P-11162,2025-09-11,Electronics ,La Romana,-,  262.84  ,3,142.98,  Customer259@Mail.COM ,5
+P-10551,14-Oct-2024, SPORTS,Santo Domingo,Store,USD 132.28,4,71.7,  Customer130@Mail.COM ,4
+P-10598,2025-04-03,Clothing,Santiago,Web,  57.43  ,4,35.37,  Customer219@Mail.COM ,3
+P-10032,08-Mar-2024,Electronics,Bávaro,Web,"$ 305,54",2,181.06,  Customer226@Mail.COM ,4
+P-10372,26/10/2024,ELECTRONICS ,Bávaro,App,"$ 663,83",5,448.78,  Customer41@Mail.COM ,4
+P-10657,07/04/2025, SPORTS,Puerto Plata,Web,149.66,2,109.18,  Customer141@Mail.COM ,4
+P-10172,2025-07-17,HOME ,La Romana,-,"$ 110,13",2,71.03,  Customer81@Mail.COM ,1
+P-11086,08/08/2025,Home ,N/A,App,  48.89  ,3,24.36,  Customer52@Mail.COM ,4
+P-10408,13/11/2025,sports,Puerto Plata,App,"$ 152,50",3,112.37,  Customer84@Mail.COM ,5
+P-11050,06/01/2025,clothing ,Bávaro,Store,  55.82  ,2,30.78,  Customer181@Mail.COM ,3
+P-10830,28-Jun-2024,Books,Santiago,-,  15.27  ,1,9.17,  Customer58@Mail.COM ,3
+P-10200,24-Sep-2024,Sports,Bávaro,Web,"$ 70,04",1,47.79,  Customer177@Mail.COM ,2
+P-10860,07-Dec-2025,Sports ,La Romana,App,"$ 91,43",1,,  Customer118@Mail.COM ,5
+P-10668,01-Nov-2025,CLOTHING,Santiago,Web,,2,71.29,  Customer201@Mail.COM ,4
+P-11163,22-Jan-2025,electronics,Bávaro,Store,USD 368.89,1,210.27,  Customer192@Mail.COM ,no data
+P-11190,30-Oct-2024, SPORTS,N/A,Store,  181.89  ,2,126.95,  Customer179@Mail.COM ,3
+P-10489,18/03/2025,CLOTHING,Puerto Plata,Web,38.31,3,27.23,  Customer34@Mail.COM ,4
+P-11188,17/02/2025,Sports ,Puerto Plata,Web,"$ 102,10",3,57.9,  Customer248@Mail.COM ,3
+P-10212,29-Jul-2025,books ,Santo Domingo,Web,"$ 20,05",4,12.7,  Customer183@Mail.COM ,no data
+P-10133,2025-02-12,CLOTHING,Bávaro,Web,63.44,5,,  Customer226@Mail.COM ,3
+P-10060,04/11/2025,clothing ,Santo Domingo,Web,"$ 58,96",5,34.05,  Customer263@Mail.COM ,5
+P-10690,28/12/2025,Clothing,Puerto Plata,Web,  34.54  ,5,17.16,  Customer149@Mail.COM ,4
+P-10026,20-Oct-2024,Sports,Santo Domingo,Store,  155.40  ,4,109.55,  Customer184@Mail.COM ,4
+P-10100,2025-08-30, Clothing,Santiago,Web,"$ 68,37",4,49.07,  Customer241@Mail.COM ,4
+P-10974,17-Apr-2024,ELECTRONICS ,Bávaro,Web,  350.91  ,4,228.78,  Customer112@Mail.COM ,no data
+P-10776,05-Nov-2024,home,La Romana,App,"$ 82,39",5,53.37,  Customer7@Mail.COM ,3
+P-10788,01-Feb-2025, Books,Santo Domingo,Web,"$ 25,18",3,13.07,  Customer136@Mail.COM ,2
+P-10520,2024-09-18,HOME ,Bávaro,Store,"$ 89,45",3,44.38,  Customer109@Mail.COM ,4
+P-10363,14/10/2025,electronics,Santo Domingo,App,USD 290.19,3,171.22,  Customer297@Mail.COM ,no data
+P-10309,20/03/2024, Clothing,Santiago,Web,61.94,3,40.5,  Customer72@Mail.COM ,3
+P-10795,03/08/2024,Electronics,Santo Domingo,App,USD 473.18,2,316.86,  Customer32@Mail.COM ,3
+P-10828,22/09/2025, SPORTS,Puerto Plata,App,"$ 114,69",2,68.58,  Customer114@Mail.COM ,5
+P-10544,2025-08-29,clothing ,N/A,Store,"$ 56,56",1,37.62,  Customer53@Mail.COM ,4
+P-10939,06/01/2025,clothing ,Santo Domingo,Web,USD 40.83,2,24.76,  Customer144@Mail.COM ,4
+P-10441,07/08/2024,Home,Santiago,App,60.22,4,37.65,  Customer14@Mail.COM ,4
+P-10647,25-Jan-2025,Electronics,Bávaro,Web,USD 671.59,5,455.06,  Customer161@Mail.COM ,5
+P-11003,2025-10-09, SPORTS,Bávaro,Web,USD 200.21,4,92.43,  Customer39@Mail.COM ,5
+P-10476,10-Sep-2025,home,Bávaro,Web,"$ 118,73",5,84.59,  Customer82@Mail.COM ,4
+P-11046,23-Jun-2024,clothing ,Santiago,Store,  30.60  ,2,20.43,  Customer113@Mail.COM ,5
+P-10062,24-Sep-2024,electronics,La Romana,App,  449.38  ,4,278.5,  Customer124@Mail.COM ,no data
+P-10483,04/08/2025,Sports,La Romana,Store,USD 147.64,3,93.54,  Customer270@Mail.COM ,3
+P-11026,26/02/2024,Clothing,Puerto Plata,App,  33.97  ,1,24.99,  Customer168@Mail.COM ,no data
+P-10052,2024-09-22,Home,Bávaro,Web,"$ 126,14",2,91.87,  Customer80@Mail.COM ,no data
+P-10242,10-Mar-2024,Home,Santiago,Web,  63.71  ,1,34.57,  Customer170@Mail.COM ,2
+P-10035,16-Feb-2024,electronics,Santiago,Web,USD 497.72,3,244.85,  Customer132@Mail.COM ,4
+P-10738,22/06/2025,sports,Santiago,App,  101.45  ,3,56.52,  Customer273@Mail.COM ,4
+P-10120,16/11/2024,home,Santiago,Web,"$ 142,98",5,91.2,  Customer273@Mail.COM ,5
+P-10721,2025-11-10, Clothing,Bávaro,Store,74.42,4,49.86,  Customer241@Mail.COM ,no data
+P-11019,25-Mar-2024,electronics,La Romana,App,,2,261.7,  Customer32@Mail.COM ,3
+P-10044,19-Feb-2024,HOME ,Puerto Plata,Store,"$ 106,34",4,78.83,  Customer78@Mail.COM ,5
+P-10836,13-Aug-2025,Electronics ,Puerto Plata,Store,"$ 508,82",2,380.94,  Customer111@Mail.COM ,no data
+P-10076,2024-08-29,Books,Puerto Plata,App,"$ 25,64",2,,  Customer209@Mail.COM ,4
+P-10368,17-Jan-2024,home,Puerto Plata,Store,"$ 113,62",4,66.56,  Customer27@Mail.COM ,3
+P-10906,27/10/2024, SPORTS,Santo Domingo,Store,  200.62  ,5,135.83,  Customer118@Mail.COM ,4
+P-10267,10/09/2024, SPORTS,Bávaro,Web,USD 130.87,5,62.85,  Customer197@Mail.COM ,4
+P-10728,22-Dec-2024, Clothing,Puerto Plata,Web,"$ 34,35",1,16.86,  Customer59@Mail.COM ,1
+P-10444,06/01/2025,ELECTRONICS ,Santiago,Web,"$ 543,43",5,351.26,  Customer161@Mail.COM ,5
+P-10503,25-Sep-2025,sports,Bávaro,Web,USD 191.68,1,125.49,  Customer222@Mail.COM ,5
+P-11057,2025-07-17,sports,Puerto Plata,Web,114.30,3,83.28,  Customer112@Mail.COM ,no data
+P-11033,2024-08-17,Home,La Romana,Web,127.49,3,73.08,  Customer252@Mail.COM ,5
+P-11184,02-Nov-2024,Clothing,Santiago,Web,"$ 40,59",5,27.07,  Customer135@Mail.COM ,3
+P-10285,15/11/2025,CLOTHING,La Romana,App,66.12,1,44.94,  Customer156@Mail.COM ,2
+P-10295,2025-01-15,BOOKS,Santo Domingo,Store,USD 21.68,4,10.24,  Customer229@Mail.COM ,4
+P-10625,2024-06-18,Books,La Romana,Web,15.84,5,8.05,  Customer263@Mail.COM ,1
+P-10277,2025-07-25,clothing ,Puerto Plata,Web,46.00,3,34.04,  Customer132@Mail.COM ,4
+P-10750,02/12/2025, SPORTS,Puerto Plata,Store,  206.79  ,4,104.49,  Customer254@Mail.COM ,4
+P-10484,2024-12-03,BOOKS,Santiago,Web,"$ 42,64",3,25.67,  Customer45@Mail.COM ,4
+P-10182,29-Dec-2024, Clothing,Puerto Plata,Web,  39.93  ,2,20.41,  Customer187@Mail.COM ,4
+P-10970,2024-08-06,CLOTHING,La Romana,Web,  84.43  ,5,61.68,  Customer44@Mail.COM ,5
+P-11166,17-Jan-2024,Books,Santo Domingo,Web,  37.14  ,5,24.45,  Customer54@Mail.COM ,3
+P-10684,03/05/2024,BOOKS,La Romana,App,,2,13.29,  Customer246@Mail.COM ,5
+P-10060,04/11/2025,clothing ,Santo Domingo ,Web,"$ 58,96",5,34.05,  Customer263@Mail.COM ,5
+P-10036,18/09/2025,Home,Santiago,Store,"$ 80,84",5000,51.28,  Customer112@Mail.COM ,2
+P-11180,2025-03-19,Electronics,Bávaro,Web,"$ 634,20",2,350.93,  Customer132@Mail.COM ,5
+P-10002,22-Apr-2025,Books,La Romana,Store,  58.81  ,4,41.1,  Customer164@Mail.COM ,4
+P-10754,2025-02-09,Sports ,Santo Domingo,Web,  156.62  ,5,113.67,  Customer229@Mail.COM ,3
+P-10508,2024-07-15, Books,Puerto Plata,Store,"$ 21,21",1,11.27,  Customer232@Mail.COM ,2
+P-10497,30-Sep-2024,Sports,La Romana,App,148.60,2,75.23,  Customer144@Mail.COM ,5
+P-10308,18-Aug-2024,Clothing,Bávaro,Web,"$ 72,39",3,41.63,  Customer263@Mail.COM ,3
+P-10141,05/06/2024,Electronics ,Santo Domingo,App,522.55,1,390.83,  Customer126@Mail.COM ,no data
+P-10864,09/09/2025,HOME ,La Romana,Web,"$ 112,29",1,83.77,  Customer293@Mail.COM ,4
+P-10183,23/05/2025,Home,La Romana,Store,USD 109.27,2,81.86,  Customer114@Mail.COM ,no data
+P-11124,05-Sep-2025,Clothing,La Romana,Store,"$ 27,70",3,16.1,  Customer146@Mail.COM ,4
+P-11010,15-Jul-2024, Clothing,La Romana,Web,  78.91  ,-2,51.2,  Customer286@Mail.COM ,4
+P-10912,01/10/2024,home,Santo Domingo,Store,"$ 94,78",2,50.61,  Customer121@Mail.COM ,4
+P-10848,21-Aug-2025,HOME ,Santiago,Web,,3,63.17,  Customer51@Mail.COM ,5
+P-10511,2025-06-28,clothing ,Puerto Plata,Store,USD 58.56,5,28.98,  Customer179@Mail.COM ,4
+P-10731,01-Nov-2024,Clothing,Santiago,Store,USD 40.55,3,27.37,  Customer115@Mail.COM ,3
+P-10996,19/01/2025,Electronics ,Bávaro,Store,"$ 377,73",2,221.62,  Customer194@Mail.COM ,4
+P-10887,20-May-2024,Clothing,Santiago,Store,USD 45.22,1,28.3,  Customer135@Mail.COM ,5
+P-10117,12/04/2024,electronics,La Romana,App,559.44,4,260.7,  Customer282@Mail.COM ,4
+P-11025,10-Feb-2024,Sports,La Romana,Web,94.92,2,67.32,  Customer17@Mail.COM ,3
+P-10113,01-Dec-2024,BOOKS,Puerto Plata,Web,17.98,2,9.36,  Customer32@Mail.COM ,5
+P-10545,08-Feb-2024, Clothing,La Romana,Web,60.13,5,34.52,  Customer235@Mail.COM ,5
+P-10165,17/08/2025,Electronics ,Santo Domingo,Store,278.91,2,196.35,  Customer174@Mail.COM ,4
+P-10184,2024-12-27, Books,Bávaro,-,"$ 26,96",3,16.72,  Customer211@Mail.COM ,no data
+P-10274,2024-11-01, SPORTS,Bávaro,Web,  75.93  ,1,46.91,  Customer1@Mail.COM ,5
+P-11001,21-Jun-2025,electronics,Santiago,App,455.33,3,300.95,  Customer164@Mail.COM ,4
+P-10704,04-Apr-2024,sports,Santiago,Store,"$ 122,83",5,58.81,  Customer80@Mail.COM ,4
+P-11024,2025-08-22, Clothing,Puerto Plata,App,"$ 47,70",5,35.02,  Customer200@Mail.COM ,4
+P-10383,24-Jun-2024,CLOTHING,La Romana,Store,USD 60.17,5,40.22,  Customer274@Mail.COM ,4
+P-10561,01/02/2024,HOME ,La Romana,Store,81.81,3,46.26,  Customer1@Mail.COM ,no data
+P-10862,2024-03-28,Electronics,La Romana,Web,  281.99  ,1,127.0,  Customer158@Mail.COM ,5
+P-11044,01/06/2025,electronics,Santo Domingo,Store,"$ 383,22",4,269.01,  Customer180@Mail.COM ,3
+P-10176,07-Jun-2025,home,Santiago,Web,"$ 114,01",5,69.27,  Customer95@Mail.COM ,4
+P-10379,2024-07-10, Electronics,La Romana,App,USD 489.91,2,265.97,  Customer162@Mail.COM ,no data
+P-11195,2025-04-07, Clothing,N/A,App,USD 73.18,1,39.5,  Customer292@Mail.COM ,4
+P-11016,07-Oct-2024,electronics,Puerto Plata,Web,"$ 522,20",1,332.57,  Customer51@Mail.COM ,4
+P-10519,09/03/2025,BOOKS,La Romana,Store,USD 43.95,2,23.56,  Customer227@Mail.COM ,no data
+P-10830,28-Jun-2024,Books,Santiago,-,  15.27  ,1,9.17,  Customer58@Mail.COM ,3
+P-10507,29/06/2024, Clothing,Bávaro,Web,,1,24.64,  Customer189@Mail.COM ,3
+P-11176,19/08/2024,sports,Santo Domingo,App,"$ 114,10",5,57.34,  Customer57@Mail.COM ,5
+P-10413,06-Apr-2024,Books,Puerto Plata,Web,19.34,5,14.47,  Customer181@Mail.COM ,2
+P-10622,2024-04-30,books ,Puerto Plata,Web,  27.26  ,1,14.62,  Customer20@Mail.COM ,3
+P-10872,24-Mar-2024, Electronics,Bávaro,Web,"$ 258,96",1,,  Customer65@Mail.COM ,no data
+P-10858,03/05/2025, Books,Puerto Plata,Store,  19.19  ,2,10.46,  Customer189@Mail.COM ,2
+P-10641,30-Oct-2025,CLOTHING,La Romana,Store,42.76,5,22.54,  Customer267@Mail.COM ,5
+P-10258,07/05/2024,clothing ,La Romana,Web,  76.99  ,2,,  Customer168@Mail.COM ,4
+P-10834,15/09/2025, Electronics,Puerto Plata,Store,  558.01  ,2,415.73,  Customer268@Mail.COM ,5
+P-10662,26-Jan-2024,Clothing,Puerto Plata,Store,  45.40  ,2,21.99,  Customer231@Mail.COM ,4
+P-10337,2024-08-19,ELECTRONICS ,Bávaro,Web,230.98,4,146.97,  Customer124@Mail.COM ,3
+P-10398,23-Jul-2024,Books,Bávaro,Web,  20.37  ,5,14.57,  Customer53@Mail.COM ,3
+P-10605,26-Jan-2025,electronics,La Romana,Store,213.62,3,149.11,  Customer106@Mail.COM ,4
+P-10480,29/07/2024, Clothing,Santiago,Web,"$ 46,54",4,26.53,  Customer200@Mail.COM ,4
+P-11143,08/09/2025,books ,La Romana,Web,USD 27.98,3,17.2,  Customer63@Mail.COM ,4
+P-10917,26-Jul-2025,BOOKS,N/A,Web,23.77,1,12.73,  Customer263@Mail.COM ,4
+P-11017,26/12/2024,HOME ,Bávaro,Web,96.06,3,50.46,  Customer279@Mail.COM ,3
+P-10875,03-Jan-2025,home,Puerto Plata,Web,USD 203.27,2,102.52,  Customer99@Mail.COM ,4
+P-10659,29-Jul-2024,Books,Bávaro,Store,USD 25.72,2,11.86,  Customer212@Mail.COM ,5
+P-11021,2024-02-22,Home,Santiago,Web,61.05,5,28.26,  Customer191@Mail.COM ,4
+P-10789,09/01/2024,ELECTRONICS ,Bávaro,Store,293.08,3,192.58,  Customer173@Mail.COM ,4
+P-10256,2025-05-09,Sports,Bávaro,Store,"$ 109,49",2,,  Customer151@Mail.COM ,no data
+P-10968,02-Nov-2025, Clothing,La Romana,Web,"$ 41,58",4,21.49,  Customer158@Mail.COM ,3
+P-10952,2025-03-24,CLOTHING,Santo Domingo,Web,"$ 88,20",4,64.02,  Customer90@Mail.COM ,5

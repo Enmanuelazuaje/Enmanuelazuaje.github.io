@@ -1,0 +1,396 @@
+customer_id,country,recency_days,frequency_orders,monetary_value,r_score,f_score,m_score,rfm_total,segment
+C1337,Colombia,113,12,12587.46,4,5,5,14,Champion
+C1236,Unknown,390,9,12175.35,2,5,5,12,At risk — was valuable
+C1022,United States,51,7,11543.06,5,5,5,15,Champion
+C1026,Spain,366,11,10411.36,2,5,5,12,At risk — was valuable
+C1352,Mexico,133,5,10183.06,4,4,5,13,Champion
+C1251,Colombia,391,7,10142.23,2,5,5,12,At risk — was valuable
+C1173,United States,376,5,9578.31,2,4,5,11,At risk — was valuable
+C1152,Dominican Republic,240,9,9578.13,3,5,5,13,Steady
+C1103,Spain,291,9,9516.19,3,5,5,13,Steady
+C1013,Spain,317,7,9364.84,3,5,5,13,Steady
+C1358,Mexico,70,7,9265.22,5,5,5,15,Champion
+C1021,Spain,213,4,9117.51,4,4,5,13,Champion
+C1344,Mexico,327,4,9115.62,3,4,5,12,Steady
+C1309,Colombia,429,9,8906.81,2,5,5,12,At risk — was valuable
+C1178,Mexico,589,6,8763.79,1,5,5,11,At risk — was valuable
+C1325,Colombia,371,8,8680.57,2,5,5,12,At risk — was valuable
+C1228,Spain,436,3,8503.18,2,3,5,10,Steady
+C1168,Dominican Republic,82,7,8368.18,5,5,5,15,Champion
+C1150,Colombia,130,5,8226.63,4,4,5,13,Champion
+C1182,Dominican Republic,33,5,8137.39,5,4,5,14,Champion
+C1159,Dominican Republic,297,5,7860.68,3,5,5,13,Steady
+C1065,Dominican Republic,39,6,7762.39,5,5,5,15,Champion
+C1183,Unknown,96,3,7757.23,4,3,5,12,Steady
+C1258,Colombia,191,6,7564.22,4,5,5,14,Champion
+C1213,Spain,72,9,7532.19,5,5,5,15,Champion
+C1222,Unknown,34,5,7490.54,5,4,5,14,Champion
+C1248,United States,17,17,7442.36,5,5,5,15,Champion
+C1174,Colombia,195,3,7414.25,4,3,5,12,Steady
+C1054,Colombia,268,3,7224.99,3,3,5,11,Steady
+C1063,Spain,547,5,7159.48,1,4,5,10,At risk — was valuable
+C1120,Mexico,132,10,7112.49,4,5,5,14,Champion
+C1058,Mexico,461,4,7059.34,2,4,5,11,At risk — was valuable
+C1329,Spain,10,8,7009.93,5,5,5,15,Champion
+C1093,Spain,30,7,6863.88,5,5,5,15,Champion
+C1214,United States,443,6,6852.12,2,5,5,12,At risk — was valuable
+C1267,Colombia,65,5,6797.99,5,5,5,15,Champion
+C1012,Colombia,437,4,6793.51,2,4,5,11,At risk — was valuable
+C1205,Spain,428,5,6767.00,2,5,5,12,At risk — was valuable
+C1006,Unknown,454,5,6766.73,2,5,5,12,At risk — was valuable
+C1053,Colombia,184,8,6684.01,4,5,5,14,Champion
+C1190,Colombia,53,3,6557.23,5,3,5,13,Steady
+C1032,United States,0,5,6456.34,5,5,5,15,Champion
+C1230,Colombia,130,2,6434.86,4,2,5,11,New / promising
+C1166,Colombia,375,5,6349.04,2,4,5,11,At risk — was valuable
+C1090,Mexico,143,6,6314.92,4,5,5,14,Champion
+C1050,United States,47,4,6230.89,5,4,5,14,Champion
+C1154,Colombia,164,10,6230.13,4,5,5,14,Champion
+C1072,Spain,48,4,6186.38,5,4,5,14,Champion
+C1157,Mexico,455,7,6135.89,2,5,5,12,At risk — was valuable
+C1335,Colombia,65,3,6084.81,5,3,5,13,Steady
+C1110,Mexico,83,3,6078.05,5,3,5,13,Steady
+C1386,United States,573,5,6062.12,1,4,5,10,At risk — was valuable
+C1023,Spain,410,2,5990.06,2,2,5,9,Lapsed
+C1300,Mexico,331,7,5947.28,3,5,5,13,Steady
+C1308,Colombia,208,8,5945.35,4,5,5,14,Champion
+C1199,Dominican Republic,257,6,5906.43,3,5,5,13,Steady
+C1372,Dominican Republic,54,5,5895.83,5,5,5,15,Champion
+C1068,United States,139,7,5882.95,4,5,5,14,Champion
+C1254,United States,139,4,5831.61,4,4,5,13,Champion
+C1131,Unknown,273,8,5769.41,3,5,5,13,Steady
+C1169,Spain,360,7,5722.31,2,5,5,12,At risk — was valuable
+C1074,Unknown,13,4,5721.61,5,4,5,14,Champion
+C1069,Spain,83,3,5712.39,5,3,5,13,Steady
+C1269,Dominican Republic,94,7,5633.72,5,5,5,15,Champion
+C1126,Mexico,102,5,5630.61,4,4,5,13,Champion
+C1185,Mexico,557,5,5624.90,1,4,5,10,At risk — was valuable
+C1124,Colombia,305,5,5586.59,3,4,5,12,Steady
+C1016,United States,189,3,5565.05,4,3,5,12,Steady
+C1327,Dominican Republic,343,3,5536.51,3,3,5,11,Steady
+C1276,United States,23,9,5361.81,5,5,5,15,Champion
+C1297,Unknown,185,5,5359.25,4,5,5,14,Champion
+C1345,Mexico,126,8,5309.32,4,5,5,14,Champion
+C1395,Colombia,92,5,5278.05,5,5,5,15,Champion
+C1323,United States,306,4,5243.49,3,4,5,12,Steady
+C1019,Mexico,158,3,5218.80,4,3,5,12,Steady
+C1289,Dominican Republic,91,2,5217.38,5,2,5,12,New / promising
+C1098,Mexico,114,3,5211.30,4,3,5,12,Steady
+C1136,Colombia,291,7,5159.18,3,5,5,13,Steady
+C1326,Mexico,441,3,5123.18,2,3,5,10,Steady
+C1176,United States,129,5,5114.31,4,4,4,12,Champion
+C1106,Dominican Republic,71,4,5080.13,5,4,4,13,Champion
+C1227,United States,475,2,5052.04,1,2,4,7,Lapsed
+C1010,Spain,115,6,5004.95,4,5,4,13,Champion
+C1351,United States,174,5,4989.14,4,5,4,13,Champion
+C1375,Spain,211,2,4971.89,4,2,4,10,New / promising
+C1393,Spain,63,4,4962.60,5,4,4,13,Champion
+C1111,Colombia,172,3,4917.30,4,3,4,11,Steady
+C1015,United States,53,7,4903.10,5,5,4,14,Champion
+C1116,Spain,3,4,4901.68,5,4,4,13,Champion
+C1209,Dominican Republic,344,5,4877.37,2,4,4,10,At risk — was valuable
+C1290,Spain,71,5,4873.65,5,4,4,13,Champion
+C1207,Spain,381,3,4836.73,2,3,4,9,Steady
+C1083,Dominican Republic,385,6,4819.83,2,5,4,11,At risk — was valuable
+C1155,Spain,37,5,4745.82,5,5,4,14,Champion
+C1398,Colombia,92,6,4744.76,5,5,4,14,Champion
+C1217,Spain,135,4,4728.20,4,4,4,12,Champion
+C1238,Dominican Republic,40,4,4677.70,5,4,4,13,Champion
+C1273,Spain,273,8,4623.51,3,5,4,12,Steady
+C1321,Mexico,130,11,4548.87,4,5,4,13,Champion
+C1371,Colombia,51,4,4507.83,5,4,4,13,Champion
+C1132,Mexico,405,5,4470.34,2,4,4,10,At risk — was valuable
+C1263,Colombia,512,6,4460.95,1,5,4,10,At risk — was valuable
+C1388,Spain,112,5,4459.83,4,4,4,12,Champion
+C1301,Mexico,90,4,4445.15,5,4,4,13,Champion
+C1211,Mexico,90,6,4433.88,5,5,4,14,Champion
+C1271,Dominican Republic,302,6,4410.49,3,5,4,12,Steady
+C1181,Spain,481,5,4375.84,1,5,4,10,At risk — was valuable
+C1153,Mexico,86,6,4373.63,5,5,4,14,Champion
+C1218,United States,498,5,4334.17,1,5,4,10,At risk — was valuable
+C1102,Colombia,310,2,4329.21,3,2,4,9,Steady
+C1121,Dominican Republic,334,3,4288.49,3,3,4,10,Steady
+C1296,Spain,29,3,4286.99,5,3,4,12,Steady
+C1226,Colombia,308,3,4269.01,3,3,4,10,Steady
+C1133,Dominican Republic,490,5,4266.19,1,5,4,10,At risk — was valuable
+C1165,Dominican Republic,91,3,4206.63,5,3,4,12,Steady
+C1241,United States,300,4,4203.38,3,4,4,11,Steady
+C1008,Colombia,437,4,4134.60,2,4,4,10,At risk — was valuable
+C1286,Colombia,551,3,4031.14,1,3,4,8,Steady
+C1137,Mexico,422,4,4016.88,2,4,4,10,At risk — was valuable
+C1253,Colombia,471,4,4007.06,2,4,4,10,At risk — was valuable
+C1215,Mexico,180,3,3990.32,4,3,4,11,Steady
+C1042,Colombia,262,4,3977.10,3,4,4,11,Steady
+C1319,United States,470,5,3903.70,2,5,4,11,At risk — was valuable
+C1018,Mexico,467,4,3883.84,2,4,4,10,At risk — was valuable
+C1192,Dominican Republic,425,4,3873.82,2,4,4,10,At risk — was valuable
+C1092,Colombia,273,2,3851.76,3,2,4,9,Steady
+C1260,Spain,8,6,3849.08,5,5,4,14,Champion
+C1099,United States,2,4,3833.46,5,4,4,13,Champion
+C1239,Unknown,62,4,3829.03,5,4,4,13,Champion
+C1284,Mexico,21,5,3779.32,5,4,4,13,Champion
+C1029,Dominican Republic,542,6,3765.45,1,5,4,10,At risk — was valuable
+C1387,Spain,70,6,3746.33,5,5,4,14,Champion
+C1014,Colombia,2,3,3746.18,5,3,4,12,Steady
+C1242,Colombia,41,5,3723.38,5,5,4,14,Champion
+C1294,Mexico,197,5,3692.29,4,4,4,12,Champion
+C1246,Spain,442,4,3684.58,2,4,4,10,At risk — was valuable
+C1264,United States,257,4,3672.90,3,4,4,11,Steady
+C1043,Dominican Republic,216,5,3665.07,4,4,4,12,Champion
+C1195,Spain,346,4,3634.93,2,4,4,10,At risk — was valuable
+C1189,Colombia,501,5,3624.28,1,5,4,10,At risk — was valuable
+C1354,Dominican Republic,57,5,3614.39,5,5,4,14,Champion
+C1396,United States,381,4,3594.93,2,4,4,10,At risk — was valuable
+C1091,United States,358,5,3569.76,2,5,4,11,At risk — was valuable
+C1243,Colombia,588,5,3567.75,1,4,4,9,At risk — was valuable
+C1303,Dominican Republic,434,2,3548.85,2,2,4,8,Lapsed
+C1052,Colombia,527,2,3532.79,1,2,4,7,Lapsed
+C1104,Dominican Republic,42,6,3504.10,5,5,4,14,Champion
+C1105,Dominican Republic,468,4,3494.00,2,4,4,10,At risk — was valuable
+C1118,Mexico,114,3,3476.53,4,3,4,11,Steady
+C1385,Colombia,10,5,3463.97,5,4,4,13,Champion
+C1011,Spain,144,4,3410.31,4,4,4,12,Champion
+C1316,Spain,452,4,3400.60,2,4,4,10,At risk — was valuable
+C1020,Mexico,322,6,3389.61,3,5,4,12,Steady
+C1037,United States,13,2,3336.64,5,2,4,11,New / promising
+C1187,Mexico,138,6,3331.81,4,5,4,13,Champion
+C1089,Dominican Republic,295,4,3323.47,3,4,4,11,Steady
+C1048,Dominican Republic,521,4,3297.15,1,4,4,9,At risk — was valuable
+C1314,United States,99,2,3283.71,4,2,4,10,New / promising
+C1389,Mexico,293,4,3277.32,3,4,3,10,Steady
+C1041,Colombia,44,6,3229.51,5,5,3,13,Champion
+C1151,United States,219,2,3222.48,3,2,3,8,Steady
+C1362,Dominican Republic,594,3,3199.46,1,3,3,7,Steady
+C1250,Spain,135,7,3192.55,4,5,3,12,Champion
+C1145,Colombia,126,7,3186.11,4,5,3,12,Champion
+C1086,Spain,165,2,3148.94,4,2,3,9,New / promising
+C1234,Dominican Republic,461,3,3142.32,2,3,3,8,Steady
+C1299,Dominican Republic,583,3,3110.53,1,3,3,7,Steady
+C1261,Mexico,115,2,3089.09,4,2,3,9,New / promising
+C1001,Colombia,452,3,3045.65,2,3,3,8,Steady
+C1237,United States,52,3,3032.17,5,3,3,11,Steady
+C1392,United States,123,2,3024.37,4,2,3,9,New / promising
+C1035,Dominican Republic,20,3,3005.64,5,3,3,11,Steady
+C1249,Dominican Republic,144,3,2968.99,4,3,3,10,Steady
+C1062,Colombia,250,4,2966.19,3,3,3,9,Steady
+C1044,Dominican Republic,201,4,2960.84,4,4,3,11,Champion
+C1322,Colombia,71,3,2960.04,5,3,3,11,Steady
+C1079,Dominican Republic,599,3,2953.16,1,3,3,7,Steady
+C1262,United States,37,3,2925.45,5,3,3,11,Steady
+C1210,Dominican Republic,305,3,2922.44,3,3,3,9,Steady
+C1223,Spain,253,6,2915.09,3,5,3,11,Steady
+C1057,Dominican Republic,103,5,2894.76,4,4,3,11,Champion
+C1129,Mexico,75,3,2872.68,5,3,3,11,Steady
+C1197,United States,291,5,2839.46,3,4,3,10,Steady
+C1334,Mexico,484,2,2833.03,1,2,3,6,Lapsed
+C1070,United States,470,3,2831.94,2,3,3,8,Steady
+C1315,Colombia,315,5,2821.03,3,5,3,11,Steady
+C1367,Dominican Republic,222,1,2763.07,3,1,3,7,Steady
+C1285,United States,521,7,2756.57,1,5,3,9,At risk — was valuable
+C1292,Colombia,268,5,2749.98,3,4,3,10,Steady
+C1347,Spain,314,3,2734.38,3,3,3,9,Steady
+C1201,Mexico,247,3,2707.73,3,3,3,9,Steady
+C1333,Mexico,197,1,2703.78,4,1,3,8,New / promising
+C1000,Dominican Republic,173,1,2694.28,4,1,3,8,New / promising
+C1172,Colombia,55,3,2687.83,5,3,3,11,Steady
+C1311,Mexico,513,4,2661.21,1,4,3,8,At risk — was valuable
+C1270,Mexico,108,2,2646.90,4,2,3,9,New / promising
+C1377,United States,407,1,2629.10,2,1,3,6,Lapsed
+C1117,Dominican Republic,0,4,2610.97,5,3,3,11,Steady
+C1138,Spain,424,2,2601.99,2,2,3,7,Lapsed
+C1080,Mexico,312,4,2596.79,3,4,3,10,Steady
+C1149,Dominican Republic,88,2,2592.06,5,2,3,10,New / promising
+C1088,Dominican Republic,318,2,2585.51,3,3,3,9,Steady
+C1280,United States,177,4,2579.94,4,4,3,11,Champion
+C1039,United States,447,2,2544.19,2,2,3,7,Lapsed
+C1113,Spain,374,3,2528.89,2,3,3,8,Steady
+C1364,Dominican Republic,616,1,2520.40,1,1,3,5,Lapsed
+C1107,United States,180,3,2508.93,4,3,3,10,Steady
+C1340,United States,445,4,2498.39,2,4,3,9,At risk — was valuable
+C1229,Dominican Republic,474,2,2495.34,2,2,3,7,Lapsed
+C1114,United States,91,2,2470.11,5,2,3,10,New / promising
+C1331,Colombia,593,3,2446.31,1,3,3,7,Steady
+C1125,United States,224,2,2443.61,3,2,3,8,Steady
+C1073,Spain,417,2,2386.62,2,2,3,7,Lapsed
+C1281,Dominican Republic,120,5,2379.07,4,4,3,11,Champion
+C1144,Colombia,656,2,2360.73,1,2,3,6,Lapsed
+C1312,Colombia,532,3,2353.39,1,3,3,7,Steady
+C1162,Spain,524,3,2350.79,1,3,3,7,Steady
+C1330,Spain,106,5,2303.69,4,4,3,11,Champion
+C1135,Spain,360,3,2301.14,2,3,3,8,Steady
+C1097,Spain,521,2,2274.37,1,2,3,6,Lapsed
+C1332,Spain,464,2,2263.34,2,2,3,7,Lapsed
+C1390,United States,284,1,2261.98,3,1,3,7,Steady
+C1030,Spain,52,3,2240.55,5,3,3,11,Steady
+C1225,Mexico,356,3,2236.77,2,3,3,8,Steady
+C1002,United States,618,2,2181.64,1,2,3,6,Lapsed
+C1324,Dominican Republic,56,5,2148.08,5,5,3,13,Champion
+C1095,Spain,43,6,2116.59,5,5,3,13,Champion
+C1278,United States,300,1,2110.56,3,1,3,7,Steady
+C1186,Spain,502,3,2067.52,1,3,3,7,Steady
+C1224,Dominican Republic,645,2,2059.77,1,2,3,6,Lapsed
+C1266,United States,149,5,2045.54,4,5,3,12,Champion
+C1184,Dominican Republic,450,3,2009.50,2,3,3,8,Steady
+C1096,Mexico,544,3,2006.63,1,3,3,7,Steady
+C1317,Mexico,586,3,2002.00,1,3,3,7,Steady
+C1291,Dominican Republic,90,3,1979.79,5,3,3,11,Steady
+C1397,Colombia,408,4,1957.49,2,3,3,8,Steady
+C1287,Mexico,89,3,1946.79,5,3,3,11,Steady
+C1179,Colombia,664,2,1937.75,1,2,2,5,Lapsed
+C1361,Spain,120,2,1926.48,4,2,2,8,New / promising
+C1379,United States,347,4,1912.67,2,4,2,8,At risk — was valuable
+C1282,Dominican Republic,322,4,1897.49,3,4,2,9,Steady
+C1081,Spain,439,2,1876.32,2,2,2,6,Lapsed
+C1298,Spain,134,3,1871.29,4,3,2,9,Steady
+C1384,United States,91,2,1808.55,5,2,2,9,New / promising
+C1382,Colombia,539,2,1800.78,1,3,2,6,Steady
+C1346,United States,25,3,1798.88,5,3,2,10,Steady
+C1146,Spain,481,2,1798.52,1,2,2,5,Lapsed
+C1180,Unknown,244,3,1775.32,3,3,2,8,Steady
+C1288,United States,409,2,1744.77,2,2,2,6,Lapsed
+C1310,Spain,320,2,1714.05,3,2,2,7,Steady
+C1084,Colombia,116,4,1693.52,4,4,2,10,Champion
+C1130,Colombia,589,1,1651.05,1,1,2,4,Lapsed
+C1203,Mexico,625,2,1619.10,1,2,2,5,Lapsed
+C1338,Dominican Republic,552,1,1590.38,1,1,2,4,Lapsed
+C1077,Mexico,472,5,1503.71,2,5,2,9,At risk — was valuable
+C1109,Colombia,214,4,1495.59,4,4,2,10,Champion
+C1252,Dominican Republic,37,4,1482.28,5,4,2,11,Champion
+C1112,Dominican Republic,0,2,1476.01,5,2,2,9,New / promising
+C1142,Spain,290,4,1446.73,3,4,2,9,Steady
+C1140,Colombia,446,1,1441.05,2,1,2,5,Lapsed
+C1256,Colombia,565,4,1439.14,1,4,2,7,At risk — was valuable
+C1357,United States,369,4,1412.13,2,3,2,7,Steady
+C1055,Colombia,353,2,1399.79,2,2,2,6,Lapsed
+C1082,Spain,255,2,1373.02,3,2,2,7,Steady
+C1167,Mexico,238,3,1332.91,3,3,2,8,Steady
+C1283,Colombia,26,5,1314.08,5,4,2,11,Champion
+C1066,Dominican Republic,1,3,1296.51,5,3,2,10,Steady
+C1175,Mexico,428,3,1294.39,2,3,2,7,Steady
+C1336,United States,268,4,1278.15,3,4,2,9,Steady
+C1047,Colombia,665,1,1275.31,1,1,2,4,Lapsed
+C1108,United States,508,2,1259.13,1,2,2,5,Lapsed
+C1033,Colombia,143,2,1253.35,4,2,2,8,New / promising
+C1061,Colombia,477,2,1251.06,1,2,2,5,Lapsed
+C1277,Colombia,320,2,1222.67,3,2,2,7,Steady
+C1348,Unknown,499,3,1219.72,1,3,2,6,Steady
+C1279,Dominican Republic,418,2,1202.54,2,2,2,6,Lapsed
+C1005,Dominican Republic,279,2,1202.10,3,2,2,7,Steady
+C1127,Colombia,596,2,1195.24,1,2,2,5,Lapsed
+C1363,Mexico,448,1,1194.46,2,2,2,6,Lapsed
+C1369,Mexico,617,1,1184.29,1,1,2,4,Lapsed
+C1158,Spain,198,1,1171.14,4,1,2,7,New / promising
+C1156,Mexico,181,2,1155.62,4,2,2,8,New / promising
+C1245,Spain,402,1,1139.70,2,1,2,5,Lapsed
+C1143,United States,677,2,1122.62,1,2,2,5,Lapsed
+C1383,Spain,150,2,1111.89,4,3,2,9,Steady
+C1355,United States,170,4,1085.61,4,4,2,10,Champion
+C1194,Dominican Republic,165,1,1079.18,4,1,2,7,New / promising
+C1356,Dominican Republic,622,2,1068.52,1,2,2,5,Lapsed
+C1302,Spain,538,1,1060.63,1,1,2,4,Lapsed
+C1200,United States,130,3,1052.86,4,3,2,9,Steady
+C1031,Dominican Republic,55,2,1046.29,5,2,2,9,New / promising
+C1293,United States,392,2,1046.28,2,2,2,6,Lapsed
+C1208,Mexico,411,3,1037.73,2,3,2,7,Steady
+C1122,United States,502,3,1034.72,1,3,2,6,Steady
+C1313,Mexico,80,2,1032.88,5,2,2,9,New / promising
+C1193,Colombia,334,3,1028.93,3,3,2,8,Steady
+C1202,United States,471,1,1026.73,2,1,2,5,Lapsed
+C1160,Dominican Republic,361,2,1022.70,2,2,2,6,Lapsed
+C1380,Colombia,664,1,1020.72,1,1,2,4,Lapsed
+C1349,Spain,639,1,1006.40,1,1,2,4,Lapsed
+C1304,Spain,255,3,1005.66,3,3,2,8,Steady
+C1004,Unknown,86,4,985.08,5,4,2,11,Champion
+C1119,United States,339,2,972.77,3,2,2,7,Steady
+C1275,Colombia,653,2,945.15,1,2,2,5,Lapsed
+C1076,Colombia,328,2,930.41,3,3,2,8,Steady
+C1235,Mexico,330,4,919.31,3,4,2,9,Steady
+C1085,Mexico,475,2,918.81,1,2,2,5,Lapsed
+C1366,Colombia,50,2,905.25,5,2,2,9,New / promising
+C1240,Spain,18,2,900.13,5,2,2,9,New / promising
+C1394,Mexico,474,1,891.55,1,1,2,4,Lapsed
+C1318,Dominican Republic,711,1,863.57,1,1,2,4,Lapsed
+C1188,United States,270,1,846.52,3,1,2,6,Steady
+C1212,United States,643,1,845.25,1,1,2,4,Lapsed
+C1365,Spain,460,3,817.69,2,3,2,7,Steady
+C1007,Mexico,144,1,814.72,4,1,2,7,New / promising
+C1247,Mexico,96,2,813.74,4,2,2,8,New / promising
+C1164,United States,283,3,803.97,3,3,1,7,Steady
+C1139,Dominican Republic,465,2,801.82,2,2,1,5,Lapsed
+C1391,United States,653,2,800.27,1,2,1,4,Lapsed
+C1148,Colombia,293,1,768.46,3,1,1,5,Steady
+C1206,Dominican Republic,690,1,759.86,1,1,1,3,Lapsed
+C1381,Dominican Republic,262,1,754.48,3,1,1,5,Steady
+C1045,Spain,197,2,747.18,4,2,1,7,New / promising
+C1128,Spain,563,4,745.61,1,4,1,6,At risk — was valuable
+C1221,Dominican Republic,221,1,743.72,3,1,1,5,Steady
+C1040,Mexico,405,2,709.38,2,2,1,5,Lapsed
+C1359,United States,213,1,699.37,4,1,1,6,New / promising
+C1038,United States,555,3,673.83,1,3,1,5,Steady
+C1216,Dominican Republic,242,1,664.74,3,1,1,5,Steady
+C1067,Colombia,257,1,632.38,3,1,1,5,Steady
+C1115,United States,0,2,629.28,5,2,1,8,New / promising
+C1191,Mexico,506,2,614.73,1,2,1,4,Lapsed
+C1320,Mexico,362,1,611.12,2,1,1,4,Lapsed
+C1046,Spain,385,1,598.36,2,1,1,4,Lapsed
+C1087,Mexico,171,1,595.44,4,1,1,6,New / promising
+C1343,Mexico,541,1,547.57,1,1,1,3,Lapsed
+C1059,Mexico,104,1,541.55,4,1,1,6,New / promising
+C1368,Colombia,651,1,526.40,1,1,1,3,Lapsed
+C1003,Dominican Republic,264,1,513.61,3,1,1,5,Steady
+C1374,Mexico,123,1,511.84,4,1,1,6,New / promising
+C1341,United States,606,1,509.48,1,1,1,3,Lapsed
+C1051,Colombia,340,1,502.56,3,1,1,5,Steady
+C1198,Spain,576,1,487.06,1,1,1,3,Lapsed
+C1265,Mexico,422,2,484.83,2,2,1,5,Lapsed
+C1257,United States,433,1,482.21,2,1,1,4,Lapsed
+C1350,Mexico,241,1,459.49,3,1,1,5,Steady
+C1034,Colombia,58,1,450.84,5,1,1,7,New / promising
+C1328,Colombia,313,1,448.19,3,1,1,5,Steady
+C1339,Colombia,123,1,438.99,4,1,1,6,New / promising
+C1378,Colombia,337,3,433.18,3,3,1,7,Steady
+C1360,United States,361,1,396.73,2,1,1,4,Lapsed
+C1170,Spain,218,2,389.64,3,2,1,6,Steady
+C1274,Mexico,151,1,388.03,4,1,1,6,New / promising
+C1255,Colombia,84,3,370.48,5,3,1,9,Steady
+C1025,Colombia,131,1,358.63,4,1,1,6,New / promising
+C1259,Unknown,442,2,345.83,2,2,1,5,Lapsed
+C1049,Mexico,620,2,329.84,1,2,1,4,Lapsed
+C1009,Colombia,605,1,328.00,1,1,1,3,Lapsed
+C1075,Colombia,684,1,322.23,1,1,1,3,Lapsed
+C1056,United States,343,1,319.78,3,1,1,5,Steady
+C1306,Dominican Republic,151,2,302.13,4,2,1,7,New / promising
+C1071,Mexico,308,1,299.40,3,1,1,5,Steady
+C1204,Mexico,198,1,291.22,4,1,1,6,New / promising
+C1272,Colombia,493,1,290.37,1,1,1,3,Lapsed
+C1399,Spain,229,2,289.55,3,2,1,6,Steady
+C1100,Spain,591,1,288.31,1,1,1,3,Lapsed
+C1219,Mexico,679,1,281.76,1,1,1,3,Lapsed
+C1295,United States,211,1,269.80,4,1,1,6,New / promising
+C1101,Spain,181,1,260.62,4,1,1,6,New / promising
+C1370,Colombia,235,1,251.64,3,1,1,5,Steady
+C1161,Unknown,226,1,233.50,3,1,1,5,Steady
+C1231,Mexico,285,1,221.69,3,1,1,5,Steady
+C1268,Colombia,313,2,220.44,3,2,1,6,Steady
+C1196,Mexico,560,1,206.76,1,1,1,3,Lapsed
+C1036,Unknown,459,1,184.45,2,1,1,4,Lapsed
+C1171,Unknown,700,1,183.11,1,1,1,3,Lapsed
+C1232,United States,85,2,171.11,5,2,1,8,New / promising
+C1177,Colombia,410,1,157.18,2,1,1,4,Lapsed
+C1233,Mexico,378,3,155.43,2,3,1,6,Steady
+C1134,Colombia,190,1,147.34,4,1,1,6,New / promising
+C1017,Dominican Republic,400,1,142.68,2,1,1,4,Lapsed
+C1147,Spain,327,2,142.29,3,2,1,6,Steady
+C1141,Spain,141,1,135.25,4,1,1,6,New / promising
+C1220,United States,659,2,133.73,1,2,1,4,Lapsed
+C1094,Mexico,297,2,131.99,3,2,1,6,Steady
+C1123,Spain,418,1,115.84,2,1,1,4,Lapsed
+C1078,Spain,257,1,111.85,3,1,1,5,Steady
+C1342,Mexico,491,1,97.64,1,1,1,3,Lapsed
+C1244,Spain,637,1,86.76,1,1,1,3,Lapsed
+C1028,Dominican Republic,685,1,64.14,1,1,1,3,Lapsed
+C1064,Unknown,279,1,60.27,3,1,1,5,Steady
+C1376,Mexico,594,2,57.86,1,2,1,4,Lapsed
+C1163,Mexico,454,1,57.36,2,1,1,4,Lapsed
+C1305,Dominican Republic,565,1,56.91,1,1,1,3,Lapsed
+C1027,United States,340,1,18.28,3,1,1,5,Steady

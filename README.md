@@ -3,7 +3,7 @@
 > Bilingual **BI Developer & Data Analyst**. From the bridge of a ship to the helm of data.
 > Power BI · DAX · SQL · Python · JavaScript
 
-A self-contained portfolio plus **twelve** interactive builds — **no frameworks, no build step, no dependencies**. Everything runs from a single HTML file each, so it deploys to GitHub Pages with one click.
+A self-contained portfolio plus **thirteen** interactive builds — **no frameworks, no build step, no dependencies**. Everything runs from a single HTML file each, so it deploys to GitHub Pages with one click.
 
 ## 🌊 Live pages
 
@@ -22,6 +22,22 @@ A self-contained portfolio plus **twelve** interactive builds — **no framework
 | **`relay.html`** | *Relay* — a REST API explorer running against a mock backend: endpoint list, methods, status codes and syntax-highlighted JSON responses. |
 | **`arcade.html`** | *Arcade* — a playable neon brick-breaker game on canvas: paddle physics, particles, levels, lives and score. Mouse, keyboard or touch. |
 | **`insight.html`** | *Insight* — an interactive k-means clustering visualizer. Add points, step through the algorithm or run to convergence, and watch the centroids settle. |
+| **`axiom.html`** | *Axiom* — a data & math lab: parses raw SQL dumps / CSV / JSON into live tables, queries them with a hand-written SQL engine, solves equations (exact linear/quadratic roots, numeric roots, Gaussian-eliminated linear systems) and auto-profiles any dataset with correlations, distributions and plain-English insights. |
+
+## 📈 Data & Analytics Engineering projects
+
+| Folder | Stack | What it shows |
+|--------|-------|---------------|
+| [`excel-data-analysis/`](excel-data-analysis/) | Excel, Python (openpyxl) | Retail analytics workbook generated and verified by code |
+| [`python-data-analysis/`](python-data-analysis/) | Python, pandas, matplotlib, seaborn, plotly | Messy-data cleaning plus a five-chart visual story |
+| [`sql-data-analysis/`](sql-data-analysis/) | SQL, Python | Monthly revenue, cohort retention, RFM, Pareto and discount-leakage analysis |
+| [`recruiting-analytics/1_Tableau_Recruiting_Dashboard`](recruiting-analytics/1_Tableau_Recruiting_Dashboard/) | Tableau Public | Sales, vacancies and marketing performance dashboard |
+| [`recruiting-analytics/2_BigQuery_SQL_Analytics`](recruiting-analytics/2_BigQuery_SQL_Analytics/) | BigQuery (GCP) | CTEs, window functions, data-quality and reconciliation checks |
+| [`recruiting-analytics/3_n8n_ETL_Pipeline`](recruiting-analytics/3_n8n_ETL_Pipeline/) | n8n, JavaScript | Scheduled ETL with cleaning, validation and a data-quality report |
+| [`recruiting-analytics/4_Snowflake_Migration`](recruiting-analytics/4_Snowflake_Migration/) | Snowflake | BigQuery → Snowflake port with automated parity QA |
+| [`recruiting-analytics/5_dbt_Analytics_Engineering`](recruiting-analytics/5_dbt_Analytics_Engineering/) | dbt, DuckDB, GitHub Actions | Layered models, business-rule tests, CI on every PR |
+| [`recruiting-analytics/6_FastAPI_Recruiting_Service`](recruiting-analytics/6_FastAPI_Recruiting_Service/) | FastAPI, pytest | REST service with tests and CI |
+| [`recruiting-analytics/7_Django_Recruiting_Service`](recruiting-analytics/7_Django_Recruiting_Service/) | Django REST, pytest | Same domain as a Django service, with migrations check and CI |
 
 ## 🛠 Tech
 

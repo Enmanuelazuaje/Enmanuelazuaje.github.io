@@ -1,0 +1,913 @@
+row_id,order_id,order_date,customer_name,sku,quantity,unit_price,discount,channel,order_status,sales_rep,source_file
+1,SO-10001,2025-05-07,Patricia Navarro, aud-3003 ,2,126.96,20%,Marketplace,completed,S. Guerra,pos_export_2025Q2.csv
+2,SO-10001,2025-05-07,Patricia Navarro,ACC-4002,2,48.75,25%,Marketplace,completed,S. Guerra,pos_export_2025Q2.csv
+3,SO-10002,2024-10-28,Helena Medina,ACC-4004,4,45.71,,In-Store,Completed,J. Contreras,pos_export_2024Q4.csv
+4,SO-10003,2025-04-11,ZACARIAS URBINA,ACC-4004,3,45.19,15%,Online,Completed,M. Rangel,pos_export_2025Q2.csv
+5,SO-10004,2024-10-16,Quentin Acosta,AUD-3004,2,145.12,,Online,Completed,L. Bastidas,pos_export_2024Q4.csv
+6,SO-10005,2024-08-28,Carlos Lozano,NET-5003,1,71.03,,Online,Completed,S. Guerra,pos_export_2024Q3.csv
+7,SO-10006,2024-06-18,Carlos Trujillo,LAP-1005,1,,20%,Online, Completed ,L. Bastidas,pos_export_2024Q2.csv
+8,SO-10007,2024-11-20,Valeria Quintero,ACC-4005,1,15.39,,Online,Completed,M. Rangel,pos_export_2024Q4.csv
+9,SO-10008,2024-11-06,Patricia Zambrano,AUD-3001,2,87.97,20%,Online,Completed,S. Guerra,pos_export_2024Q4.csv
+10,so-10009,2024-09-15,Patricia Zambrano,ACC-4004,1,46.03,5%,In-Store,Completed,S. Guerra,pos_export_2024Q3.csv
+11,SO-10010,2024-11-03,Ignacio Escobar,LAP-1003,3,941.73,,In-Store,Completed,J. Contreras,pos_export_2024Q4.csv
+12,SO-10010,2024-11-03,Ignacio Escobar,NET-5004,3 ,77.09,,In-Store,Completed,J. Contreras,pos_export_2024Q4.csv
+13,so-10010,2024-11-03 ,Ignacio Escobar,LAP-1005,4,,20%,In-Store,Completed,J. Contreras,pos_export_2024Q4.csv
+14,SO-10011,2025-06-12,Ignacio Escobar,NET-5004,4,$80.22,20%,In-Store,Completed,S. Guerra,pos_export_2025Q2.csv
+15,SO-10011,2025-06-12,Ignacio Escobar,ACC-4006,3,$68.18,,In-Store,Completed,S. Guerra,pos_export_2025Q2.csv
+16,SO-10012,2024-12-05,Carlos Duarte,LAP-1004,1,,,In-Store,Completed,J. Contreras,pos_export_2024Q4.csv
+17,SO-10013,2024-08-22,Daniela Medina,NET-5003,1,71.05,,In-Store,Cancelled,J. Contreras,pos_export_2024Q3.csv
+18,SO-10014,2024-10-16,Kevin Benitez,ACC-4001,6,99.18,10%,Online,Completed,A. Molina,pos_export_2024Q4.csv
+19,SO-10014,2024-10-16,Kevin Benitez,LAP-1001,4,1311.98,,Online,Completed,A. Molina,pos_export_2024Q4.csv
+20,SO-10015,2025-05-19 ,Patricia Navarro,MON-2002,2,293.04,,Partner,Completed,M. Rangel,pos_export_2025Q2.csv
+21,SO-10016,2025-04-28,Ulises Lozano,MON-2001,1,173.67,,Online,Completed,M. Rangel,pos_export_2025Q2.csv
+22,SO-10017,2024-06-29,Fabiola Fuentes,MON-2003,2,534.89,15%,Online,Completed,S. Guerra,pos_export_2024Q2.csv
+23,SO-10018,2024-04-22,Julia Cordero,ACC-4006,3,70.55,,Online,Completed,R. Perdomo,pos_export_2024Q2.csv
+24,so-10018,2024-04-22 ,Julia Cordero,LAP-1003,3,967.78,15%,Online,Completed,R. Perdomo,pos_export_2024Q2.csv
+25,SO-10019,2025-03-09,Tatiana Benitez,ACC-4001,6,99.41,15%,Online,Completed,R. Perdomo,pos_export_2025Q1.csv
+26,SO-10020,2024-12-23,Julia Lozano,NET-5004,1 ,80.18,,Online,Completed,M. Rangel,pos_export_2024Q4.csv
+27,SO-10021,2024-12-31,Quentin Acosta,AUD-3004,1,,,Online,Completed,J. Contreras,pos_export_2024Q4.csv
+28,SO-10021,2024-12-31,Quentin Acosta,MON-2003,3,532.78,10%,Online,Completed,J. Contreras,pos_export_2024Q4.csv
+29,SO-10022,2024-07-14,Carlos Lozano,ACC-4002,4,49.32,15%,online,Completed,J. Contreras,pos_export_2024Q3.csv
+30,so-10022,2024-07-14,Carlos Lozano,ACC-4001,3,99.70,15%,Online,Completed,J. Contreras,pos_export_2024Q3.csv
+31,SO-10022,2024-07-14,Carlos Lozano,ACC-4005,2 ,14.75,,Web,Completed,J. Contreras,pos_export_2024Q3.csv
+32,SO-10023,2024-12-25 ,Carlos Alvarez,LAP-1003,2,949.76,20%,PARTNER,Completed,L. Bastidas,pos_export_2024Q4.csv
+33,SO-10023,2024-12-25,Carlos Alvarez,NET-5003,3,67.31,5%,PARTNER,Completed,L. Bastidas,pos_export_2024Q4.csv
+34,SO-10024,2024-11-20,Tatiana Herrera,NET-5004,1,78.03,,Online,Completed,S. Guerra,pos_export_2024Q4.csv
+35,SO-10024,2024-11-20,Tatiana Herrera,LAP-1002,1,1820.61,15%,Online,Completed,S. Guerra,pos_export_2024Q4.csv
+36,SO-10024,2024-11-20,Tatiana Herrera,ACC-4006,3,68.65,10%,Online,Completed,S. Guerra,pos_export_2024Q4.csv
+37,SO-10025,2025-05-16,Eduardo Esquivel,LAP-1005,2,,,Online,Completed,J. Contreras,pos_export_2025Q2.csv
+38,SO-10025,2025-05-16,Eduardo Esquivel, acc-4003 ,3,120.93,5%,Web,Completed,J. Contreras,pos_export_2025Q2.csv
+39,SO-10026,2024-07-16,Daniela Ybarra,AUD-3003,1,132.63,5%,IN-STORE,Completed,M. Rangel,pos_export_2024Q3.csv
+40,SO-10027,2024-10-01,Fabiola Kaufman,ACC-4003,1,121.80,,In-Store,Completed,M. Rangel,pos_export_2024Q4.csv
+41,SO-10027,2024-10-01,Fabiola Kaufman,LAP-1004,1,2000.81,,In-Store,Completed,M. Rangel,pos_export_2024Q4.csv
+42,SO-10027,2024-10-01,Fabiola Kaufman,LAP-1002,2,1806.12,25%,In-Store,Completed,M. Rangel,pos_export_2024Q4.csv
+43,SO-10028,2025-03-18,Natalia Ibarra,AUD-3004,2,150.10,5%,Online,Completed,R. Perdomo,pos_export_2025Q1.csv
+44,SO-10029,2025-03-01,Carlos Benitez,NET-5003,1,68.73,5%,Marketplace,Completed,J. Contreras,pos_export_2025Q1.csv
+45,SO-10030,2025-06-30,Camila Trujillo,NET-5003,2,68.54,10%,Web, Completed ,S. Guerra,pos_export_2025Q2.csv
+46,SO-10031,2024-11-28,Fabiola Kaufman,AUD-3001,4,88.28,5%,Online,Completed,M. Rangel,pos_export_2024Q4.csv
+47,SO-10032,2024-11-10,Zacarias Urbina,AUD-3002,2,203.91,,Online,cancelled,J. Contreras,pos_export_2024Q4.csv
+48,SO-10033,2024-11-09,Camila Ybarra,NET-5004,1,79.62,,Online,Completed,A. Molina,pos_export_2024Q4.csv
+49,so-10033,2024-11-09,Camila Ybarra,ACC-4005,3,14.90,5%,Online,completed,A. Molina,pos_export_2024Q4.csv
+50,SO-10033,2024-11-09 ,Camila Ybarra,LAP-1002,1,1838.11,5%,Online,Completed,A. Molina,pos_export_2024Q4.csv
+51,SO-10034,2024-03-09,camila trujillo,MON-2002,1 ,290.52,,Online,Completed,A. Molina,pos_export_2024Q1.csv
+52,SO-10035,2025-01-14,Ignacio Escobar, lap-1005 ,4,,,In-Store,Completed,L. Bastidas,pos_export_2025Q1.csv
+53,SO-10036,2024-08-09,Oscar Trujillo,MON-2002,1,299.71,,Online,Returned,R. Perdomo,pos_export_2024Q3.csv
+54,SO-10036,2024-08-09,Oscar Trujillo,LAP-1005,1,$494.28,,online,Returned,R. Perdomo,pos_export_2024Q3.csv
+55,SO-10037,2024-11-06,Andrea Benitez,ACC-4004,1,44.26,5%,In-Store,Completed,M. Rangel,pos_export_2024Q4.csv
+56,SO-10038,2025-03-10,Daniela Jimenez,NET-5001,5,176.49,10%,Marketplace,Completed,L. Bastidas,pos_export_2025Q1.csv
+57,SO-10038,2025-03-10,Daniela Jimenez, mon-2002 ,5,299.43,20%,marketplace,Completed,L. Bastidas,pos_export_2025Q1.csv
+58,SO-10039,2025-05-17,Carlos Duarte,MON-2001,1,182.01,,ONLINE,Completed,L. Bastidas,pos_export_2025Q2.csv
+59,SO-10039,2025-05-17,Carlos Duarte,AUD-3004,2,151.60,5%,Online,Completed,L. Bastidas,pos_export_2025Q2.csv
+60,so-10039,2025-05-17,Carlos Duarte, net-5002 ,5,97.34,10%,Online,Completed,L. Bastidas,pos_export_2025Q2.csv
+61,SO-10040,2024-06-07,Patricia Fuentes,AUD-3004,3,145.88,,IN-STORE,Completed,J. Contreras,pos_export_2024Q2.csv
+62,SO-10041,2024-12-23,Julia Cordero,LAP-1002,2,1801.27,,instore,COMPLETED,R. Perdomo,pos_export_2024Q4.csv
+63,SO-10041,2024-12-23,Julia Cordero,NET-5003,4,69.66,,IN-STORE,Completed,R. Perdomo,pos_export_2024Q4.csv
+64,SO-10042,2024-07-05,Natalia Medina,NET-5001,2,181.34,,In-Store,Completed,L. Bastidas,pos_export_2024Q3.csv
+65,SO-10043,2024-11-16,Eduardo Esquivel,LAP-1004,3,"$1,993.47",,IN-STORE,Completed,L. Bastidas,pos_export_2024Q4.csv
+66,SO-10044,2024-12-26,Yolanda Jimenez,LAP-1004,2,1971.16,10%, online,Completed,L. Bastidas,pos_export_2024Q4.csv
+67,SO-10045,2025-01-12,  Zacarias Urbina   ,NET-5003,2,70.51,5%,In-Store,Completed,M. Rangel,pos_export_2025Q1.csv
+68,SO-10045,2025-01-12,Zacarias Urbina,NET-5005,0 ,35.78,,In-Store,Completed,M. Rangel,pos_export_2025Q1.csv
+69,SO-10045,2025-01-12,Zacarias Urbina,ACC-4004,8,,,in store,Completed,M. Rangel,pos_export_2025Q1.csv
+70,SO-10046,2025-06-25,Daniela Ybarra,NET-5003,6,68.79,,in store,Completed,J. Contreras,pos_export_2025Q2.csv
+71,SO-10047,2024-11-05,William Escobar,NET-5004,3,79.28,10%,Online,Completed,R. Perdomo,pos_export_2024Q4.csv
+72,SO-10047,2024-11-05,William Escobar,LAP-1004,2 ,2024.92,,Online,Completed,R. Perdomo,pos_export_2024Q4.csv
+73,SO-10048,2024-09-12,Camila Ybarra, mon-2004 ,1,688.70,5%,Online,Completed,L. Bastidas,pos_export_2024Q3.csv
+74,SO-10049,2025-06-30,  Lorena Duarte   ,ACC-4006,6,70.40,10%,Online,Cancelled,J. Contreras,pos_export_2025Q2.csv
+75,SO-10050,2025-03-15,Ignacio Vargas,ACC-4005,3,14.56,15%,partner,Returned,M. Rangel,pos_export_2025Q1.csv
+76,SO-10050,2025-03-15,  Ignacio Vargas   ,ACC-4002,5,48.74,,Partner,Returned,M. Rangel,pos_export_2025Q1.csv
+77,SO-10051,2024-10-17 ,Ignacio Escobar,NET-5004,5 ,77.71,15%,In-Store,Completed,L. Bastidas,pos_export_2024Q4.csv
+78,so-10052,2024-02-02,Ignacio Escobar,NET-5005,5,35.71,,Marketplace,Completed,J. Contreras,pos_export_2024Q1.csv
+79,SO-10053,2025-01-18,William Cordero,NET-5002,3,99.67,,Online,Returned,L. Bastidas,pos_export_2025Q1.csv
+80,SO-10054,2024/13/02,Oscar Castillo,ACC-4004,2,44.48,5%,Marketplace, Completed ,L. Bastidas,pos_export_2024Q4.csv
+81,SO-10055,2025-04-27 ,Nolan Fitzgerald,AUD-3004,2,149.69,,In-Store,Completed,A. Molina,pos_export_2025Q2.csv
+82,SO-10055,2025-04-27,daniela jimenez,AUD-3003,2,126.23,,In-Store,Completed,A. Molina,pos_export_2025Q2.csv
+83,SO-10056,2024-08-02,Patricia Ortega,LAP-1002,1,1848.14,10%,Online,COMPLETED,L. Bastidas,pos_export_2024Q3.csv
+84,SO-10057,2024-05-21,Quentin Acosta,AUD-3003,1,131.58,25%,Partner,Completed,R. Perdomo,pos_export_2024Q2.csv
+85,SO-10058,2024-10-08,Lorena Jimenez,ACC-4005,1,14.97,25%,instore, Completed ,M. Rangel,pos_export_2024Q4.csv
+86,SO-10059,2025-05-20,Ignacio Vargas, mon-2002 ,1,300.30,5%,Online, Completed ,S. Guerra,pos_export_2025Q2.csv
+87,SO-10059,2025-05-20,Ignacio Vargas,NET-5002,4,99.76,5%,Online,Completed,S. Guerra,pos_export_2025Q2.csv
+88,SO-10060,2024-09-14,Ignacio Trujillo,NET-5003,1 ,68.34,5%,In-Store,completed,M. Rangel,pos_export_2024Q3.csv
+89,SO-10060,2024-09-14,  Ignacio Trujillo   ,LAP-1002,1,1844.86,,In-Store,Completed,M. Rangel,pos_export_2024Q3.csv
+90,SO-10060,2024-09-14,Ignacio Trujillo,MON-2004,5,,5%,In-Store,Completed,M. Rangel,pos_export_2024Q3.csv
+91,SO-10061,2025-04-23,Julia Castillo,ACC-4006,2,68.96,10%,Partner,Completed,J. Contreras,pos_export_2025Q2.csv
+92,SO-10062,2024-09-05,Natalia Ibarra,MON-2002,8,300.24,10%,Retail,Completed,M. Rangel,pos_export_2024Q3.csv
+93,SO-10062,2024-09-05,Natalia Ibarra,MON-2003,1,517.11,5%,In-Store,Completed,M. Rangel,pos_export_2024Q3.csv
+94,SO-10062,2024-09-05,Natalia Ibarra,NET-5005,1,35.59,,In-Store,Completed,M. Rangel,pos_export_2024Q3.csv
+95,SO-10063,2025-03-08,Zacarias Lozano,ACC-4002,1,47.55,15%,Partner,Completed,A. Molina,pos_export_2025Q1.csv
+96,SO-10064,2024-09-09,Helena Medina,MON-2001,3,175.69,,Online,Completed,L. Bastidas,pos_export_2024Q3.csv
+97,SO-10065,2024-04-22,Diego Bermudez,NET-5001,2 ,183.28,15%,partner,Completed,S. Guerra,pos_export_2024Q2.csv
+98,so-10066,2025-06-24,Ulises Lozano,ACC-4001,3,96.65,,In-Store,Completed,A. Molina,pos_export_2025Q2.csv
+99,SO-10066,2025-06-24,Ulises Lozano,NET-5005,8,35.15,10%,In-Store,Completed,A. Molina,pos_export_2025Q2.csv
+100,SO-10067,2024-11-10,Valeria Quintero,AUD-3004,3,145.23,5%,Marketplace,Completed,R. Perdomo,pos_export_2024Q4.csv
+101,so-10068,2024-03-15,Tatiana Benitez,LAP-1004,4,1953.53,10%,Partner,Cancelled,S. Guerra,pos_export_2024Q1.csv
+102,SO-10069,2024-11-30,Carlos Alvarez,NET-5002,2,,25%,Partner,Completed,A. Molina,pos_export_2024Q4.csv
+103,SO-10069,2024-11-30,Carlos Alvarez,NET-5003,1,69.44,20%,Partner,Completed,A. Molina,pos_export_2024Q4.csv
+104,SO-10070,2024-12-24 ,Valeria Quintero,NET-5003,2 ,69.32,,partner,completed,R. Perdomo,pos_export_2024Q4.csv
+105,SO-10071,2024-03-27,Zacarias Lozano,AUD-3002,3,204.03,5%,ONLINE,Completed,S. Guerra,pos_export_2024Q1.csv
+106,SO-10071,2024-03-27,Zacarias Lozano,ACC-4005,2,14.72,5%,Online,Completed,S. Guerra,pos_export_2024Q1.csv
+107,SO-10072,2025-03-28,Camila Ybarra,AUD-3004,1 ,145.04,,Online,Cancelled,M. Rangel,pos_export_2025Q1.csv
+108,SO-10072,2025-03-28,Camila Ybarra,ACC-4001,1,97.15,10%,Online,Cancelled,M. Rangel,pos_export_2025Q1.csv
+109,SO-10072,2025-03-28,Camila Ybarra,MON-2003,1,525.03,15%,Online,Cancelled,M. Rangel,pos_export_2025Q1.csv
+110,SO-10073,2025-06-14,Priya Raghunathan,ACC-4006,1,67.08,,Partner,Completed,M. Rangel,pos_export_2025Q2.csv
+111,SO-10074,2025-06-15,Julia Cordero,ACC-4003,1,$119.75,,In-Store,Cancelled,R. Perdomo,pos_export_2025Q2.csv
+112,so-10074,2025-06-15,Julia Cordero,NET-5004,1,77.50,5%,In-Store,Cancelled,R. Perdomo,pos_export_2025Q2.csv
+113,SO-10075,2025-02-03,Daniela Medina, net-5005 ,1,$34.54,15%,Online,completed,A. Molina,pos_export_2025Q1.csv
+114,SO-10075,2025-02-03,Daniela Medina,MON-2002,1,292.80,15%,Online,Completed,A. Molina,pos_export_2025Q1.csv
+115,SO-10076,2024-09-01,Valeria Vargas,AUD-3003,5,127.46,25%,Online,Completed,J. Contreras,pos_export_2024Q3.csv
+116,SO-10077,2025-06-11,Valeria Vargas,MON-2001,5,178.03,,Online,Completed,S. Guerra,pos_export_2025Q2.csv
+117,SO-10078,2025-01-24,Quentin Acosta,LAP-1004,8,1977.99,5%,Web,Completed,S. Guerra,pos_export_2025Q1.csv
+118,SO-10079,2024-02-13,Valeria Guerrero,AUD-3003,2,127.94,5%,Online,Completed,M. Rangel,pos_export_2024Q1.csv
+119,SO-10080,2024-09-20,JULIA LOZANO,NET-5002,1,98.36,,In-Store,COMPLETED,L. Bastidas,pos_export_2024Q3.csv
+120,SO-10081,2025-03-31,Carlos Bermudez,ACC-4001,8,101.72,10%,Online,Completed,M. Rangel,pos_export_2025Q1.csv
+121,SO-10082,2024-12-05,Diego Bermudez,LAP-1002,3,1758.10,10%,Partner, Completed ,M. Rangel,pos_export_2024Q4.csv
+122,SO-10082,2024-12-05,Diego Bermudez,NET-5005,2,34.75,, Partner ,Completed,M. Rangel,pos_export_2024Q4.csv
+123,SO-10083,2024-09-16,Gabriel Trujillo,LAP-1004,2,1982.65,15%,Online,Completed,A. Molina,pos_export_2024Q3.csv
+124,SO-10084,2024-05-02,Valeria Guerrero,AUD-3001,1,88.50,20%,Online,Completed,A. Molina,pos_export_2024Q2.csv
+125,SO-10085,2024-12-05,Hyun-Woo Park,LAP-1001,2,1335.86,,Online,Completed,M. Rangel,pos_export_2024Q4.csv
+126,SO-10085,2024-12-05,Eduardo Esquivel,AUD-3001,2,88.75,20%,Online,Completed,M. Rangel,pos_export_2024Q4.csv
+127,so-10086,2024-08-17,Daniela Jimenez,MON-2004,2,703.14,,Online,Completed,S. Guerra,pos_export_2024Q3.csv
+128,SO-10087,2024-07-18,Ulises Lozano,ACC-4004,1,46.08,15%,In-Store,Completed,L. Bastidas,pos_export_2024Q3.csv
+129,SO-10088,2025-06-25,Helena Medina,LAP-1003,2,955.69,,Online,Completed,M. Rangel,pos_export_2025Q2.csv
+130,so-10088,2025-06-25,Helena Medina,MON-2002,2,,,online,Completed,M. Rangel,pos_export_2025Q2.csv
+131,SO-10088,2025-06-25,Helena Medina, acc-4005 ,2,14.61,10%,Online,Completed,M. Rangel,pos_export_2025Q2.csv
+132,SO-10089,2025-05-26,Natalia Ibarra,AUD-3004,2,151.98,5%,Online,Completed,R. Perdomo,pos_export_2025Q2.csv
+133,SO-10090,2025-06-06,Daniela Jimenez,MON-2001,1,,5%,In-Store,Completed,M. Rangel,pos_export_2025Q2.csv
+134,so-10091,2024-06-18,QUENTIN ACOSTA,NET-5002,2,100.49,,Partner,Cancelled,J. Contreras,pos_export_2024Q2.csv
+135,SO-10092,2024-09-01,JULIA CASTILLO,MON-2002,6,306.34,10%,In-Store,Completed,J. Contreras,pos_export_2024Q3.csv
+136,SO-10093,2024-09-17,Lorena Castillo,NET-5004,1,77.40,,Online,Completed,J. Contreras,pos_export_2024Q3.csv
+137,SO-10094,2024-06-28,Zacarias Lozano,LAP-1004,5,2005.65,,In-Store,Completed,S. Guerra,pos_export_2024Q2.csv
+138,SO-10095,2025-05-27,Carlos Lozano,LAP-1004,2,2026.52,10%,ONLINE,Completed,J. Contreras,pos_export_2025Q2.csv
+139,SO-10095,2025-05-27,Carlos Lozano,NET-5001,2,181.42,5%,Online,Completed,J. Contreras,pos_export_2025Q2.csv
+140,SO-10096,2024-01-06,Carlos Benitez,LAP-1003,6,964.05,,ONLINE,Cancelled,J. Contreras,pos_export_2024Q1.csv
+141,SO-10096,2024-01-06,Carlos Benitez,ACC-4003,8,121.88,5%,Web,Cancelled,J. Contreras,pos_export_2024Q1.csv
+142,SO-10096,2024-01-06,Carlos Benitez, acc-4006 ,1,68.07,25%,Online,Cancelled,J. Contreras,pos_export_2024Q1.csv
+143,SO-10097,2024-09-25,Lorena Duarte,LAP-1003,5,927.48,,Partner,Completed,S. Guerra,pos_export_2024Q3.csv
+144,SO-10097,2024-09-25,Lorena Duarte,ACC-4002,4,48.91,20%,Partner,completed,S. Guerra,pos_export_2024Q3.csv
+145,SO-10098,2025-05-22,Lorena Duarte,LAP-1003,1,969.26,,Partner,Completed,R. Perdomo,pos_export_2025Q2.csv
+146,SO-10099,2024-12-07,Marcos Duarte,LAP-1004,1,2053.63,,Partner,Completed,A. Molina,pos_export_2024Q4.csv
+147,SO-10100,2024-06-23,DANIELA MEDINA,MON-2002,2,306.54,,marketplace,Completed,A. Molina,pos_export_2024Q2.csv
+148,SO-10100,2024-06-23 ,Daniela Medina,MON-2004,4,$693.95,10%,Marketplace,Completed,A. Molina,pos_export_2024Q2.csv
+149,SO-10100,2024-06-23,Daniela Medina,LAP-1003,0,938.97,,Marketplace,COMPLETED,A. Molina,pos_export_2024Q2.csv
+150,so-10101,2024-02-26,julia cordero,MON-2001,1 ,183.71,,Partner,Completed,L. Bastidas,pos_export_2024Q1.csv
+151,SO-10101,2024-02-26,Julia Cordero,MON-2002,1,$300.95,10%,Partner,Completed,L. Bastidas,pos_export_2024Q1.csv
+152,SO-10102,2024-09-21,Zacarias Urbina,LAP-1003,2,952.95,,Online,Completed,S. Guerra,pos_export_2024Q3.csv
+153,SO-10103,2024-05-24,William Fuentes,MON-2004,1,701.58,15%,Online,Completed,J. Contreras,pos_export_2024Q2.csv
+154,SO-10103,2024-05-24,William Fuentes,ACC-4006,6,68.62,,Online,Completed,J. Contreras,pos_export_2024Q2.csv
+155,so-10104,2025-02-03,Carlos Alvarez,NET-5001,1 ,181.49,,Marketplace,Completed,S. Guerra,pos_export_2025Q1.csv
+156,SO-10105,2024-12-21,Tatiana Benitez,MON-2003,1,517.43,,Online,Completed,L. Bastidas,pos_export_2024Q4.csv
+157,SO-10105,2024-12-21 ,Tatiana Benitez,NET-5001,1,184.00,5%, online,COMPLETED,L. Bastidas,pos_export_2024Q4.csv
+158,SO-10106,2025-06-02,Carlos Alvarez,AUD-3002,1,198.07,5%,Partner,Completed,M. Rangel,pos_export_2025Q2.csv
+159,SO-10107,2025-04-08,KEVIN BENITEZ,AUD-3004,2,146.67,,IN-STORE,Completed,M. Rangel,pos_export_2025Q2.csv
+160,SO-10107,2025-04-08,Kevin Benitez,AUD-3001,2,88.47,15%,In-Store,Completed,M. Rangel,pos_export_2025Q2.csv
+161,SO-10108,2024-06-25,Rebeca Alvarez,LAP-1001,1,1332.29,,Online,Completed,R. Perdomo,pos_export_2024Q2.csv
+162,SO-10108,2024-06-25,Rebeca Alvarez,MON-2002,3,300.67,,Online,Completed,R. Perdomo,pos_export_2024Q2.csv
+163,SO-10109,2024-08-10,Kevin Benitez,MON-2004,1,710.18,10%,Web,Completed,R. Perdomo,pos_export_2024Q3.csv
+164,SO-10109,2024-08-10,Kevin Benitez,LAP-1003,1,938.52,,online,Completed,R. Perdomo,pos_export_2024Q3.csv
+165,SO-10110,2025-03-29,Yolanda Zambrano,ACC-4006,3,67.26,15%,Marketplace,Completed,J. Contreras,pos_export_2025Q1.csv
+166,SO-10110,2025-03-29,Yolanda Zambrano,LAP-1001,2,1334.80,15%,Marketplace,Completed,J. Contreras,pos_export_2025Q1.csv
+167,SO-10110,2025-03-29,Yolanda Zambrano,ACC-4004,1,45.33,,Marketplace,Completed,J. Contreras,pos_export_2025Q1.csv
+168,so-10111,2025-02-06,Diego Bermudez,AUD-3003,3,126.69,10%,In-Store,Completed,J. Contreras,pos_export_2025Q1.csv
+169,SO-10112,2025-04-12,Patricia Ortega,NET-5002,1,96.99,10%,Marketplace,Completed,L. Bastidas,pos_export_2025Q2.csv
+170,SO-10112,2025-04-12,PATRICIA ORTEGA,LAP-1002,2,1841.55,20%,Marketplace,Completed,L. Bastidas,pos_export_2025Q2.csv
+171,SO-10112,2025-04-12,Patricia Ortega,MON-2099,3,90.70,5%,Marketplace,Completed,L. Bastidas,pos_export_2025Q2.csv
+172,SO-10113,2025-05-23 ,Quentin Acosta,MON-2002,1,,,instore,Cancelled,R. Perdomo,pos_export_2025Q2.csv
+173,SO-10114,2024-05-19,  Ignacio Escobar   ,LAP-1003,4,928.89,10%,Online,Completed,R. Perdomo,pos_export_2024Q2.csv
+174,SO-10114,2024-05-19,Ignacio Escobar,AUD-3001,1,91.21,,Online,Completed,R. Perdomo,pos_export_2024Q2.csv
+175,so-10114,2024-05-19,Ignacio Escobar,ACC-4001,1,96.54,,Web,Completed,R. Perdomo,pos_export_2024Q2.csv
+176,SO-10115,2024-05-14,Marcos Duarte,ACC-4005,4,$14.72,10%,Partner,Completed,M. Rangel,pos_export_2024Q2.csv
+177,SO-10115,2024-05-14,Marcos Duarte,MON-2001,2,176.53,,Partner,Completed,M. Rangel,pos_export_2024Q2.csv
+178,so-10116,2025-01-14,Quentin Quintero,NET-5003,3,70.76,20%,Online,Completed,R. Perdomo,pos_export_2025Q1.csv
+179,SO-10116,2025-01-14,Quentin Quintero,MON-2003,4,$523.27,15%,Online,Completed,R. Perdomo,pos_export_2025Q1.csv
+180,SO-10117,2024-04-06,  Julia Castillo   , aud-3099 ,2,90.36,15%,PARTNER,Completed,L. Bastidas,pos_export_2024Q2.csv
+181,SO-10118,2024-07-27 ,Patricia Zambrano,LAP-1003,6,974.35,,Retail,Completed,S. Guerra,pos_export_2024Q3.csv
+182,SO-10119,2025-02-01,Carlos Lozano,MON-2002,1,297.97,,Online,Completed,J. Contreras,pos_export_2025Q1.csv
+183,SO-10119,2025-02-01 ,Carlos Lozano,LAP-1003,4,931.58,5%,Online,Completed,J. Contreras,pos_export_2025Q1.csv
+184,SO-10120,2024-11-20,Valeria Quintero,ACC-4004,1,45.81,10%,Online,Completed,S. Guerra,pos_export_2024Q4.csv
+185,SO-10120,2024-11-20,Valeria Quintero,MON-2004,1,695.03,5%,Online,Completed,S. Guerra,pos_export_2024Q4.csv
+186,SO-10121,2024-11-15,Fabiola Fuentes,NET-5003,2,$70.36,5%,Marketplace,Completed,R. Perdomo,pos_export_2024Q4.csv
+187,SO-10121,2024-11-15,Fabiola Fuentes,AUD-3001,1,89.51,20%,Marketplace,Completed,R. Perdomo,pos_export_2024Q4.csv
+188,SO-10122,2025-04-14,Daniela Medina,MON-2004,2,680.15,5%,In-Store,Completed,S. Guerra,pos_export_2025Q2.csv
+189,SO-10123,2025-01-15,Patricia Navarro,ACC-4002,1,49.75,15%,Marketplace,Completed,S. Guerra,pos_export_2025Q1.csv
+190,SO-10123,2025-01-15,Patricia Navarro,MON-2003,1,$534.65,5%,MARKETPLACE,Completed,S. Guerra,pos_export_2025Q1.csv
+191,SO-10124,2025-05-19,Kevin Benitez,AUD-3002,3 ,195.09,15%,online, Completed ,S. Guerra,pos_export_2025Q2.csv
+192,SO-10125,2024-11-01,Ignacio Escobar, lap-1005 ,1 ,484.53,,Online,Completed,M. Rangel,pos_export_2024Q4.csv
+193,SO-10126,2024-08-20,Kevin Benitez,NET-5001,1,181.90,20%,Marketplace,Completed,J. Contreras,pos_export_2024Q3.csv
+194,SO-10127,2025-01-23,Patricia Fuentes,ACC-4006,1,70.95,,Marketplace,Completed,S. Guerra,pos_export_2025Q1.csv
+195,SO-10128,2024-11-26,Quentin Quintero,ACC-4005,1,15.07,15%,Online,Completed,A. Molina,pos_export_2024Q4.csv
+196,SO-10129,2024-08-01,Quentin Acosta,ACC-4004,8 ,$44.60,5%,Online,Completed,S. Guerra,pos_export_2024Q3.csv
+197,so-10130,2024-05-13,Valeria Quintero,MON-2003,1,538.69,5%,online,Completed,R. Perdomo,pos_export_2024Q2.csv
+198,SO-10130,2024-05-13,Valeria Quintero,ACC-4006,1,69.39,,Online,Completed,R. Perdomo,pos_export_2024Q2.csv
+199,SO-10131,2024-06-02,Natalia Ibarra,NET-5002,2,97.20,,In-Store,Completed,M. Rangel,pos_export_2024Q2.csv
+200,SO-10132,2024-08-10 ,Yolanda Jimenez,MON-2002,1,301.78,,Online, Cancelled ,L. Bastidas,pos_export_2024Q3.csv
+201,SO-10133,2024-10-16,Daniela Jimenez,ACC-4005,2,15.21,5%,Online,Cancelled,L. Bastidas,pos_export_2024Q4.csv
+202,SO-10133,2024-10-16,Daniela Jimenez,LAP-1004,2,1939.54,,online,Cancelled,L. Bastidas,pos_export_2024Q4.csv
+203,SO-10134,2025-05-22,Quentin Quintero,LAP-1004,1,1961.98,,Partner,Completed,M. Rangel,pos_export_2025Q2.csv
+204,SO-10135,2024-05-04 ,Natalia Ibarra, lap-1001 ,5,1312.42,5%,Online,Completed,S. Guerra,pos_export_2024Q2.csv
+205,SO-10136,2024-04-14,Patricia Zambrano,ACC-4004,1,$46.04,,Online,RETURNED,M. Rangel,pos_export_2024Q2.csv
+206,so-10137,2025-06-05,ximena lozano,LAP-1004,3,2052.64,10%,Marketplace,Completed,A. Molina,pos_export_2025Q2.csv
+207,SO-10138,2024-06-21,Daniela Ybarra,NET-5002,2,99.12,25%,In-Store,Completed,M. Rangel,pos_export_2024Q2.csv
+208,SO-10138,2024-06-21,Daniela Ybarra,ACC-4002,6,48.70,70%,In-Store,Completed,M. Rangel,pos_export_2024Q2.csv
+209,SO-10139,2024-12-23,Quentin Acosta,NET-5001,2,176.92,,Online,Completed,A. Molina,pos_export_2024Q4.csv
+210,SO-10139,2024-12-23,Quentin Acosta,AUD-3002,1,201.87,15%,Online,COMPLETED,A. Molina,pos_export_2024Q4.csv
+211,SO-10140,2024-08-31,Gabriel Trujillo,MON-2001,3,182.51,5%,Online,Completed,R. Perdomo,pos_export_2024Q3.csv
+212,SO-10140,2024-08-31,Gabriel Trujillo,NET-5002,2,101.85,5%,Online, Completed ,R. Perdomo,pos_export_2024Q3.csv
+213,SO-10140,2024-08-31,Gabriel Trujillo,ACC-4005,1,15.12,5%, online,Completed,R. Perdomo,pos_export_2024Q3.csv
+214,SO-10141,2024-05-24,Valeria Quintero,AUD-3003,2,126.02,10%,In-Store,completed,L. Bastidas,pos_export_2024Q2.csv
+215,SO-10142,2024-12-03,William Fuentes,AUD-3003,1,129.50,10%,Partner,Completed,A. Molina,pos_export_2024Q4.csv
+216,SO-10143,2024-06-14,Ignacio Escobar,MON-2003,1,515.98,5%,PARTNER,Completed,L. Bastidas,pos_export_2024Q2.csv
+217,SO-10143,2024-06-14,Ignacio Escobar,MON-2002,4,300.14,10%,Partner, Completed ,L. Bastidas,pos_export_2024Q2.csv
+218,SO-10144,2024-10-23,Daniela Ybarra,NET-5005,1,35.54,,Online,Completed,J. Contreras,pos_export_2024Q4.csv
+219,SO-10145,2024-01-15,Patricia Fuentes,NET-5004,2,$80.35,,Online,Completed,M. Rangel,pos_export_2024Q1.csv
+220,SO-10146,2024-06-21,Daniela Jimenez,ACC-4001,3,100.61,,Retail,Completed,S. Guerra,pos_export_2024Q2.csv
+221,SO-10146,2024-06-21,Daniela Jimenez,NET-5004,1,79.73,,In-Store,Completed,S. Guerra,pos_export_2024Q2.csv
+222,SO-10146,2024-06-21 ,DANIELA JIMENEZ,NET-5003,2 ,67.87,10%,In-Store,Completed,S. Guerra,pos_export_2024Q2.csv
+223,SO-10147,2025-02-06,Fabiola Kaufman,LAP-1005,3,500.89,5%,Online,Completed,L. Bastidas,pos_export_2025Q1.csv
+224,SO-10147,2025-02-06,Fabiola Kaufman,MON-2001,1,175.84,10%,Web,Completed,L. Bastidas,pos_export_2025Q1.csv
+225,SO-10148,2024-10-23,Zacarias Urbina,AUD-3001,1,88.05,,Marketplace,Completed,S. Guerra,pos_export_2024Q4.csv
+226,SO-10149,2024-10-08,Camila Ybarra,AUD-3003,2,127.85,,Marketplace,Completed,R. Perdomo,pos_export_2024Q4.csv
+227,SO-10149,2024-10-08,Camila Ybarra,LAP-1001,1,1271.40,,market place,Completed,R. Perdomo,pos_export_2024Q4.csv
+228,SO-10149,2024-10-08,Camila Ybarra,NET-5004,2,$78.46,5%,Marketplace,Completed,R. Perdomo,pos_export_2024Q4.csv
+229,SO-10150,2025-01-24,Quentin Quintero,MON-2003,2,518.06,25%,Online,Completed,J. Contreras,pos_export_2025Q1.csv
+230,SO-10151,2024-03-22,Carlos Bermudez,ACC-4005,2,$15.19,,Web,Completed,A. Molina,pos_export_2024Q1.csv
+231,SO-10151,2024-03-22,Carlos Bermudez,AUD-3001,2,86.91,25%,Web,Completed,A. Molina,pos_export_2024Q1.csv
+232,SO-10152,2024-07-12 ,Valeria Quintero,AUD-3003,1,126.92,10%,Marketplace,COMPLETED,M. Rangel,pos_export_2024Q3.csv
+233,SO-10153,2025-03-28,Oscar Trujillo,LAP-1005,1,487.97,5%,In-Store,completed,J. Contreras,pos_export_2025Q1.csv
+234,SO-10154,2025-06-12,Patricia Zambrano,LAP-1001,1,1282.02,5%,Online,Completed,S. Guerra,pos_export_2025Q2.csv
+235,SO-10155,2024-06-19,William Fuentes, mon-2001 ,1,182.64,15%,Online,Completed,M. Rangel,pos_export_2024Q2.csv
+236,SO-10156,2024-08-27,Ignacio Trujillo,NET-5003,2,67.87,,In-Store,Completed,J. Contreras,pos_export_2024Q3.csv
+237,SO-10157,2024-05-12,Fabiola Kaufman,ACC-4003,1,118.66,,Partner,Completed,A. Molina,pos_export_2024Q2.csv
+238,SO-10158,2024-07-10 ,Ulises Lozano, lap-1002 ,6,1819.69,,In-Store,Completed,J. Contreras,pos_export_2024Q3.csv
+239,SO-10159,2025-04-09,Ulises Lozano, acc-4006 ,1,68.54,,PARTNER,Completed,A. Molina,pos_export_2025Q2.csv
+240,SO-10160,2025-04-07,Quentin Quintero,AUD-3004,2,145.18,,Online,Completed,S. Guerra,pos_export_2025Q2.csv
+241,SO-10160,31/02/2024,Quentin Quintero,MON-2001,3,174.29,,Online,Completed,S. Guerra,pos_export_2025Q2.csv
+242,SO-10161,2024-07-10,Ignacio Escobar,MON-2004,1,702.33,5%,Online,Completed,J. Contreras,pos_export_2024Q3.csv
+243,SO-10161,2024-07-10,IGNACIO ESCOBAR,ACC-4002,5,49.15,,Online,Completed,J. Contreras,pos_export_2024Q3.csv
+244,SO-10162,2025-03-25,Valeria Delgado,ACC-4004,8,44.19,15%,Partner,Completed,S. Guerra,pos_export_2025Q1.csv
+245,SO-10162,2025-03-25,Valeria Delgado,AUD-3001,8,89.57,,Partner,Completed,S. Guerra,pos_export_2025Q1.csv
+246,SO-10163,2024-07-17,Carlos Trujillo,LAP-1003,1,949.16,,Web,Completed,S. Guerra,pos_export_2024Q3.csv
+247,SO-10163,2024-07-17,carlos trujillo,ACC-4005,1,14.87,10%,Online,Completed,S. Guerra,pos_export_2024Q3.csv
+248,SO-10164,2025-06-26,Carlos Trujillo, aud-3004 ,1,151.01,5%,Online,Completed,L. Bastidas,pos_export_2025Q2.csv
+249,SO-10165,2024-05-28,Gabriel Trujillo,LAP-1002,1,1835.20,10%,Partner,CANCELLED,R. Perdomo,pos_export_2024Q2.csv
+250,SO-10166,2025-05-18,Carlos Trujillo,AUD-3001,1,91.46,,Online,Cancelled,S. Guerra,pos_export_2025Q2.csv
+251,SO-10167,2025-04-20,Patricia Navarro,NET-5005,1,35.93,15%,Partner,Completed,J. Contreras,pos_export_2025Q2.csv
+252,SO-10168,2025-06-05,Eduardo Esquivel,ACC-4003,1,$117.28,25%,Partner,Completed,R. Perdomo,pos_export_2025Q2.csv
+253,SO-10169,2024-06-16,Ulises Lozano,ACC-4004,2,44.04,,Online,Completed,S. Guerra,pos_export_2024Q2.csv
+254,so-10170,2024-11-18,Natalia Ibarra,ACC-4003,1,119.48,5%,marketplace,Returned,L. Bastidas,pos_export_2024Q4.csv
+255,SO-10171,2025-06-08,Lorena Duarte,MON-2004,2,687.69,48%,Online, Completed ,A. Molina,pos_export_2025Q2.csv
+256,SO-10172,2025-06-15,Carlos Duarte,NET-5001,2,177.69,,Online,Completed,M. Rangel,pos_export_2025Q2.csv
+257,SO-10172,2025-06-15,Carlos Duarte,NET-5002,2,99.14,,Online, Completed ,M. Rangel,pos_export_2025Q2.csv
+258,SO-10173,2024-07-29,Ulises Lozano, aud-3003 ,1 ,130.29,15%,Partner,Completed,L. Bastidas,pos_export_2024Q3.csv
+259,SO-10174,2024-07-25,Eduardo Esquivel,LAP-1005,4,511.42,,Online,Completed,S. Guerra,pos_export_2024Q3.csv
+260,SO-10175,2024-07-27,William Fuentes,AUD-3003,3,130.62,20%,PARTNER,Completed,L. Bastidas,pos_export_2024Q3.csv
+261,SO-10175,2024-07-27,William Fuentes,ACC-4006,3 ,69.32,5%,Partner,Completed,L. Bastidas,pos_export_2024Q3.csv
+262,SO-10176,2025-03-07,Beatriz Castillo,LAP-1004,3,2054.66,,In-Store,Completed,M. Rangel,pos_export_2025Q1.csv
+263,SO-10176,2025-03-07,Beatriz Castillo,NET-5005,1,$35.38,20%,In-Store,completed,M. Rangel,pos_export_2025Q1.csv
+264,SO-10177,2025-04-21,Zacarias Urbina,ACC-4001,3 ,99.81,20%,In-Store,Completed,A. Molina,pos_export_2025Q2.csv
+265,SO-10178,2024-09-12,Eduardo Esquivel,ACC-4002,2,48.53,,IN-STORE,Completed,J. Contreras,pos_export_2024Q3.csv
+266,SO-10179,2024-11-08,Fabiola Fuentes,LAP-1005,2,486.75,5%,Online,Returned,S. Guerra,pos_export_2024Q4.csv
+267,SO-10179,2024-11-08,Fabiola Fuentes,MON-2002,6,297.84,,Online,Returned,S. Guerra,pos_export_2024Q4.csv
+268,SO-10180,2025-04-13,Carlos Alvarez,LAP-1002,1,1778.49,,In-Store,Completed,A. Molina,pos_export_2025Q2.csv
+269,SO-10181,2025-03-31,Ignacio Vargas,LAP-1002,1,"$1,808.43",5%,Online,Completed,A. Molina,pos_export_2025Q1.csv
+270,SO-10181,2025-03-31,Ignacio Vargas,LAP-1003,2,922.28,,Online,Completed,A. Molina,pos_export_2025Q1.csv
+271,SO-10181,2025-03-31,Ignacio Vargas,NET-5002,2 ,$100.79,,Online,Completed,A. Molina,pos_export_2025Q1.csv
+272,SO-10182,2024-10-21,Helena Medina,LAP-1001,1,1336.14,,In-Store,Completed,R. Perdomo,pos_export_2024Q4.csv
+273,SO-10183,2025-02-27,Carlos Trujillo,ACC-4002,2,49.63,,Partner,Completed,S. Guerra,pos_export_2025Q1.csv
+274,SO-10184,2024-03-06,Andrea Benitez,AUD-3001,1 ,$87.37,15%,Partner,Completed,M. Rangel,pos_export_2024Q1.csv
+275,SO-10185,2024-08-18,  Helena Medina   ,LAP-1002,1,"$1,754.41",10%,Online,Completed,L. Bastidas,pos_export_2024Q3.csv
+276,SO-10185,2024-08-18,  Helena Medina   ,NET-5003,1,$68.96,,Online,Completed,L. Bastidas,pos_export_2024Q3.csv
+277,so-10185,2024-08-18,Helena Medina,NET-5002,1 ,98.49,,Online,Completed,L. Bastidas,pos_export_2024Q3.csv
+278,SO-10186,2024-07-13,Zacarias Urbina,LAP-1005,1,505.04,5%,In-Store, Completed ,L. Bastidas,pos_export_2024Q3.csv
+279,SO-10186,2024-07-13,Zacarias Urbina,ACC-4001,4,$96.39,,In-Store,Completed,L. Bastidas,pos_export_2024Q3.csv
+280,SO-10187,2024-06-15,Oscar Castillo,ACC-4004,3,43.87,,IN-STORE, Completed ,A. Molina,pos_export_2024Q2.csv
+281,SO-10187,2024-06-15,Oscar Castillo,LAP-1004,6,1939.79,,In-Store,Completed,A. Molina,pos_export_2024Q2.csv
+282,SO-10188,2024-08-10,Marcos Duarte,NET-5004,6,$77.29,15%,Partner,Completed,L. Bastidas,pos_export_2024Q3.csv
+283,SO-10189,2024-03-19,Rebeca Alvarez,LAP-1005,1,495.64,,Online,Completed,S. Guerra,pos_export_2024Q1.csv
+284,SO-10190,2025-06-17,eduardo esquivel,ACC-4001,8,96.95,,Online,Completed,A. Molina,pos_export_2025Q2.csv
+285,SO-10191,2024-05-16,Beatriz Herrera,LAP-1001,1,"$1,294.42",,marketplace,Completed,A. Molina,pos_export_2024Q2.csv
+286,SO-10191,2024-05-16,Beatriz Herrera,LAP-1002,1,1805.25,10%,Marketplace,Completed,A. Molina,pos_export_2024Q2.csv
+287,SO-10192,2024-05-11,Ignacio Vargas,NET-5003,1 ,68.33,10%,Online,Completed,A. Molina,pos_export_2024Q2.csv
+288,SO-10193,2024-01-28 ,Beatriz Herrera,MON-2004,2,682.76,,Partner,Completed,S. Guerra,pos_export_2024Q1.csv
+289,SO-10194,2025-03-05,Patricia Fuentes,MON-2003,4,541.40,15%,Online,Completed,M. Rangel,pos_export_2025Q1.csv
+290,SO-10195,2024-01-16,Carlos Benitez,ACC-4001,5 ,96.18,,Online,Completed,S. Guerra,pos_export_2024Q1.csv
+291,SO-10196,2025-04-01,ZACARIAS URBINA,AUD-3002,3,195.60,10%, Partner ,Completed,A. Molina,pos_export_2025Q2.csv
+292,SO-10196,2025-04-01,Zacarias Urbina, acc-4004 ,1 ,46.11,15%,Partner,Completed,A. Molina,pos_export_2025Q2.csv
+293,SO-10196,2025-04-01 ,Zacarias Urbina,NET-5002,1,100.41,,Partner,Completed,A. Molina,pos_export_2025Q2.csv
+294,so-10197,2024-12-11,Julia Castillo,NET-5003,4,68.88,15%,Marketplace,Completed,J. Contreras,pos_export_2024Q4.csv
+295,SO-10198,2025-04-20,Patricia Navarro,MON-2004,2,689.98,10%,Online,Cancelled,M. Rangel,pos_export_2025Q2.csv
+296,SO-10199,2025-04-04,Yolanda Zambrano,NET-5005,1,34.85,10%,Partner,Completed,L. Bastidas,pos_export_2025Q2.csv
+297,SO-10200,2024-11-10,Oscar Trujillo,ACC-4004,2,46.28,15%,in store,completed,L. Bastidas,pos_export_2024Q4.csv
+298,SO-10200,2024-11-10,Oscar Trujillo,LAP-1003,1 ,976.39,,In-Store,Completed,L. Bastidas,pos_export_2024Q4.csv
+299,SO-10201,2025-05-31,Ignacio Escobar,NET-5004,3,78.08,20%,Online,Completed,S. Guerra,pos_export_2025Q2.csv
+300,SO-10202,2025-02-08,Andrea Navarro,NET-5004,4,,,In-Store,Completed,J. Contreras,pos_export_2025Q1.csv
+301,SO-10203,2024-11-17,Fabiola Kaufman,NET-5003,2,$70.26,,Online,Completed,R. Perdomo,pos_export_2024Q4.csv
+302,SO-10204,2024-07-02,Yolanda Zambrano,LAP-1003,1,$962.58,15%,In-Store,Completed,J. Contreras,pos_export_2024Q3.csv
+303,SO-10204,2024-07-02,Yolanda Zambrano,NET-5004,1,77.52,,In-Store,Completed,J. Contreras,pos_export_2024Q3.csv
+304,SO-10204,2024-07-02 ,Yolanda Zambrano,AUD-3002,1,199.56,15%,In-Store,completed,J. Contreras,pos_export_2024Q3.csv
+305,SO-10205,2024-02-02,Fabiola Fuentes,LAP-1003,3,968.95,5%,Online,Completed,J. Contreras,pos_export_2024Q1.csv
+306,SO-10206,2024-09-03,Patricia Fuentes,NET-5002,1,100.48,15%,In-Store,Completed,J. Contreras,pos_export_2024Q3.csv
+307,so-10207,2024-09-04,Daniela Ybarra,AUD-3001,2 ,89.92,20%,Online,Completed,S. Guerra,pos_export_2024Q3.csv
+308,SO-10207,2024-09-04,Daniela Ybarra,AUD-3004,2,151.52,,Online,Completed,S. Guerra,pos_export_2024Q3.csv
+309,SO-10207,2024-09-04,Daniela Ybarra,MON-2003,4,527.43,,Online,Completed,S. Guerra,pos_export_2024Q3.csv
+310,SO-10208,2025-06-27,Carlos Alvarez,NET-5003,2,$69.12,5%,Marketplace,Completed,A. Molina,pos_export_2025Q2.csv
+311,SO-10208,2025-06-27,Carlos Alvarez,MON-2003,1,$538.31,,Marketplace,Completed,A. Molina,pos_export_2025Q2.csv
+312,SO-10209,2024-05-27,Valeria Quintero,ACC-4002,2,47.94,5%,Online,Completed,R. Perdomo,pos_export_2024Q2.csv
+313,SO-10210,2024-11-04,Lorena Castillo,AUD-3003,1,127.47,15%,Partner,Completed,A. Molina,pos_export_2024Q4.csv
+314,SO-10211,2025-03-31,Julia Cordero,ACC-4005,2,14.82,,PARTNER,Completed,M. Rangel,pos_export_2025Q1.csv
+315,SO-10212,2024-12-30,  Beatriz Castillo   ,LAP-1004,3,"$2,015.93",,Online,Completed,J. Contreras,pos_export_2024Q4.csv
+316,SO-10213,2024-09-10,Daniela Medina,MON-2003,1,527.16,20%,Online,Completed,S. Guerra,pos_export_2024Q3.csv
+317,SO-10214,2025-05-17,Gabriel Trujillo,AUD-3004,5,151.22,20%,Online,Completed,A. Molina,pos_export_2025Q2.csv
+318,SO-10215,2024-09-28,Rebeca Esquivel,NET-5002,2,99.70,10%,Online,Completed,M. Rangel,pos_export_2024Q3.csv
+319,SO-10216,2024-09-01,Fabiola Fuentes,ACC-4001,2,100.56,65%,Online,Completed,J. Contreras,pos_export_2024Q3.csv
+320,SO-10216,2024-09-01,Fabiola Fuentes,ACC-4006,1,70.27,,Online,Completed,J. Contreras,pos_export_2024Q3.csv
+321,SO-10217,2025-06-15,  Rebeca Alvarez   ,ACC-4006,3,67.68,15%,In-Store,Completed,L. Bastidas,pos_export_2025Q2.csv
+322,SO-10217,2025-06-15,Rebeca Alvarez,MON-2001,8,183.91,10%,In-Store,Completed,L. Bastidas,pos_export_2025Q2.csv
+323,so-10217,2025-06-15,Rebeca Alvarez,LAP-1002,1,"$1,794.52",25%,In-Store,Completed,L. Bastidas,pos_export_2025Q2.csv
+324,SO-10218,2024-10-04 ,Rebeca Alvarez,LAP-1002,2,1765.14,,Online,Completed,M. Rangel,pos_export_2024Q4.csv
+325,SO-10219,2024-06-27 ,Rebeca Esquivel,MON-2002,2,293.55,5%,Online,Completed,A. Molina,pos_export_2024Q2.csv
+326,SO-10219,2024-06-27,Rebeca Esquivel,NET-5005,2,35.81,10%,Online,Completed,A. Molina,pos_export_2024Q2.csv
+327,SO-10220,2025-05-08,Julia Lozano,AUD-3004,1,146.91,,Online,Completed,M. Rangel,pos_export_2025Q2.csv
+328,SO-10221,2024-05-17,Beatriz Herrera,AUD-3004,2,150.19,10%,Online,Completed,R. Perdomo,pos_export_2024Q2.csv
+329,SO-10222,2025-05-10,Fabiola Fuentes,ACC-4004,2,44.26,,Retail,Completed,S. Guerra,pos_export_2025Q2.csv
+330,SO-10222,2025-05-10,Fabiola Fuentes,LAP-1004,2,2000.90,25%,In-Store,Completed,S. Guerra,pos_export_2025Q2.csv
+331,SO-10222,2025-05-10,fabiola fuentes,ZZZ-0001,1,1779.62,15%,In-Store, Completed ,S. Guerra,pos_export_2025Q2.csv
+332,SO-10223,2025-06-26,Valeria Urbina,AUD-3003,8,130.39,5%,Online,Completed,M. Rangel,pos_export_2025Q2.csv
+333,SO-10224,2025-06-22,Valeria Urbina,ACC-4003,2,116.28,20%,Web, Completed ,A. Molina,pos_export_2025Q2.csv
+334,so-10224,2025-06-22,Valeria Urbina,AUD-3002,2 ,193.47,,Online,Completed,A. Molina,pos_export_2025Q2.csv
+335,SO-10225,2024-06-16,Diego Bermudez,NET-5002,2,$96.89,,Partner,Completed,A. Molina,pos_export_2024Q2.csv
+336,SO-10226,2024-06-21,Julia Castillo,LAP-1004,2,1962.14,10%,Online,Completed,S. Guerra,pos_export_2024Q2.csv
+337,SO-10226,2024-06-21,Julia Castillo,LAP-1005,2 ,490.99,,Online,Completed,S. Guerra,pos_export_2024Q2.csv
+338,SO-10227,2025-03-11,Patricia Fuentes,MON-2001,1 ,175.57,15%,In-Store,Completed,M. Rangel,pos_export_2025Q1.csv
+339,SO-10227,2025-03-11,Patricia Fuentes,MON-2002,1,294.16,10%,In-Store,Completed,M. Rangel,pos_export_2025Q1.csv
+340,SO-10228,2024-07-19,Zacarias Urbina,LAP-1004,1,1967.30,, online,Completed,R. Perdomo,pos_export_2024Q3.csv
+341,so-10229,2024-05-05,Tatiana Herrera,MON-2004,3,714.36,25%,Partner,Completed,M. Rangel,pos_export_2024Q2.csv
+342,SO-10230,2025-05-23,Fabiola Fuentes,ACC-4002,3,49.27,,In-Store,Completed,A. Molina,pos_export_2025Q2.csv
+343,so-10231,2025-04-25,ZACARIAS URBINA,ACC-4006,2,71.02,,Marketplace,completed,A. Molina,pos_export_2025Q2.csv
+344,SO-10231,2025-04-25,Zacarias Urbina,MON-2004,1 ,686.89,25%,Marketplace,Completed,A. Molina,pos_export_2025Q2.csv
+345,SO-10232,2024-07-15,Valeria Quintero,NET-5004,1,77.19,5%,instore,Completed,L. Bastidas,pos_export_2024Q3.csv
+346,SO-10232,2024-07-15,Valeria Quintero,AUD-3004,1,$150.52,,In-Store,COMPLETED,L. Bastidas,pos_export_2024Q3.csv
+347,SO-10233,2024-11-04,Andrea Navarro,AUD-3003,5,126.23,5%,Online,Completed,J. Contreras,pos_export_2024Q4.csv
+348,SO-10233,2024-11-04,Andrea Navarro,NET-5002,3,98.48,5%,Online,Completed,J. Contreras,pos_export_2024Q4.csv
+349,SO-10234,2024-10-08,Carlos Trujillo,NET-5005,4,34.24,,Web,Completed,S. Guerra,pos_export_2024Q4.csv
+350,so-10235,2025-04-10,Zacarias Urbina,MON-2001,1,180.64,,In-Store,Completed,L. Bastidas,pos_export_2025Q2.csv
+351,so-10235,2025-04-10,  Zacarias Urbina   ,LAP-1004,1,2024.85,20%,In-Store,Completed,L. Bastidas,pos_export_2025Q2.csv
+352,SO-10235,2025-04-10,Zacarias Urbina,AUD-3002,1,197.07,,In-Store,Completed,L. Bastidas,pos_export_2025Q2.csv
+353,so-10236,2025-04-12,Lorena Castillo,AUD-3002,1,195.62,,In-Store,Completed,R. Perdomo,pos_export_2025Q2.csv
+354,SO-10236,2025-04-12 ,Lorena Castillo,NET-5003,5,70.69,5%,In-Store,Completed,R. Perdomo,pos_export_2025Q2.csv
+355,SO-10237,2024-11-30 ,Oscar Trujillo,MON-2003,2,514.16,,Online,Cancelled,S. Guerra,pos_export_2024Q4.csv
+356,SO-10237,2024-11-30,Oscar Trujillo,ACC-4002,2,48.01,,Online,Cancelled,S. Guerra,pos_export_2024Q4.csv
+357,SO-10238,2025-05-07,Patricia Navarro,MON-2002,4 ,290.16,,Online,Completed,J. Contreras,pos_export_2025Q2.csv
+358,SO-10239,2024-10-24,Daniela Medina,NET-5005,1,35.75,5%,Marketplace,completed,J. Contreras,pos_export_2024Q4.csv
+359,SO-10240,2024-08-02,Daniela Ybarra,LAP-1005,1,484.74,,Online,Completed,L. Bastidas,pos_export_2024Q3.csv
+360,SO-10240,2024-08-02 ,Daniela Ybarra,LAP-1003,4,$930.87,5%,Online,Completed,L. Bastidas,pos_export_2024Q3.csv
+361,SO-10241,2024-02-03,Natalia Ibarra,ACC-4002,4,48.05,15%,In-Store,Completed,L. Bastidas,pos_export_2024Q1.csv
+362,SO-10242,2024-01-23,Rebeca Esquivel,LAP-1001,2,1261.09,,Marketplace,Completed,R. Perdomo,pos_export_2024Q1.csv
+363,SO-10243,2025-02-19 ,Quentin Quintero,NET-5002,2,101.22,10%,online,completed,S. Guerra,pos_export_2025Q1.csv
+364,SO-10243,2025-02-19,Quentin Quintero,ACC-4002,6,49.63,10%,Online,Completed,S. Guerra,pos_export_2025Q1.csv
+365,so-10244,2024-10-02,William Fuentes,NET-5004,6,78.34,10%,Online,Completed,L. Bastidas,pos_export_2024Q4.csv
+366,so-10244,2024-10-02,William Fuentes,AUD-3003,3,125.42,,Online,Completed,L. Bastidas,pos_export_2024Q4.csv
+367,SO-10245,2024-05-27,Valeria Guerrero,NET-5001,3,180.51,,Online,Completed,L. Bastidas,pos_export_2024Q2.csv
+368,SO-10246,2024-10-28,Diego Bermudez,AUD-3002,1 ,193.73,,Online,Completed,A. Molina,pos_export_2024Q4.csv
+369,SO-10247,2025-06-04,Camila Ybarra,ACC-4001,2,98.56,5%,Online,Completed,A. Molina,pos_export_2025Q2.csv
+370,SO-10248,2024-11-11,William Escobar,MON-2004,4,$715.30,,Partner, Completed ,R. Perdomo,pos_export_2024Q4.csv
+371,SO-10248,2024-11-11,William Escobar,NET-5005,5,34.94,,Partner,Completed,R. Perdomo,pos_export_2024Q4.csv
+372,SO-10248,2024-11-11,William Escobar,AUD-3004,1 ,148.29,5%,Partner,Completed,R. Perdomo,pos_export_2024Q4.csv
+373,SO-10249,2025-05-04,Carlos Bermudez,NET-5003,2,69.00,,In-Store,COMPLETED,S. Guerra,pos_export_2025Q2.csv
+374,SO-10250,2024-07-15,Rebeca Alvarez,ACC-4004,1,46.11,,In-Store,Completed,M. Rangel,pos_export_2024Q3.csv
+375,SO-10251,2025-06-10,Carlos Lozano,MON-2003,2,523.41,10%,Online,Returned,M. Rangel,pos_export_2025Q2.csv
+376,SO-10252,2024-10-05,Yolanda Jimenez,LAP-1005,1,505.08,15%,Online,Completed,R. Perdomo,pos_export_2024Q4.csv
+377,so-10252,2024-10-05,Yolanda Jimenez,AUD-3002,2,195.79,5%,Online,Completed,R. Perdomo,pos_export_2024Q4.csv
+378,SO-10252,2024-10-05,Yolanda Jimenez,NET-5004,1,79.78,15%,Online,Completed,R. Perdomo,pos_export_2024Q4.csv
+379,SO-10253,2024-10-12,Gabriel Trujillo,ACC-4002,1,48.05,25%,In-Store,Completed,A. Molina,pos_export_2024Q4.csv
+380,SO-10254,2025-01-10,William Escobar,ACC-4003,1,119.34,10%,Online,Cancelled,M. Rangel,pos_export_2025Q1.csv
+381,SO-10255,2024-06-14,OSCAR CASTILLO,LAP-1003,3 ,936.25,5%, online,Completed,M. Rangel,pos_export_2024Q2.csv
+382,SO-10256,2024-06-20,Andrea Benitez,AUD-3003,3,130.53,25%,In-Store,Completed,J. Contreras,pos_export_2024Q2.csv
+383,SO-10257,2024-05-11 ,Carlos Bermudez,NET-5004,-2,78.21,,In-Store,Completed,M. Rangel,pos_export_2024Q2.csv
+384,SO-10258,2024-06-01,Quentin Acosta,AUD-3001,1 ,86.34,25%,Online,Completed,M. Rangel,pos_export_2024Q2.csv
+385,SO-10259,2024-02-28,Marcos Duarte,MON-2001,1,177.83,5%,partner,Completed,S. Guerra,pos_export_2024Q1.csv
+386,SO-10259,2024-02-28,Marcos Duarte,AUD-3003,2,125.50,15%, Partner ,Completed,S. Guerra,pos_export_2024Q1.csv
+387,SO-10260,2025-06-16,Fabiola Fuentes,ACC-4003,2 ,116.52,,Online,Completed,J. Contreras,pos_export_2025Q2.csv
+388,SO-10261,2024-04-18,Marcos Duarte, mon-2001 ,2 ,175.03,,PARTNER,Completed,R. Perdomo,pos_export_2024Q2.csv
+389,SO-10262,2024-06-10,Valeria Urbina,NET-5003,1,68.12,,In-Store,Completed,R. Perdomo,pos_export_2024Q2.csv
+390,SO-10262,2024-06-10,  Valeria Urbina   ,ACC-4004,1,$44.06,25%,In-Store,Completed,R. Perdomo,pos_export_2024Q2.csv
+391,SO-10262,2024-06-10,Valeria Urbina,LAP-1004,5,"$2,040.21",15%,instore,Completed,R. Perdomo,pos_export_2024Q2.csv
+392,SO-10263,2025-02-13,Diego Bermudez,MON-2003,2,523.39,10%,Online,COMPLETED,A. Molina,pos_export_2025Q1.csv
+393,SO-10264,2024-06-13,Daniela Jimenez,NET-5004,1,76.71,15%,Online,Completed,L. Bastidas,pos_export_2024Q2.csv
+394,SO-10264,2024-06-13,Daniela Jimenez,LAP-1003,2,970.55,20%,Online,Completed,L. Bastidas,pos_export_2024Q2.csv
+395,SO-10264,2024-06-13,Daniela Jimenez,NET-5001,3,181.80,10%,Online,Completed,L. Bastidas,pos_export_2024Q2.csv
+396,SO-10265,2024-12-14,Julia Lozano,LAP-1004,1,2007.54,10%,Marketplace,Completed,R. Perdomo,pos_export_2024Q4.csv
+397,SO-10265,2024-12-14,JULIA LOZANO,NET-5001,2,175.02,5%,Marketplace,Completed,R. Perdomo,pos_export_2024Q4.csv
+398,SO-10266,2024-12-15,Ulises Lozano,AUD-3002,3,204.36,,Partner,Completed,L. Bastidas,pos_export_2024Q4.csv
+399,SO-10266,2024-12-15,Ulises Lozano,ACC-4002,6,50.03,5%,Partner,Completed,L. Bastidas,pos_export_2024Q4.csv
+400,so-10266,2024-12-15,Ulises Lozano, lap-1002 ,3,1775.31,5%,Partner,Completed,L. Bastidas,pos_export_2024Q4.csv
+401,SO-10267,2024-09-21 ,Fabiola Kaufman,LAP-1001,3,1282.89,15%,In-Store,Completed,S. Guerra,pos_export_2024Q3.csv
+402,SO-10267,2024-09-21,Fabiola Kaufman,LAP-1004,2,2040.65,15%,IN-STORE,Completed,S. Guerra,pos_export_2024Q3.csv
+403,SO-10268,2025-05-22,Carlos Alvarez, lap-1001 ,3,1332.72,20%,Marketplace,Completed,R. Perdomo,pos_export_2025Q2.csv
+404,SO-10268,2025-05-22,Carlos Alvarez,NET-5001,2,175.87,,Marketplace,completed,R. Perdomo,pos_export_2025Q2.csv
+405,SO-10269,2025-03-15,Carlos Duarte,AUD-3003,1,128.58,10%,In-Store,Completed,J. Contreras,pos_export_2025Q1.csv
+406,SO-10270,2025-03-02,Carlos Benitez,MON-2003,1,543.54,,Online,Completed,M. Rangel,pos_export_2025Q1.csv
+407,SO-10271,2024-04-15,Julia Lozano,AUD-3004,5,152.56,,In-Store,Completed,M. Rangel,pos_export_2024Q2.csv
+408,SO-10271,2024-04-15,Julia Lozano,ACC-4005,1,14.98,5%,In-Store,Completed,M. Rangel,pos_export_2024Q2.csv
+409,SO-10272,2024-09-09,Camila Ybarra,MON-2004,3,718.45,,In-Store,Cancelled,A. Molina,pos_export_2024Q3.csv
+410,SO-10273,2024-09-28,Quentin Acosta,LAP-1005,6,511.21,,Online,Completed,S. Guerra,pos_export_2024Q3.csv
+411,SO-10273,2024-09-28,Quentin Acosta,NET-5001,3 ,182.20,,online,Completed,S. Guerra,pos_export_2024Q3.csv
+412,SO-10274,2024-03-22,Carlos Lozano, lap-1003 ,4,926.73,,Online,COMPLETED,L. Bastidas,pos_export_2024Q1.csv
+413,SO-10275,2025-03-15,Ignacio Trujillo, net-5002 ,1,100.73,,marketplace,Completed,S. Guerra,pos_export_2025Q1.csv
+414,SO-10275,2025-03-15,Ignacio Trujillo,AUD-3003,2,132.27,20%,Marketplace,Completed,S. Guerra,pos_export_2025Q1.csv
+415,SO-10275,2025-03-15,Ignacio Trujillo,MON-2001,2,182.02,10%,Marketplace,Completed,S. Guerra,pos_export_2025Q1.csv
+416,SO-10276,2025-04-26,Ulises Lozano,MON-2003,5,$513.64,20%,Online,Completed,M. Rangel,pos_export_2025Q2.csv
+417,SO-10276,2025-04-26,Ulises Lozano,ACC-4006,1,68.36,,Online,Completed,M. Rangel,pos_export_2025Q2.csv
+418,SO-10276,2025-04-26,Ulises Lozano,ACC-4005,1,,,ONLINE,Completed,M. Rangel,pos_export_2025Q2.csv
+419,SO-10277,2025-06-12,Oscar Trujillo,ACC-4004,2,45.96,,In-Store,Completed,M. Rangel,pos_export_2025Q2.csv
+420,SO-10277,2025-06-12,Oscar Trujillo,LAP-1005,1,511.32,,In-Store,Completed,M. Rangel,pos_export_2025Q2.csv
+421,so-10278,N/A,Beatriz Herrera,LAP-1003,2,$934.71,,Online,Completed,J. Contreras,pos_export_2024Q4.csv
+422,SO-10279,2024-08-19,Camila Ybarra,ACC-4003,3,116.41,,Online,Completed,S. Guerra,pos_export_2024Q3.csv
+423,SO-10279,2024-08-19,Camila Ybarra,NET-5005,8,34.66,25%,Online,Completed,S. Guerra,pos_export_2024Q3.csv
+424,SO-10280,2025-03-31,Fabiola Fuentes,NET-5005,1,34.01,,Online,Completed,M. Rangel,pos_export_2025Q1.csv
+425,SO-10281,2024-08-13,Patricia Navarro,ACC-4005,1,15.40,25%,Online,Completed,R. Perdomo,pos_export_2024Q3.csv
+426,SO-10281,2024-08-13,Patricia Navarro,NET-5004,0,78.11,,Web,Completed,R. Perdomo,pos_export_2024Q3.csv
+427,SO-10281,2024-08-13,Patricia Navarro,ACC-4004,6,44.10,,Online,Completed,R. Perdomo,pos_export_2024Q3.csv
+428,SO-10282,2024-07-07,Diego Bermudez,LAP-1004,6,1957.19,25%,Online,Completed,J. Contreras,pos_export_2024Q3.csv
+429,SO-10282,2024-07-07,Diego Bermudez,NET-5003,1,67.31,,Online,Completed,J. Contreras,pos_export_2024Q3.csv
+430,SO-10282,2024-07-07,Diego Bermudez,NET-5002,2,,,Online,Completed,J. Contreras,pos_export_2024Q3.csv
+431,SO-10283,2025-06-01,Zacarias Urbina,ACC-4004,3,45.81,10%,Marketplace,Completed,L. Bastidas,pos_export_2025Q2.csv
+432,SO-10283,2025-06-01,Zacarias Urbina,ACC-4003,1,117.87,,marketplace,Completed,L. Bastidas,pos_export_2025Q2.csv
+433,SO-10284,2025-04-27,Yolanda Jimenez,NET-5004,3,77.11,,Online,Completed,M. Rangel,pos_export_2025Q2.csv
+434,SO-10284,2025-04-27,Yolanda Jimenez,NET-5005,2,34.48,5%,Online,completed,M. Rangel,pos_export_2025Q2.csv
+435,SO-10285,2024-05-18,Valeria Urbina,NET-5002,1,98.50,,Online,Completed,J. Contreras,pos_export_2024Q2.csv
+436,so-10286,2024-07-01,Julia Cordero, net-5003 ,1,$67.15,,marketplace,Completed,M. Rangel,pos_export_2024Q3.csv
+437,SO-10287,2024-02-28,Camila Ybarra,MON-2003,5,537.32,10%,Online,Completed,J. Contreras,pos_export_2024Q1.csv
+438,SO-10287,2024-02-28,camila ybarra,MON-2004,2,690.13,,Online,Completed,J. Contreras,pos_export_2024Q1.csv
+439,SO-10288,2024-11-04,Ulises Lozano,LAP-1005,6,496.55,,Online,Completed,A. Molina,pos_export_2024Q4.csv
+440,SO-10288,2024-11-04,Ulises Lozano,LAP-1004,4,"$1,995.98",20%,Online,Completed,A. Molina,pos_export_2024Q4.csv
+441,SO-10288,2024-11-04,Ulises Lozano,AUD-3004,1,150.55,,Online,Completed,A. Molina,pos_export_2024Q4.csv
+442,SO-10289,2025-05-02,lorena castillo,NET-5001,2 ,179.45,,Web,Completed,A. Molina,pos_export_2025Q2.csv
+443,so-10290,2024-05-02,William Fuentes,AUD-3003,2,132.34,,Online,Completed,A. Molina,pos_export_2024Q2.csv
+444,SO-10290,2024-05-02,william fuentes,LAP-1001,1,1326.65,25%,Online,Completed,A. Molina,pos_export_2024Q2.csv
+445,SO-10290,2024-05-02,William Fuentes,ACC-4004,2,46.03,,online,Completed,A. Molina,pos_export_2024Q2.csv
+446,SO-10291,2025-03-28,Valeria Delgado,NET-5003,2,68.32,5%,In-Store,Completed,M. Rangel,pos_export_2025Q1.csv
+447,SO-10291,2025-03-28,Valeria Delgado,MON-2001,1,175.58,,In-Store,Completed,M. Rangel,pos_export_2025Q1.csv
+448,SO-10292,2025-04-15,Rebeca Alvarez,MON-2001,4,$177.26,10%,Marketplace,Completed,R. Perdomo,pos_export_2025Q2.csv
+449,SO-10292,2025-04-15,Rebeca Alvarez,ACC-4005,3,$14.78,,Marketplace,Completed,R. Perdomo,pos_export_2025Q2.csv
+450,SO-10292,2025-04-15,Rebeca Alvarez,MON-2002,1,299.29,,Marketplace,completed,R. Perdomo,pos_export_2025Q2.csv
+451,SO-10293,2024-09-05,Daniela Medina,ACC-4002,1,50.35,15%,Online,Completed,R. Perdomo,pos_export_2024Q3.csv
+452,SO-10293,2024-09-05,Daniela Medina,NET-5004,1,77.85,,Online,COMPLETED,R. Perdomo,pos_export_2024Q3.csv
+453,SO-10293,2024-09-05,Daniela Medina,LAP-1001,1,"$1,333.95",5%,Online,Completed,R. Perdomo,pos_export_2024Q3.csv
+454,so-10294,2025-03-28,Carlos Benitez,LAP-1003,1,976.96,10%,Online,Completed,S. Guerra,pos_export_2025Q1.csv
+455,SO-10295,2025-03-20,Helena Medina,LAP-1001,1,1294.64,,Online,Completed,M. Rangel,pos_export_2025Q1.csv
+456,SO-10295,2025-03-20,Helena Medina,ACC-4003,3,120.37,10%,Online,Completed,M. Rangel,pos_export_2025Q1.csv
+457,SO-10296,2025-04-25,Carlos Bermudez,ACC-4005,1,14.97,15%,Partner,Returned,A. Molina,pos_export_2025Q2.csv
+458,SO-10297,2024-01-02 ,Carlos Bermudez,MON-2001,1,174.08,5%,In-Store,COMPLETED,S. Guerra,pos_export_2024Q1.csv
+459,SO-10298,2024-09-17,Andrea Benitez,MON-2003,3,536.99,10%,online,Completed,M. Rangel,pos_export_2024Q3.csv
+460,SO-10298,2024-09-17,Andrea Benitez,AUD-3002,1,200.63,,Online,Completed,M. Rangel,pos_export_2024Q3.csv
+461,SO-10299,2024-09-18,Camila Trujillo,ACC-4004,1,43.84,,PARTNER,Completed,R. Perdomo,pos_export_2024Q3.csv
+462,SO-10300,2024-02-15,Patricia Zambrano,LAP-1004,1,1955.57,5%,in store,Completed,S. Guerra,pos_export_2024Q1.csv
+463,SO-10300,2024-02-15,Patricia Zambrano,AUD-3004,2,149.96,5%,In-Store,Completed,S. Guerra,pos_export_2024Q1.csv
+464,SO-10301,2024-02-17,Marcos Duarte,NET-5004,3,77.80,15%,MARKETPLACE,Cancelled,M. Rangel,pos_export_2024Q1.csv
+465,SO-10301,2024-02-17,Marcos Duarte,LAP-1003,4,924.80,5%,Marketplace,Cancelled,M. Rangel,pos_export_2024Q1.csv
+466,so-10301,2024-02-17,Marcos Duarte,AUD-3003,2,130.64,10%,Marketplace,Cancelled,M. Rangel,pos_export_2024Q1.csv
+467,so-10302,2024-04-20,Camila Ybarra,NET-5005,3,35.88,10%,In-Store,Completed,R. Perdomo,pos_export_2024Q2.csv
+468,SO-10302,2024-04-20 ,Camila Ybarra,NET-5003,1,70.13,,In-Store,Completed,R. Perdomo,pos_export_2024Q2.csv
+469,SO-10302,2024-04-20,Camila Ybarra,AUD-3003,1,128.54,,In-Store,Completed,R. Perdomo,pos_export_2024Q2.csv
+470,SO-10303,2025-02-18,  Fabiola Fuentes   ,LAP-1003,3,925.40,10%,In-Store,Completed,L. Bastidas,pos_export_2025Q1.csv
+471,so-10304,2025-02-03,Ximena Lozano,MON-2004,1,698.98,,Online,Completed,J. Contreras,pos_export_2025Q1.csv
+472,SO-10304,2025-02-03,Ximena Lozano,ACC-4005,2,15.23,15%,Online,Completed,J. Contreras,pos_export_2025Q1.csv
+473,so-10305,2025-03-01,  Daniela Jimenez   ,NET-5005,1,35.47,5%,instore,Completed,R. Perdomo,pos_export_2025Q1.csv
+474,SO-10306,2024-12-12,Carlos Trujillo,MON-2002,1,301.12,5%,Partner,Completed,L. Bastidas,pos_export_2024Q4.csv
+475,SO-10306,2024-12-12,CARLOS TRUJILLO,AUD-3001,2,90.51,,Partner,Completed,L. Bastidas,pos_export_2024Q4.csv
+476,SO-10306,2024-12-12,  Carlos Trujillo   ,NET-5002,2,100.19,20%,Partner,Completed,L. Bastidas,pos_export_2024Q4.csv
+477,so-10307,2024-09-29 ,Helena Medina,ACC-4003,2 ,121.70,,Partner,Completed,M. Rangel,pos_export_2024Q3.csv
+478,SO-10308,2025-06-23,Fabiola Fuentes,NET-5003,6,70.94,15%,Marketplace,Completed,R. Perdomo,pos_export_2025Q2.csv
+479,SO-10308,2025-06-23,Fabiola Fuentes,LAP-1002,8,1802.72,25%,market place,Completed,R. Perdomo,pos_export_2025Q2.csv
+480,SO-10309,2024-12-18,Diego Bermudez,AUD-3003,4,129.15,5%,In-Store,Completed,M. Rangel,pos_export_2024Q4.csv
+481,SO-10310,2024-04-28,CAMILA YBARRA,LAP-1005,3,486.74,5%,Partner,Completed,M. Rangel,pos_export_2024Q2.csv
+482,SO-10311,2025-05-03,Camila Ybarra,NET-5001,8,179.77,5%,Online,Completed,J. Contreras,pos_export_2025Q2.csv
+483,so-10311,2025-05-03,Camila Ybarra,MON-2004,1,692.76,,Online,Completed,J. Contreras,pos_export_2025Q2.csv
+484,so-10312,2024-12-16,Natalia Medina,AUD-3004,2,,20%,Retail,Completed,R. Perdomo,pos_export_2024Q4.csv
+485,SO-10312,2024-12-16,Natalia Medina,AUD-3002,2,204.40,5%,In-Store,Completed,R. Perdomo,pos_export_2024Q4.csv
+486,SO-10312,2024-12-16,Natalia Medina,NET-5004,2,77.73,,In-Store,Completed,R. Perdomo,pos_export_2024Q4.csv
+487,SO-10313,2024-11-15,Carlos Alvarez,LAP-1003,2,951.89,5%,Online,Completed,A. Molina,pos_export_2024Q4.csv
+488,SO-10314,2024-02-18,William Fuentes,AUD-3002,6,196.79,,IN-STORE, Completed ,M. Rangel,pos_export_2024Q1.csv
+489,so-10315,2024-10-30,Lorena Jimenez,AUD-3001,2,89.63,,Online,Completed,L. Bastidas,pos_export_2024Q4.csv
+490,SO-10316,2025-02-25,andrea navarro,ACC-4001,2 ,$100.65,,Online,Cancelled,R. Perdomo,pos_export_2025Q1.csv
+491,SO-10317,2024-06-29 ,Eduardo Esquivel,MON-2004,1,707.03,15%,ONLINE,Completed,A. Molina,pos_export_2024Q2.csv
+492,SO-10317,2024-06-29,Eduardo Esquivel,AUD-3002,1,$194.01,20%,Online,Completed,A. Molina,pos_export_2024Q2.csv
+493,SO-10317,2024-06-29,Eduardo Esquivel,NET-5005,8 ,34.46,15%,Online,completed,A. Molina,pos_export_2024Q2.csv
+494,SO-10318,2025-01-21,Carlos Alvarez,ACC-4001,1,96.67,,Online,Completed,R. Perdomo,pos_export_2025Q1.csv
+495,SO-10319,2024-03-13,Gabriel Trujillo,AUD-3003,1,125.14,,In-Store,Completed,R. Perdomo,pos_export_2024Q1.csv
+496,SO-10319,2024-03-13 ,Gabriel Trujillo,ACC-4006,2,,,IN-STORE,Completed,R. Perdomo,pos_export_2024Q1.csv
+497,so-10319,2024-03-13,Gabriel Trujillo,ACC-4005,1,14.73,10%,In-Store,Completed,R. Perdomo,pos_export_2024Q1.csv
+498,SO-10320,2024-11-06,Natalia Ibarra,LAP-1001,1,1324.91,,Partner,Completed,A. Molina,pos_export_2024Q4.csv
+499,SO-10321,2024-06-03,Natalia Ibarra,NET-5002,2,99.54,5%,in store,Returned,L. Bastidas,pos_export_2024Q2.csv
+500,SO-10321,2024-06-03,Natalia Ibarra,AUD-3001,2,90.52,,In-Store,RETURNED,L. Bastidas,pos_export_2024Q2.csv
+501,SO-10321,2024-06-03,Natalia Ibarra,NET-5003,4,68.98,,In-Store,Returned,L. Bastidas,pos_export_2024Q2.csv
+502,SO-10322,2024-11-20 ,Ignacio Escobar,NET-5005,8,35.65,,online,Completed,A. Molina,pos_export_2024Q4.csv
+503,SO-10323,2025-03-08,Daniela Medina,AUD-3004,2,,15%,Online,Completed,A. Molina,pos_export_2025Q1.csv
+504,SO-10323,2025-03-08,  Daniela Medina   ,LAP-1003,1,967.78,5%,Online,Completed,A. Molina,pos_export_2025Q1.csv
+505,SO-10324,2024-01-05,Quentin Quintero,NET-5002,1,98.87,,Partner,Completed,L. Bastidas,pos_export_2024Q1.csv
+506,SO-10324,2024-01-05,QUENTIN QUINTERO,LAP-1002,1,1814.43,10%,Partner,Completed,L. Bastidas,pos_export_2024Q1.csv
+507,SO-10324,2024-01-05,Quentin Quintero,ACC-4004,1,43.68,,Partner,COMPLETED,L. Bastidas,pos_export_2024Q1.csv
+508,SO-10325,2024-02-27,Camila Trujillo,MON-2004,2 ,691.75,5%,Online,Completed,A. Molina,pos_export_2024Q1.csv
+509,SO-10326,2025-06-26,Ignacio Escobar,MON-2003,1 ,$533.06,5%,Online,Cancelled,L. Bastidas,pos_export_2025Q2.csv
+510,SO-10327,2025-04-09,Rebeca Esquivel,NET-5001,3,173.93,25%,Online,Completed,M. Rangel,pos_export_2025Q2.csv
+511,SO-10328,2024-01-14,Eduardo Esquivel,ACC-4003,2,120.44,55%,Online,Cancelled,M. Rangel,pos_export_2024Q1.csv
+512,SO-10328,2024-01-14,Eduardo Esquivel,NET-5005,1,35.38,,Online,Cancelled,M. Rangel,pos_export_2024Q1.csv
+513,SO-10329,2024-10-25,Tatiana Herrera,MON-2002,3,296.55,5%,Online,Completed,R. Perdomo,pos_export_2024Q4.csv
+514,SO-10329,2024-10-25,Tatiana Herrera,LAP-1004,4,2008.21,15%,Online,Completed,R. Perdomo,pos_export_2024Q4.csv
+515,SO-10329,2024-10-25,Tatiana Herrera,AUD-3003,1 ,130.82,,Online,Completed,R. Perdomo,pos_export_2024Q4.csv
+516,SO-10330,2024-12-19,Carlos Benitez,LAP-1009,3,101.08,5%,Online,Completed,M. Rangel,pos_export_2024Q4.csv
+517,SO-10331,2024-10-15 ,Eduardo Esquivel,NET-5001,2,183.14,20%,Marketplace,Completed,R. Perdomo,pos_export_2024Q4.csv
+518,SO-10331,2024-10-15,Eduardo Esquivel,ACC-4002,2,48.04,,Marketplace,Completed,R. Perdomo,pos_export_2024Q4.csv
+519,SO-10331,2024-10-15,Eduardo Esquivel,MON-2003,2,530.90,10%,market place,Completed,R. Perdomo,pos_export_2024Q4.csv
+520,SO-10332,2024-04-24,Quentin Acosta,ACC-4005,1,14.64,,Partner,Completed,J. Contreras,pos_export_2024Q2.csv
+521,SO-10332,2024-04-24 ,Quentin Acosta,ACC-4006,5,67.81,10%,Partner,Completed,J. Contreras,pos_export_2024Q2.csv
+522,SO-10333,2024-06-20,CARLOS DUARTE,AUD-3002,4,204.58,15%,In-Store,Completed,A. Molina,pos_export_2024Q2.csv
+523,SO-10333,2024-06-20,Carlos Duarte,NET-5004,4,79.64,25%,In-Store,Completed,A. Molina,pos_export_2024Q2.csv
+524,SO-10334,2024-10-21,Julia Lozano,LAP-1001,1,1274.32,,Online,Completed,A. Molina,pos_export_2024Q4.csv
+525,SO-10334,2024-10-21,  Julia Lozano   ,ACC-4002,1,48.43,25%,Online,Completed,A. Molina,pos_export_2024Q4.csv
+526,SO-10334,2024-10-21,Julia Lozano,MON-2003,2,537.69,,online,Completed,A. Molina,pos_export_2024Q4.csv
+527,SO-10335,2024-10-18,Beatriz Herrera,NET-5004,2,80.93,5%,instore,Completed,L. Bastidas,pos_export_2024Q4.csv
+528,SO-10336,2025-06-15,Valeria Vargas,AUD-3004,1,151.40,,Online,Completed,J. Contreras,pos_export_2025Q2.csv
+529,SO-10337,2024-04-28,JULIA LOZANO,LAP-1004,1,1972.21,5%,Online,Completed,A. Molina,pos_export_2024Q2.csv
+530,SO-10337,2024-04-28,Julia Lozano,NET-5004,1,80.55,20%,Online, Completed ,A. Molina,pos_export_2024Q2.csv
+531,SO-10338,2025-04-15,PATRICIA NAVARRO,ACC-4003,1,117.77,10%,Online,Completed,M. Rangel,pos_export_2025Q2.csv
+532,SO-10339,2025-05-14,Julia Castillo,NET-5003,2,$70.82,,Marketplace,Completed,M. Rangel,pos_export_2025Q2.csv
+533,SO-10339,2025-05-14,Julia Castillo,AUD-3002,1,201.93,,Marketplace, Completed ,M. Rangel,pos_export_2025Q2.csv
+534,SO-10340,2025-02-01,Carlos Lozano,AUD-3003,2,$129.93,,Online,Completed,R. Perdomo,pos_export_2025Q1.csv
+535,SO-10340,2025-02-01,Carlos Lozano,MON-2004,1,691.38,10%,Online,Completed,R. Perdomo,pos_export_2025Q1.csv
+536,SO-10341,2025-01-23 ,Lorena Jimenez,AUD-3004,6,147.09,5%,In-Store,Completed,M. Rangel,pos_export_2025Q1.csv
+537,SO-10341,2025-01-23,Lorena Jimenez,AUD-3001,3,88.03,,In-Store,Completed,M. Rangel,pos_export_2025Q1.csv
+538,SO-10342,2024-08-09,Valeria Delgado, aud-3004 ,2,151.85,5%,Online,Completed,S. Guerra,pos_export_2024Q3.csv
+539,SO-10343,2024-06-30,Kevin Benitez,MON-2001,2,175.52,, online,Completed,S. Guerra,pos_export_2024Q2.csv
+540,SO-10343,2024-06-30,Kevin Benitez,ACC-4001,2 ,99.70,,Online,COMPLETED,S. Guerra,pos_export_2024Q2.csv
+541,so-10344,2025-05-25,Julia Cordero,ACC-4001,1,96.61,,In-Store,Completed,R. Perdomo,pos_export_2025Q2.csv
+542,SO-10344,2025-05-25,Julia Cordero,NET-5002,1,98.04,15%,In-Store,Completed,R. Perdomo,pos_export_2025Q2.csv
+543,SO-10345,2024-12-29,Tatiana Benitez,LAP-1002,5,1830.62,,In-Store,Completed,A. Molina,pos_export_2024Q4.csv
+544,SO-10345,2024-12-29,Tatiana Benitez,AUD-3004,2,149.25,,In-Store,Completed,A. Molina,pos_export_2024Q4.csv
+545,SO-10346,2024-07-10,Carlos Duarte,MON-2002,1,297.06,5%,Online,Completed,J. Contreras,pos_export_2024Q3.csv
+546,SO-10347,2025-06-30,REBECA ALVAREZ,LAP-1003,1,934.79,5%,Online,Cancelled,A. Molina,pos_export_2025Q2.csv
+547,SO-10347,2025-06-30,Rebeca Alvarez, lap-1002 ,3,1830.44,,Online,Cancelled,A. Molina,pos_export_2025Q2.csv
+548,so-10348,2024-11-26,Tatiana Herrera,MON-2002,3 ,$299.91,10%,Web,Completed,L. Bastidas,pos_export_2024Q4.csv
+549,so-10348,2024-11-26,Tatiana Herrera,NET-5002,1,101.76,20%,ONLINE,Completed,L. Bastidas,pos_export_2024Q4.csv
+550,SO-10349,2024-09-05,Carlos Alvarez,NET-5002,2,$99.42,25%,partner,Completed,M. Rangel,pos_export_2024Q3.csv
+551,SO-10350,2024-04-25 ,Ulises Lozano,NET-5004,1,79.84,5%,Partner,Completed,J. Contreras,pos_export_2024Q2.csv
+552,SO-10351,2024-01-30,Beatriz Castillo,LAP-1002,1 ,1834.73,,Online,Completed,A. Molina,pos_export_2024Q1.csv
+553,SO-10352,2024-10-29,Carlos Lozano,NET-5002,1,100.10,5%,Online,COMPLETED,M. Rangel,pos_export_2024Q4.csv
+554,SO-10353,2024-01-21,Carlos Trujillo,NET-5002,2,$101.24,,PARTNER,Completed,J. Contreras,pos_export_2024Q1.csv
+555,SO-10353,2024-01-21,Carlos Trujillo,ACC-4006,1,68.83,,Partner,Completed,J. Contreras,pos_export_2024Q1.csv
+556,SO-10353,2024-01-21 ,Carlos Trujillo,ACC-4001,5,97.76,10%,Partner,Completed,J. Contreras,pos_export_2024Q1.csv
+557,SO-10354,2025-02-07,Gabriel Trujillo,LAP-1004,1,1969.90,,In-Store,Completed,L. Bastidas,pos_export_2025Q1.csv
+558,SO-10354,2025-02-07,Gabriel Trujillo,ACC-4006,8,68.57,5%,In-Store,Completed,L. Bastidas,pos_export_2025Q1.csv
+559,SO-10355,2025-06-30,Carlos Bermudez,MON-2003,1,517.17,10%,In-Store,Completed,M. Rangel,pos_export_2025Q2.csv
+560,SO-10356,2024-08-31,Zacarias Lozano,AUD-3002,2,197.27,10%,Online,Completed,S. Guerra,pos_export_2024Q3.csv
+561,SO-10356,2024-08-31 ,Zacarias Lozano,MON-2003,3,$529.55,,Online,Completed,S. Guerra,pos_export_2024Q3.csv
+562,SO-10357,2025-01-29,Lorena Castillo,NET-5005,3,35.98,,Marketplace,Completed,R. Perdomo,pos_export_2025Q1.csv
+563,SO-10357,2025-01-29 ,Lorena Castillo,MON-2001,1,174.98,10%,Marketplace,Completed,R. Perdomo,pos_export_2025Q1.csv
+564,SO-10357,2025-01-29,Lorena Castillo,ACC-4005,5,,,Marketplace,Completed,R. Perdomo,pos_export_2025Q1.csv
+565,SO-10358,2025-01-28,Fabiola Kaufman,ACC-4006,1,68.52,10%,In-Store,Completed,L. Bastidas,pos_export_2025Q1.csv
+566,SO-10358,2025-01-28,Fabiola Kaufman,MON-2004,2,687.10,10%,In-Store,completed,L. Bastidas,pos_export_2025Q1.csv
+567,SO-10358,2025-01-28 ,Fabiola Kaufman,ACC-4005,8,14.63,5%,In-Store,Completed,L. Bastidas,pos_export_2025Q1.csv
+568,SO-10359,2024-06-16,Ulises Lozano,MON-2002,2,304.63,,Online,Completed,M. Rangel,pos_export_2024Q2.csv
+569,SO-10360,2024-12-20,Ignacio Vargas,AUD-3003,1 ,129.87,10%,Partner,Completed,J. Contreras,pos_export_2024Q4.csv
+570,SO-10361,2024-11-24,Patricia Zambrano,ACC-4004,1,44.47,,In-Store,Completed,A. Molina,pos_export_2024Q4.csv
+571,SO-10361,2024-11-24,Patricia Zambrano, mon-2001 ,1,174.97,,In-Store,Completed,A. Molina,pos_export_2024Q4.csv
+572,SO-10361,2024-11-24,Patricia Zambrano,ACC-4005,1 ,14.61,10%,Retail,Completed,A. Molina,pos_export_2024Q4.csv
+573,so-10362,2025-06-10,Zacarias Lozano,AUD-3003,4,128.29,,Online,Cancelled,R. Perdomo,pos_export_2025Q2.csv
+574,SO-10363,2024-01-07,Andrea Navarro,ACC-4002,5 ,,,Partner,Completed,L. Bastidas,pos_export_2024Q1.csv
+575,SO-10364,2025-03-20,Camila Ybarra,AUD-3001,3 ,91.58,,In-Store,Completed,R. Perdomo,pos_export_2025Q1.csv
+576,SO-10365,2024-12-17 ,Ulises Lozano,MON-2001,6,183.88,,Online,Completed,S. Guerra,pos_export_2024Q4.csv
+577,SO-10365,2024-12-17,Ulises Lozano,NET-5003,2,68.53,20%,Online,Completed,S. Guerra,pos_export_2024Q4.csv
+578,SO-10365,2024-12-17,Ulises Lozano,AUD-3003,3,132.01,,Online, Completed ,S. Guerra,pos_export_2024Q4.csv
+579,SO-10366,2024-10-10,Tatiana Benitez,MON-2002,1,293.53,20%,Online,Completed,L. Bastidas,pos_export_2024Q4.csv
+580,SO-10366,2024-10-10,TATIANA BENITEZ, acc-4005 ,8,14.65,10%,Web,Completed,L. Bastidas,pos_export_2024Q4.csv
+581,SO-10367,2024-04-07,  Andrea Benitez   ,NET-5003,1,68.66,,instore,Completed,A. Molina,pos_export_2024Q2.csv
+582,SO-10368,2024-12-30,Patricia Navarro,AUD-3003,6,127.08,,In-Store,Completed,A. Molina,pos_export_2024Q4.csv
+583,SO-10369,2024-04-07,William Escobar, acc-4002 ,5,50.32,,ONLINE,Completed,L. Bastidas,pos_export_2024Q2.csv
+584,SO-10369,2024-04-07,William Escobar,ACC-4003,1,118.65,,Online,Completed,L. Bastidas,pos_export_2024Q2.csv
+585,SO-10370,2025-03-12,  Valeria Urbina   ,NET-5001,4,$183.20,20%,Partner,Completed,M. Rangel,pos_export_2025Q1.csv
+586,SO-10371,2025-03-10,Valeria Urbina,NET-5005,3,35.33,10%,In-Store,Completed,L. Bastidas,pos_export_2025Q1.csv
+587,SO-10372,2025-02-20,Yolanda Jimenez,ACC-4005,1,15.40,,Online,Completed,R. Perdomo,pos_export_2025Q1.csv
+588,SO-10372,2025-02-20,Yolanda Jimenez,LAP-1004,1,1987.68,15%,Online,Completed,R. Perdomo,pos_export_2025Q1.csv
+589,SO-10373,2025-06-08,Beatriz Castillo,NET-5002,1,97.90,15%,Online,Cancelled,M. Rangel,pos_export_2025Q2.csv
+590,SO-10374,2024-11-02,Valeria Vargas,ACC-4002,5,48.44,10%,marketplace,Completed,L. Bastidas,pos_export_2024Q4.csv
+591,SO-10375,2024-04-23,Yolanda Jimenez,ACC-4006,1,68.84,,Online,COMPLETED,L. Bastidas,pos_export_2024Q2.csv
+592,SO-10376,2024-08-14,William Fuentes,LAP-1005,3,$500.37,,Online,Completed,L. Bastidas,pos_export_2024Q3.csv
+593,SO-10376,2024-08-14,William Fuentes,AUD-3001,6,90.24,10%,Online,Completed,L. Bastidas,pos_export_2024Q3.csv
+594,SO-10377,2025-06-03,Patricia Navarro,NET-5001,6,177.19,,Partner,Cancelled,J. Contreras,pos_export_2025Q2.csv
+595,so-10377,2025-06-03,Patricia Navarro,NET-5002,4 ,97.03,10%,Partner,Cancelled,J. Contreras,pos_export_2025Q2.csv
+596,so-10378,2024-07-16,Rebeca Alvarez,NET-5003,1,68.78,5%,ONLINE,Completed,M. Rangel,pos_export_2024Q3.csv
+597,SO-10379,2024-10-28,Natalia Medina, mon-2001 ,3,175.59,25%,Online,Completed,S. Guerra,pos_export_2024Q4.csv
+598,SO-10380,2025-06-28,Helena Medina,NET-5003,1,$70.08,15%,Partner,Completed,R. Perdomo,pos_export_2025Q2.csv
+599,SO-10381,2024-03-09,Natalia Ibarra,LAP-1004,3,1974.06,5%,In-Store,Completed,R. Perdomo,pos_export_2024Q1.csv
+600,SO-10381,2024-03-09,Natalia Ibarra,NET-5005,1,34.10,5%,in store, Completed ,R. Perdomo,pos_export_2024Q1.csv
+601,SO-10382,2024-12-27,Quentin Acosta,AUD-3001,1,86.53,5%,Online,Completed,J. Contreras,pos_export_2024Q4.csv
+602,SO-10383,2025-01-30,Yolanda Zambrano,ACC-4002,1 ,48.83,5%,In-Store,Completed,R. Perdomo,pos_export_2025Q1.csv
+603,SO-10383,2025-01-30,Yolanda Zambrano,MON-2003,2,$544.43,,In-Store,Completed,R. Perdomo,pos_export_2025Q1.csv
+604,SO-10383,2025-01-30,Yolanda Zambrano,MON-2002,5,294.92,10%,In-Store,Completed,R. Perdomo,pos_export_2025Q1.csv
+605,SO-10384,2024-04-05 ,Patricia Fuentes,MON-2003,5,534.53,20%,In-Store,Completed,L. Bastidas,pos_export_2024Q2.csv
+606,SO-10384,2024-04-05,Patricia Fuentes,NET-5003,4 ,67.67,,In-Store,Completed,L. Bastidas,pos_export_2024Q2.csv
+607,SO-10385,2024-07-02,Rebeca Esquivel,MON-2004,4,717.78,10%, Partner ,completed,L. Bastidas,pos_export_2024Q3.csv
+608,SO-10386,2024-02-11,William Fuentes,LAP-1002,3,"$1,807.73",,Partner,Completed,R. Perdomo,pos_export_2024Q1.csv
+609,SO-10387,2024-04-09,Eduardo Esquivel,AUD-3001,3,89.42,,In-Store,Completed,S. Guerra,pos_export_2024Q2.csv
+610,SO-10388,2024-11-03,Julia Castillo,AUD-3002,2,201.75,,Marketplace,Completed,A. Molina,pos_export_2024Q4.csv
+611,SO-10389,2024-06-01,Lorena Jimenez,MON-2004,1 ,682.70,10%,IN-STORE,Completed,A. Molina,pos_export_2024Q2.csv
+612,SO-10390,2024-12-05,Carlos Trujillo,LAP-1001,1,"$1,276.02",,IN-STORE,Completed,R. Perdomo,pos_export_2024Q4.csv
+613,SO-10391,2024-07-05,Andrea Benitez,ACC-4002,1,50.43,,Online,Completed,R. Perdomo,pos_export_2024Q3.csv
+614,SO-10392,2024-02-17,Carlos Benitez,MON-2002,1,296.09,,market place,Cancelled,M. Rangel,pos_export_2024Q1.csv
+615,SO-10393,2024-02-28,Carlos Duarte,ACC-4003,3,120.89,5%,In-Store,Completed,L. Bastidas,pos_export_2024Q1.csv
+616,SO-10394,2024-08-07,Carlos Duarte,ACC-4001,1,99.41,10%,In-Store,Completed,M. Rangel,pos_export_2024Q3.csv
+617,SO-10395,2025-05-19,Zacarias Lozano,AUD-3001,2 ,$86.60,5%,In-Store,Completed,R. Perdomo,pos_export_2025Q2.csv
+618,SO-10396,2024-09-09,Ignacio Escobar,NET-5001,2,179.59,15%,Online,Completed,L. Bastidas,pos_export_2024Q3.csv
+619,SO-10397,2024-12-15,Ignacio Vargas,LAP-1004,2,2010.43,,Partner, Completed ,R. Perdomo,pos_export_2024Q4.csv
+620,SO-10397,2024-12-15,Ingrid Solberg,ACC-4002,1,$49.74,,partner,Completed,R. Perdomo,pos_export_2024Q4.csv
+621,SO-10397,2024-12-15,Ignacio Vargas,ACC-4001,1,100.65,,PARTNER,Completed,R. Perdomo,pos_export_2024Q4.csv
+622,SO-10398,2025-06-17,Natalia Ibarra,NET-5002,1,$100.08,20%,ONLINE,Completed,R. Perdomo,pos_export_2025Q2.csv
+623,SO-10398,2025-06-17,Natalia Ibarra,LAP-1002,2,1792.35,20%, online,Completed,R. Perdomo,pos_export_2025Q2.csv
+624,SO-10399,2024-05-06,Patricia Zambrano,NET-5001,2,177.33,,Marketplace,Completed,M. Rangel,pos_export_2024Q2.csv
+625,SO-10400,2025-06-19,Beatriz Herrera,ACC-4003,4,115.94,,Marketplace,Completed,J. Contreras,pos_export_2025Q2.csv
+626,SO-10401,2024-11-21,Carlos Trujillo, lap-1005 ,4,499.09,,Online,Cancelled,M. Rangel,pos_export_2024Q4.csv
+627,SO-10401,2024-11-21,Carlos Trujillo,ACC-4999,1 ,525.21,5%,Online, Cancelled ,M. Rangel,pos_export_2024Q4.csv
+628,SO-10402,2024-09-07,Valeria Delgado,LAP-1002,4,1748.08,,Marketplace,Completed,M. Rangel,pos_export_2024Q3.csv
+629,SO-10402,2024-09-07,Valeria Delgado,NET-5005,1,34.17,10%,Marketplace,Completed,M. Rangel,pos_export_2024Q3.csv
+630,so-10402,2024-09-07,Valeria Delgado,MON-2004,2,691.29,15%,Marketplace,Completed,M. Rangel,pos_export_2024Q3.csv
+631,SO-10403,2024-03-23,Carlos Bermudez,MON-2002,1,299.67,15%,Online,Completed,M. Rangel,pos_export_2024Q1.csv
+632,SO-10404,2025-05-08,Oscar Trujillo,MON-2002,1,293.43,15%,In-Store,Completed,S. Guerra,pos_export_2025Q2.csv
+633,SO-10405,2025-01-19,Oscar Trujillo,LAP-1005,1,488.80,15%,Online, Completed ,A. Molina,pos_export_2025Q1.csv
+634,SO-10406,2025-06-25,Gabriel Trujillo, lap-1003 ,1,960.68,,Partner,Completed,M. Rangel,pos_export_2025Q2.csv
+635,SO-10407,2024-02-11,Patricia Fuentes,AUD-3001,3,90.71,,instore,Completed,A. Molina,pos_export_2024Q1.csv
+636,SO-10408,2024-03-14,Carlos Duarte,AUD-3004,4,148.87,,Online,Completed,M. Rangel,pos_export_2024Q1.csv
+637,SO-10408,2024-03-14,Carlos Duarte,AUD-3002,2,200.95,,Web,Completed,M. Rangel,pos_export_2024Q1.csv
+638,SO-10408,2024-03-14,Carlos Duarte, lap-1004 ,5,1973.30,15%,Web,Completed,M. Rangel,pos_export_2024Q1.csv
+639,SO-10409,2025-05-08,Julia Lozano,LAP-1003,2,927.02,5%,Partner,Completed,M. Rangel,pos_export_2025Q2.csv
+640,SO-10409,2025-05-08,julia lozano,MON-2003,5,525.95,5%,PARTNER,Completed,M. Rangel,pos_export_2025Q2.csv
+641,SO-10409,2025-05-08,Julia Lozano,LAP-1005,2,487.58,25%,Partner,Completed,M. Rangel,pos_export_2025Q2.csv
+642,SO-10410,2024-01-05,Marcos Duarte,LAP-1003,1,$973.32,,In-Store,Completed,R. Perdomo,pos_export_2024Q1.csv
+643,SO-10411,2024-10-18,Julia Castillo,NET-5003,3,69.53,,Partner,Completed,M. Rangel,pos_export_2024Q4.csv
+644,SO-10411,2024-10-18,Julia Castillo, acc-4001 ,1,$96.67,5%,Partner,Completed,M. Rangel,pos_export_2024Q4.csv
+645,SO-10412,2024-06-25,Fabiola Fuentes, net-5001 ,1,$178.86,10%,Online,Completed,L. Bastidas,pos_export_2024Q2.csv
+646,SO-10413,2024-09-19,Lorena Duarte,LAP-1005,3,490.36,20%,Partner,Completed,R. Perdomo,pos_export_2024Q3.csv
+647,SO-10413,2024-09-19,Lorena Duarte,AUD-3004,4,146.37,10%,Partner,Completed,R. Perdomo,pos_export_2024Q3.csv
+648,SO-10413,2024-09-19,Lorena Duarte,LAP-1004,2,2025.08,,Partner,Completed,R. Perdomo,pos_export_2024Q3.csv
+649,SO-10414,2024-03-15,Quentin Quintero,MON-2001,1,182.33,10%,Partner,Completed,A. Molina,pos_export_2024Q1.csv
+650,SO-10414,2024-03-15,Quentin Quintero, lap-1005 ,2,$495.89,5%,Partner,Completed,A. Molina,pos_export_2024Q1.csv
+651,SO-10414,2024-03-15,Quentin Quintero,ACC-4006,1,70.93,10%, Partner ,Completed,A. Molina,pos_export_2024Q1.csv
+652,SO-10415,2024-06-21,Julia Castillo,LAP-1002,5,1843.97,,Online,Completed,R. Perdomo,pos_export_2024Q2.csv
+653,SO-10415,2024-06-21,Julia Castillo,NET-5004,2,78.93,5%,online,COMPLETED,R. Perdomo,pos_export_2024Q2.csv
+654,SO-10415,2024-06-21,Julia Castillo,LAP-1003,4,948.33,,Online,Completed,R. Perdomo,pos_export_2024Q2.csv
+655,SO-10416,2024-02-12,Lorena Castillo,LAP-1003,4,$971.50,,In-Store,Completed,R. Perdomo,pos_export_2024Q1.csv
+656,SO-10417,2024-05-21,Diego Bermudez,MON-2003,3,535.89,,Web,Completed,S. Guerra,pos_export_2024Q2.csv
+657,SO-10417,2024-05-21,Diego Bermudez,LAP-1003,2,927.13,25%,Online,Completed,S. Guerra,pos_export_2024Q2.csv
+658,SO-10418,2025-05-06,Patricia Navarro,NET-5002,5,98.75,10%,In-Store,cancelled,L. Bastidas,pos_export_2025Q2.csv
+659,SO-10419,2024-06-27,Ignacio Trujillo,LAP-1005,1,484.32,15%,In-Store,Completed,J. Contreras,pos_export_2024Q2.csv
+660,SO-10419,2024-06-27,Ignacio Trujillo,MON-2001,6,179.53,5%,IN-STORE,Completed,J. Contreras,pos_export_2024Q2.csv
+661,SO-10419,2024-06-27,Ignacio Trujillo,NET-5009,1,77.52,5%,in store,Completed,J. Contreras,pos_export_2024Q2.csv
+662,SO-10420,2025-04-16,Yolanda Zambrano,NET-5004,1 ,77.39,10%,Online,Completed,R. Perdomo,pos_export_2025Q2.csv
+663,SO-10421,2025-04-15,Helena Medina,LAP-1003,2,$954.94,5%,Online,Completed,M. Rangel,pos_export_2025Q2.csv
+664,SO-10422,2025-04-19,Rebeca Alvarez,LAP-1004,1 ,1948.13,,In-Store,COMPLETED,R. Perdomo,pos_export_2025Q2.csv
+665,SO-10422,2025-04-19,Rebeca Alvarez,LAP-1002,1,1752.66,,In-Store,Completed,R. Perdomo,pos_export_2025Q2.csv
+666,SO-10423,2024-01-01,William Fuentes,MON-2004,3 ,,,Partner,Completed,L. Bastidas,pos_export_2024Q1.csv
+667,SO-10424,2024-12-27,Patricia Navarro,LAP-1004,2,1991.14,20%,Online,Completed,L. Bastidas,pos_export_2024Q4.csv
+668,SO-10424,2024-12-27,Patricia Navarro, net-5005 ,2 ,35.92,15%,Online,Completed,L. Bastidas,pos_export_2024Q4.csv
+669,SO-10425,2024-04-26,Lorena Jimenez,LAP-1003,1,945.14,, online,Completed,J. Contreras,pos_export_2024Q2.csv
+670,SO-10425,2024-04-26,Lorena Jimenez,NET-5002,2,96.32,, online,Completed,J. Contreras,pos_export_2024Q2.csv
+671,SO-10426,2025-02-12,Marcos Duarte,AUD-3004,4,153.21,,Marketplace,Completed,M. Rangel,pos_export_2025Q1.csv
+672,SO-10427,2024-08-16,Yolanda Zambrano,AUD-3003,2,128.41,,market place,Completed,J. Contreras,pos_export_2024Q3.csv
+673,SO-10428,2024-03-18,Julia Castillo,LAP-1005,3 ,500.91,5%,In-Store,Completed,L. Bastidas,pos_export_2024Q1.csv
+674,SO-10429,2025-01-19,Andrea Navarro,MON-2004,1,685.15,,Online,Completed,S. Guerra,pos_export_2025Q1.csv
+675,SO-10429,2025-01-19,Andrea Navarro,LAP-1004,2,1948.39,,Online,COMPLETED,S. Guerra,pos_export_2025Q1.csv
+676,SO-10430,2024-10-29,Valeria Delgado,LAP-1001,2,1313.28,25%,Marketplace,Completed,M. Rangel,pos_export_2024Q4.csv
+677,SO-10431,2024-02-03,Valeria Quintero,LAP-1003,5,,5%,Online,Completed,M. Rangel,pos_export_2024Q1.csv
+678,SO-10432,2024-11-20,Rebeca Esquivel,ACC-4005,3,14.65,,online,Completed,A. Molina,pos_export_2024Q4.csv
+679,SO-10433,2024-11-30,Carlos Duarte,LAP-1005,1,486.90,15%,Online,Cancelled,R. Perdomo,pos_export_2024Q4.csv
+680,SO-10434,2025-05-12,Kevin Benitez,LAP-1001,1,1274.94,10%,Online,Completed,J. Contreras,pos_export_2025Q2.csv
+681,SO-10435,2024-12-09,Beatriz Castillo,MON-2004,3,719.39,,In-Store,Completed,S. Guerra,pos_export_2024Q4.csv
+682,SO-10436,2024-04-04,Valeria Vargas,NET-5001,5,182.26,,Online,Completed,M. Rangel,pos_export_2024Q2.csv
+683,SO-10437,2025-06-27,William Cordero,ACC-4004,2,45.13,5%,In-Store,Completed,M. Rangel,pos_export_2025Q2.csv
+684,SO-10437,2025-06-27,William Cordero,MON-2004,-1,691.24,20%,In-Store,Completed,M. Rangel,pos_export_2025Q2.csv
+685,SO-10438,2024-10-22,Gabriel Trujillo,AUD-3003,5,131.64,,Online,Completed,A. Molina,pos_export_2024Q4.csv
+686,SO-10439,2024-02-24,Patricia Zambrano,MON-2002,1 ,$298.06,10%,In-Store, Completed ,M. Rangel,pos_export_2024Q1.csv
+687,SO-10440,2025-06-06,Oscar Castillo,LAP-1002,2 ,1829.04,20%,Marketplace,Completed,S. Guerra,pos_export_2025Q2.csv
+688,SO-10440,2025-06-06,Oscar Castillo,MON-2004,3,692.47,5%,Marketplace,Completed,S. Guerra,pos_export_2025Q2.csv
+689,SO-10441,2025-06-22,Zacarias Lozano,ACC-4001,2,98.65,15%,In-Store,Returned,R. Perdomo,pos_export_2025Q2.csv
+690,SO-10441,2025-06-22,Zacarias Lozano,ACC-4004,2,43.77,45%,In-Store,Returned,R. Perdomo,pos_export_2025Q2.csv
+691,SO-10441,2025-06-22,Zacarias Lozano,MON-2001,1,180.72,5%,In-Store,Returned,R. Perdomo,pos_export_2025Q2.csv
+692,SO-10442,2025-02-20,Quentin Quintero,AUD-3002,5 ,204.38,10%,In-Store,Completed,M. Rangel,pos_export_2025Q1.csv
+693,SO-10442,2025-02-20,Quentin Quintero,NET-5005,1,35.39,25%,in store,Completed,M. Rangel,pos_export_2025Q1.csv
+694,so-10443,2024-09-17,Quentin Acosta,LAP-1002,1,1791.02,,In-Store,Completed,S. Guerra,pos_export_2024Q3.csv
+695,SO-10444,2025-05-04,Eduardo Esquivel,NET-5005,5,35.84,25%,Online,Completed,S. Guerra,pos_export_2025Q2.csv
+696,SO-10444,2025-05-04,Eduardo Esquivel,ACC-4005,4 ,14.67,20%,Online,Completed,S. Guerra,pos_export_2025Q2.csv
+697,SO-10445,2025-01-03,William Fuentes,LAP-1005,1,496.78,10%,Online,Completed,R. Perdomo,pos_export_2025Q1.csv
+698,SO-10445,2025-01-03,William Fuentes,AUD-3003,1,127.21,10%,Online,completed,R. Perdomo,pos_export_2025Q1.csv
+699,SO-10446,2024-05-27,Daniela Medina,NET-5005,1,34.60,,Online,Completed,J. Contreras,pos_export_2024Q2.csv
+700,SO-10447,2024-04-04,Tatiana Benitez,AUD-3003,1,127.98,,In-Store,Completed,R. Perdomo,pos_export_2024Q2.csv
+701,SO-10448,2025-05-08,Yolanda Zambrano, net-5003 ,8,70.30,,In-Store,Completed,S. Guerra,pos_export_2025Q2.csv
+702,SO-10449,2024-03-28,quentin quintero,NET-5004,1,79.61,10%,In-Store,Completed,R. Perdomo,pos_export_2024Q1.csv
+703,so-10450,2024-10-29,Patricia Navarro,NET-5003,2,70.09,15%,Online,Completed,S. Guerra,pos_export_2024Q4.csv
+704,SO-10451,2024-12-29,Diego Bermudez,AUD-3001,2,88.47,5%,Online,Completed,R. Perdomo,pos_export_2024Q4.csv
+705,SO-10452,2025-03-25,valeria delgado,MON-2001,1,180.91,,Retail,Completed,J. Contreras,pos_export_2025Q1.csv
+706,SO-10453,2025-04-17,Beatriz Castillo,MON-2002,1,$297.53,,Online,Completed,A. Molina,pos_export_2025Q2.csv
+707,SO-10454,2024-11-12,Ulises Lozano,MON-2001,1,178.15,,Online,Completed,J. Contreras,pos_export_2024Q4.csv
+708,SO-10454,2024-11-12,Ulises Lozano,NET-5004,4,80.86,,Web,Completed,J. Contreras,pos_export_2024Q4.csv
+709,SO-10455,2024-11-28,carlos bermudez,MON-2004,1 ,$683.41,,In-Store,Completed,L. Bastidas,pos_export_2024Q4.csv
+710,SO-10456,2025-01-06,Rebeca Alvarez,ACC-4003,1,118.83,5%,In-Store,Completed,R. Perdomo,pos_export_2025Q1.csv
+711,SO-10457,2024-04-24,Quentin Quintero,NET-5005,2,34.50,,MARKETPLACE,Completed,L. Bastidas,pos_export_2024Q2.csv
+712,SO-10458,,william escobar,ACC-4001,1,97.68,5%,Online,Returned,S. Guerra,pos_export_2025Q1.csv
+713,SO-10459,2024-08-03,Oscar Castillo,ACC-4002,1,50.27,10%,In-Store,Completed,S. Guerra,pos_export_2024Q3.csv
+714,SO-10460,2025-04-17,Zacarias Urbina,AUD-3003,3,130.47,,Online,Completed,S. Guerra,pos_export_2025Q2.csv
+715,SO-10461,2025-06-21,Ignacio Trujillo,LAP-1001,4,1270.44,,Partner,Completed,R. Perdomo,pos_export_2025Q2.csv
+716,SO-10462,2025-04-29,Fabiola Kaufman,NET-5002,1,96.40,,In-Store,completed,A. Molina,pos_export_2025Q2.csv
+717,SO-10462,2025-04-29,Fabiola Kaufman,LAP-1005,3,489.47,,In-Store,Completed,A. Molina,pos_export_2025Q2.csv
+718,SO-10462,2025-04-29,Fabiola Kaufman,LAP-1001,1,1270.35,,In-Store,Completed,A. Molina,pos_export_2025Q2.csv
+719,SO-10463,2024-01-22,Yolanda Zambrano,LAP-1004,2,1989.12,,Online,Completed,M. Rangel,pos_export_2024Q1.csv
+720,SO-10464,2025-03-20 ,Tatiana Herrera,MON-2002,1,295.97,10%, online,Completed,A. Molina,pos_export_2025Q1.csv
+721,so-10464,2025-03-20,Tatiana Herrera,NET-5005,3,34.97,, online,Completed,A. Molina,pos_export_2025Q1.csv
+722,so-10465,2024-08-23,Daniela Jimenez,NET-5005,1,34.40,,In-Store, Completed ,M. Rangel,pos_export_2024Q3.csv
+723,SO-10466,2024-10-28 ,Lorena Jimenez,LAP-1002,4,1774.89,15%,Partner,Completed,A. Molina,pos_export_2024Q4.csv
+724,SO-10467,2025-04-25 ,Eduardo Esquivel,LAP-1005,3,498.68,,Partner,COMPLETED,M. Rangel,pos_export_2025Q2.csv
+725,SO-10468,2025-04-04,Tatiana Herrera,AUD-3002,1,$202.93,5%,In-Store,Completed,A. Molina,pos_export_2025Q2.csv
+726,SO-10468,2025-04-04,Tatiana Herrera,LAP-1004,2,2024.54,10%,In-Store,Completed,A. Molina,pos_export_2025Q2.csv
+727,SO-10469,2025-06-19,Yolanda Jimenez,NET-5002,2,98.50,,ONLINE,Completed,R. Perdomo,pos_export_2025Q2.csv
+728,SO-10470,2024-08-21,Lorena Castillo,LAP-1005,2,$490.89,5%,Online,Completed,J. Contreras,pos_export_2024Q3.csv
+729,SO-10471,2024-08-02,Andrea Benitez,LAP-1001,2,1281.19,,Marketplace,Completed,A. Molina,pos_export_2024Q3.csv
+730,SO-10471,2024-08-02,Andrea Benitez,NET-5002,5,98.46,5%,Marketplace,Completed,A. Molina,pos_export_2024Q3.csv
+731,SO-10472,2024-04-02,Tatiana Benitez,ACC-4003,1,116.25,,online,completed,R. Perdomo,pos_export_2024Q2.csv
+732,SO-10472,2024-04-02,Tatiana Benitez,AUD-3003,6,$126.38,10%,Online,Completed,R. Perdomo,pos_export_2024Q2.csv
+733,so-10473,2025-04-07,Carlos Trujillo,AUD-3003,1,131.65,,Partner,Completed,R. Perdomo,pos_export_2025Q2.csv
+734,SO-10474,2024-05-15,Tatiana Benitez,LAP-1001,1,"$1,296.04",,Online,Completed,J. Contreras,pos_export_2024Q2.csv
+735,SO-10475,2025-06-14,Camila Trujillo,ACC-4001,1,$99.41,5%,Partner,Completed,S. Guerra,pos_export_2025Q2.csv
+736,SO-10476,2025-06-19,Daniela Jimenez,LAP-1001,6,1277.25,,Marketplace,Cancelled,M. Rangel,pos_export_2025Q2.csv
+737,SO-10476,2025-06-19,Daniela Jimenez,NET-5003,1,68.78,,Marketplace,Cancelled,M. Rangel,pos_export_2025Q2.csv
+738,SO-10477,2024-10-26,Yolanda Zambrano,NET-5001,4,180.90,5%,In-Store,Completed,S. Guerra,pos_export_2024Q4.csv
+739,SO-10477,2024-10-26,Yolanda Zambrano,AUD-3004,8,150.86,20%,In-Store,Completed,S. Guerra,pos_export_2024Q4.csv
+740,SO-10477,2024-10-26,Yolanda Zambrano,LAP-1001,2,"$1,289.85",,In-Store,Completed,S. Guerra,pos_export_2024Q4.csv
+741,SO-10478,2024-01-17,Julia Cordero,LAP-1004,5,2016.71,,Marketplace,Completed,A. Molina,pos_export_2024Q1.csv
+742,SO-10479,2025-01-26,Daniela Medina,NET-5002,3,100.17,15%,In-Store, Completed ,A. Molina,pos_export_2025Q1.csv
+743,SO-10479,2025-01-26 ,Daniela Medina,MON-2003,1,518.88,5%,In-Store,Completed,A. Molina,pos_export_2025Q1.csv
+744,SO-10480,2024-11-09,Oscar Trujillo,AUD-3002,6 ,$200.66,,Partner,Cancelled,L. Bastidas,pos_export_2024Q4.csv
+745,SO-10481,2025-02-11,Andrea Benitez,ACC-4003,1,120.46,,Partner,Completed,M. Rangel,pos_export_2025Q1.csv
+746,SO-10482,2024-09-23,Valeria Vargas,ACC-4001,1,98.87,5%,In-Store,COMPLETED,J. Contreras,pos_export_2024Q3.csv
+747,so-10482,2024-09-23,Valeria Vargas,MON-2003,5 ,514.56,10%,In-Store,Completed,J. Contreras,pos_export_2024Q3.csv
+748,SO-10483,2025-06-25,Valeria Quintero,NET-5004,2,80.46,5%,Online,Completed,J. Contreras,pos_export_2025Q2.csv
+749,SO-10484,2025-01-30,Julia Cordero,ACC-4006,4,67.93,15%,In-Store,Returned,M. Rangel,pos_export_2025Q1.csv
+750,SO-10485,2025-05-25,Carlos Benitez,NET-5004,3,76.66,5%,In-Store,COMPLETED,R. Perdomo,pos_export_2025Q2.csv
+751,SO-10485,2025-05-25,Carlos Benitez,LAP-1001,1,1276.73,,Retail,Completed,R. Perdomo,pos_export_2025Q2.csv
+752,SO-10485,2025-05-25,Carlos Benitez,ACC-4003,2,115.44,52%,In-Store,Completed,R. Perdomo,pos_export_2025Q2.csv
+753,SO-10486,2024-05-28,Zacarias Urbina,AUD-3003,1,131.70,,In-Store,Completed,L. Bastidas,pos_export_2024Q2.csv
+754,SO-10486,2024-05-28,Zacarias Urbina,MON-2001,3,175.61,5%,In-Store,Completed,L. Bastidas,pos_export_2024Q2.csv
+755,SO-10487,2025-04-10,Patricia Zambrano,ACC-4002,2,48.08,5%, online,Completed,M. Rangel,pos_export_2025Q2.csv
+756,SO-10487,2025-04-10,Patricia Zambrano,ACC-4001,2,98.33,10%,Online,Completed,M. Rangel,pos_export_2025Q2.csv
+757,SO-10488,2024-11-07,Julia Lozano,MON-2003,1 ,536.04,,Online,Completed,J. Contreras,pos_export_2024Q4.csv
+758,SO-10489,2024-08-25,Patricia Zambrano,LAP-1004,2,1985.67,10%,Online,Completed,J. Contreras,pos_export_2024Q3.csv
+759,SO-10490,2024-06-11,Andrea Navarro,LAP-1003,1,965.66,,Marketplace,completed,R. Perdomo,pos_export_2024Q2.csv
+760,so-10490,2024-06-11,Andrea Navarro,ACC-4004,2,45.74,,Marketplace,Completed,R. Perdomo,pos_export_2024Q2.csv
+761,SO-10491,2024-10-14,Daniela Jimenez,NET-5003,3,$71.06,15%,Web,Completed,J. Contreras,pos_export_2024Q4.csv
+762,so-10492,2024-12-16,  Zacarias Urbina   ,NET-5005,1,$34.84,5%,Partner,Completed,J. Contreras,pos_export_2024Q4.csv
+763,SO-10492,2024-12-16 ,Zacarias Urbina,LAP-1004,1,"$1,953.41",,Partner,Completed,J. Contreras,pos_export_2024Q4.csv
+764,SO-10493,2024-09-19,Valeria Guerrero,ACC-4004,1 ,44.27,25%, Partner ,Completed,A. Molina,pos_export_2024Q3.csv
+765,SO-10493,2024-09-19,Valeria Guerrero,AUD-3004,3,145.32,,Partner,Completed,A. Molina,pos_export_2024Q3.csv
+766,SO-10493,2024-09-19,Valeria Guerrero,NET-5002,3 ,97.23,,Partner,Completed,A. Molina,pos_export_2024Q3.csv
+767,SO-10494,2024-07-25,Yolanda Zambrano,NET-5005,3,35.50,25%,In-Store,Completed,R. Perdomo,pos_export_2024Q3.csv
+768,SO-10494,2024-07-25,Yolanda Zambrano,LAP-1002,1,1816.58,,instore, Completed ,R. Perdomo,pos_export_2024Q3.csv
+769,SO-10494,2024-07-25,Yolanda Zambrano,ACC-4003,3,$117.55,,In-Store,Completed,R. Perdomo,pos_export_2024Q3.csv
+770,SO-10495,2024-12-03,Valeria Delgado,NET-5003,1,69.60,10%,Online,Completed,M. Rangel,pos_export_2024Q4.csv
+771,SO-10495,2024-12-03,Valeria Delgado,NET-5002,8,97.01,5%,Online,COMPLETED,M. Rangel,pos_export_2024Q4.csv
+772,SO-10495,2024-12-03,Valeria Delgado,AUD-3001,1,86.53,5%,Online,Completed,M. Rangel,pos_export_2024Q4.csv
+773,SO-10496,2025-03-19,Patricia Navarro,NET-5004,3,77.99,5%,Marketplace,Completed,A. Molina,pos_export_2025Q1.csv
+774,SO-10497,2024-10-30,Carlos Duarte,AUD-3003,2 ,128.31,,MARKETPLACE,Completed,R. Perdomo,pos_export_2024Q4.csv
+775,SO-10497,2024-10-30,Carlos Duarte,LAP-1005,5,495.11,15%,MARKETPLACE,Completed,R. Perdomo,pos_export_2024Q4.csv
+776,SO-10498,2025-03-30,Yolanda Zambrano,MON-2003,1,536.92,,Marketplace,Completed,R. Perdomo,pos_export_2025Q1.csv
+777,SO-10498,2025-03-30,Yolanda Zambrano,LAP-1001,1,1329.59,10%,market place,Completed,R. Perdomo,pos_export_2025Q1.csv
+778,SO-10498,2025-03-30,Yolanda Zambrano,MON-2002,1,306.22,10%,Marketplace,Completed,R. Perdomo,pos_export_2025Q1.csv
+779,SO-10499,2025-05-16,William Cordero,AUD-3001,5 ,87.71,10%,Online,Completed,L. Bastidas,pos_export_2025Q2.csv
+780,SO-10500,2024-03-20,Yolanda Zambrano, acc-4001 ,3,101.91,15%,Partner,Completed,L. Bastidas,pos_export_2024Q1.csv
+781,SO-10501,2024-11-06,Camila Ybarra,AUD-3002,4,195.05,,Online,Completed,A. Molina,pos_export_2024Q4.csv
+782,so-10502,2024-10-05,Eduardo Esquivel,MON-2003,2,514.46,,Online,Completed,A. Molina,pos_export_2024Q4.csv
+783,SO-10502,2024-10-05,Eduardo Esquivel,MON-2002,1,291.93,25%,Online,Completed,A. Molina,pos_export_2024Q4.csv
+784,SO-10503,2025-03-27,Lorena Duarte,MON-2002,2,305.49,,PARTNER,completed,A. Molina,pos_export_2025Q1.csv
+785,SO-10504,2025-01-12,Diego Bermudez,MON-2002,1,296.92,5%,Online,Completed,R. Perdomo,pos_export_2025Q1.csv
+786,SO-10505,2024-10-20,Quentin Quintero,LAP-1004,4,1977.94,15%,Marketplace,Cancelled,L. Bastidas,pos_export_2024Q4.csv
+787,SO-10505,2024-10-20,Quentin Quintero,AUD-3004,8,148.88,15%,Marketplace,Cancelled,L. Bastidas,pos_export_2024Q4.csv
+788,SO-10506,2024-01-16,Rebeca Alvarez,ACC-4005,8,15.31,5%,In-Store,Cancelled,S. Guerra,pos_export_2024Q1.csv
+789,SO-10507,2024-09-29,Carlos Trujillo,MON-2004,4,714.57,,In-Store,Completed,M. Rangel,pos_export_2024Q3.csv
+790,SO-10508,2024-04-15,Valeria Quintero,LAP-1001,2,1324.92,10%,Online,Completed,S. Guerra,pos_export_2024Q2.csv
+791,SO-10508,2024-04-15,Valeria Quintero,LAP-1003,1,935.02,,Online,Completed,S. Guerra,pos_export_2024Q2.csv
+792,SO-10509,2024-12-08,Oscar Castillo,NET-5004,2,76.70,5%,Online,Completed,L. Bastidas,pos_export_2024Q4.csv
+793,SO-10510,2025-03-23,Lorena Jimenez,NET-5005,8,35.80,5%,in store,Completed,S. Guerra,pos_export_2025Q1.csv
+794,SO-10510,2025-03-23,Lorena Jimenez,ACC-4006,4,$70.12,,In-Store,Completed,S. Guerra,pos_export_2025Q1.csv
+795,SO-10511,2024-05-07,ULISES LOZANO,MON-2001,2,,10%,marketplace,Completed,A. Molina,pos_export_2024Q2.csv
+796,SO-10512,2024-05-02,Quentin Acosta,MON-2004,3,711.72,,In-Store,Completed,L. Bastidas,pos_export_2024Q2.csv
+797,SO-10513,2024-03-03,Patricia Ortega,LAP-1003,1,972.09,,In-Store,Returned,J. Contreras,pos_export_2024Q1.csv
+798,SO-10513,2024-03-03,Patricia Ortega,ACC-4006,1 ,68.95,5%,In-Store,Returned,J. Contreras,pos_export_2024Q1.csv
+799,SO-10513,2024-03-03,Patricia Ortega,MON-2002,3,293.62,5%,In-Store,Returned,J. Contreras,pos_export_2024Q1.csv
+800,SO-10514,2024-05-08,Beatriz Herrera,ACC-4006,4,69.37,,Online,Completed,S. Guerra,pos_export_2024Q2.csv
+801,SO-10514,2024-05-08,Beatriz Herrera,ACC-4004,2 ,45.79,,Online,Completed,S. Guerra,pos_export_2024Q2.csv
+802,SO-10514,2024-05-08,Beatriz Herrera,ACC-4005,3,15.26,5%,Online,Completed,S. Guerra,pos_export_2024Q2.csv
+803,SO-10515,2024-01-15,Patricia Zambrano,LAP-1004,2,2008.77,,In-Store,Completed,J. Contreras,pos_export_2024Q1.csv
+804,SO-10516,2025-04-04,quentin quintero,ACC-4006,1 ,$69.56,25%,Marketplace,Completed,M. Rangel,pos_export_2025Q2.csv
+805,SO-10516,2025-04-04,Quentin Quintero,NET-5004,1,78.90,,Marketplace,Completed,M. Rangel,pos_export_2025Q2.csv
+806,SO-10516,2025-04-04,Quentin Quintero,NET-5002,1,$97.80,,Marketplace,Completed,M. Rangel,pos_export_2025Q2.csv
+807,so-10517,2024-08-09 ,Eduardo Esquivel,ACC-4002,1,50.04,15%,Marketplace,Completed,S. Guerra,pos_export_2024Q3.csv
+808,SO-10517,2024-08-09,Eduardo Esquivel,AUD-3002,1,193.86,15%,Marketplace,Completed,S. Guerra,pos_export_2024Q3.csv
+809,SO-10518,2024-07-04,Daniela Medina,ACC-4004,1,46.31,,Online,Completed,L. Bastidas,pos_export_2024Q3.csv
+810,SO-10519,2024-09-05,Beatriz Herrera,MON-2004,2 ,690.38,,Marketplace,Completed,J. Contreras,pos_export_2024Q3.csv
+811,SO-10520,2025-06-22,Yolanda Jimenez,LAP-1005,1,$490.64,25%,Partner,Completed,R. Perdomo,pos_export_2025Q2.csv
+812,SO-10520,2025-06-22,Yolanda Jimenez,LAP-1001,2,1268.08,10%,Partner,Completed,R. Perdomo,pos_export_2025Q2.csv
+813,SO-10521,2024-12-12,Rebeca Alvarez,NET-5002,8,100.72,5%,online,Completed,S. Guerra,pos_export_2024Q4.csv
+814,so-10522,2025-06-27,Yolanda Zambrano,ACC-4006,2,70.87,,In-Store,Completed,L. Bastidas,pos_export_2025Q2.csv
+815,SO-10522,2025-06-27,Yolanda Zambrano,MON-2003,2,534.21,15%,In-Store,completed,L. Bastidas,pos_export_2025Q2.csv
+816,SO-10523,2025-02-11,Daniela Ybarra,LAP-1001,3,1327.60,15%,Web,Completed,L. Bastidas,pos_export_2025Q1.csv
+817,SO-10524,2024-10-31,Beatriz Castillo,NET-5003,2,67.81,20%,In-Store,Completed,L. Bastidas,pos_export_2024Q4.csv
+818,so-10525,2025-04-05,Andrea Benitez,AUD-3002,4,195.04,,Marketplace,Completed,M. Rangel,pos_export_2025Q2.csv
+819,SO-10526,2025-06-13,Quentin Quintero,NET-5002,3,100.21,,In-Store, Completed ,R. Perdomo,pos_export_2025Q2.csv
+820,so-10526,2025-06-13,Quentin Quintero,LAP-1001,1,"$1,282.04",15%,In-Store,Completed,R. Perdomo,pos_export_2025Q2.csv
+821,so-10526,2025-06-13,Quentin Quintero,AUD-3002,2,196.96,5%,IN-STORE,Completed,R. Perdomo,pos_export_2025Q2.csv
+822,SO-10527,2024-11-04,Lorena Duarte,NET-5001,2,178.07,20%,Online,Completed,S. Guerra,pos_export_2024Q4.csv
+823,SO-10527,2024-11-04,Lorena Duarte,AUD-3004,1,148.78,5%,ONLINE,Completed,S. Guerra,pos_export_2024Q4.csv
+824,SO-10528,2025-03-30,Marcos Duarte,NET-5005,1,34.40,5%,Marketplace,Completed,L. Bastidas,pos_export_2025Q1.csv
+825,SO-10528,2025-03-30,Marcos Duarte,LAP-1002,2,1775.72,10%,Marketplace,Completed,L. Bastidas,pos_export_2025Q1.csv
+826,SO-10528,2025-03-30,Marcos Duarte,ACC-4001,4,98.52,,Marketplace,Completed,L. Bastidas,pos_export_2025Q1.csv
+827,SO-10529,2024-07-28,Helena Medina,NET-5002,1,96.49,10%, online,Returned,R. Perdomo,pos_export_2024Q3.csv
+828,SO-10530,2024-05-18,Beatriz Castillo,AUD-3003,6,132.69,,ONLINE,Cancelled,M. Rangel,pos_export_2024Q2.csv
+829,SO-10530,2024-05-18,Beatriz Castillo,NET-5003,1,67.53,10%,Online,Cancelled,M. Rangel,pos_export_2024Q2.csv
+830,SO-10531,2024-03-24,Lorena Castillo,LAP-1001,4,1329.77,20%,online,Completed,S. Guerra,pos_export_2024Q1.csv
+831,SO-10532,2024-08-16,Valeria Vargas,ACC-4003,3,120.15,10%,In-Store,COMPLETED,L. Bastidas,pos_export_2024Q3.csv
+832,SO-10533,2024-10-15,Ulises Lozano,AUD-3001,2,86.92,5%,Online,Completed,A. Molina,pos_export_2024Q4.csv
+833,SO-10533,2024-10-15,Ulises Lozano,ACC-4006,4,69.90,,Online,Completed,A. Molina,pos_export_2024Q4.csv
+834,SO-10533,2024-10-15,Ulises Lozano,NET-5004,1,79.40,5%,Online,Completed,A. Molina,pos_export_2024Q4.csv
+835,SO-10534,2024-05-18,Lorena Castillo,AUD-3003,5,127.02,10%,In-Store,Completed,A. Molina,pos_export_2024Q2.csv
+836,SO-10535,2025-05-01,Beatriz Castillo,ACC-4006,3,69.58,10%,Web,Completed,J. Contreras,pos_export_2025Q2.csv
+837,SO-10536,2025-03-30,lorena castillo, mon-2001 ,4 ,174.98,, online,Completed,L. Bastidas,pos_export_2025Q1.csv
+838,SO-10536,2025-03-30,Lorena Castillo,LAP-1001,1,1318.17,,Online,Completed,L. Bastidas,pos_export_2025Q1.csv
+839,SO-10537,2024-09-15 ,Daniela Ybarra,ACC-4006,1,$68.42,10%,Online,Completed,J. Contreras,pos_export_2024Q3.csv
+840,SO-10538,2024-05-23 ,Patricia Zambrano,MON-2002,4,,,In-Store,Completed,A. Molina,pos_export_2024Q2.csv
+841,SO-10539,2024-07-05,Patricia Ortega,ACC-4005,3,15.02,5%,Partner,Completed,S. Guerra,pos_export_2024Q3.csv
+842,so-10540,2025-02-01 ,Valeria Vargas,NET-5001,2,$175.03,15%,Online,Completed,J. Contreras,pos_export_2025Q1.csv
+843,so-10541,2024-09-17,Camila Trujillo,AUD-3004,1,150.78,15%,Online,Completed,L. Bastidas,pos_export_2024Q3.csv
+844,so-10541,2024-09-17,Camila Trujillo,MON-2001,3 ,$179.73,,Online,Completed,L. Bastidas,pos_export_2024Q3.csv
+845,SO-10542,2024-09-23,  Patricia Fuentes   ,MON-2001,1,$180.37,,Online,Completed,S. Guerra,pos_export_2024Q3.csv
+846,SO-10543,2024-09-10,Yolanda Zambrano,AUD-3003,1,130.14,,Online, Completed ,M. Rangel,pos_export_2024Q3.csv
+847,SO-10544,2024-04-23,Helena Medina,ACC-4003,8,116.26,,In-Store,Completed,A. Molina,pos_export_2024Q2.csv
+848,SO-10544,2024-04-23,Helena Medina,NET-5005,1,35.37,5%,In-Store,Completed,A. Molina,pos_export_2024Q2.csv
+849,SO-10544,2024-04-23,helena medina,ACC-4001,1,99.56,,Retail,completed,A. Molina,pos_export_2024Q2.csv
+850,SO-10545,2024-01-05,Patricia Navarro,NET-5005,2,35.31,10%,In-Store,Completed,L. Bastidas,pos_export_2024Q1.csv
+851,SO-10545,2024-01-05,Patricia Navarro,LAP-1002,2,1800.71,,In-Store,Completed,L. Bastidas,pos_export_2024Q1.csv
+852,SO-10545,2024-01-05,Patricia Navarro,AUD-3002,2,197.31,5%,IN-STORE,Completed,L. Bastidas,pos_export_2024Q1.csv
+853,SO-10546,2024-11-06 ,Daniela Ybarra, aud-3002 ,2,$199.33,15%,Partner,Completed,R. Perdomo,pos_export_2024Q4.csv
+854,SO-10547,2025-04-08,Andrea Benitez,MON-2003,2,543.26,15%,In-Store,Completed,M. Rangel,pos_export_2025Q2.csv
+855,SO-10548,2024-12-05,Daniela Ybarra,NET-5002,2,98.17,10%,Partner,Completed,J. Contreras,pos_export_2024Q4.csv
+856,SO-10549,2024-06-24,William Fuentes,LAP-1001,1,1283.51,,Online,Completed,A. Molina,pos_export_2024Q2.csv
+857,SO-10549,2024-06-24,William Fuentes,AUD-3003,3,127.20,20%,Online,Completed,A. Molina,pos_export_2024Q2.csv
+858,SO-10550,2025-01-18,Gabriel Trujillo,AUD-3002,1,202.45,,Marketplace,Completed,L. Bastidas,pos_export_2025Q1.csv
+859,SO-10550,2025-01-18,GABRIEL TRUJILLO,MON-2003,2,516.84,15%,market place,Completed,L. Bastidas,pos_export_2025Q1.csv
+860,SO-10551,2024-11-23,Marcos Duarte,LAP-1003,1,954.47,,Online,Completed,R. Perdomo,pos_export_2024Q4.csv
+861,SO-10551,2024-11-23,Marcos Duarte,AUD-3001,3,90.45,5%,Online,Completed,R. Perdomo,pos_export_2024Q4.csv
+862,SO-10552,2025-01-04,William Fuentes,AUD-3003,1,127.02,,In-Store,Completed,S. Guerra,pos_export_2025Q1.csv
+863,SO-10552,2025-01-04,William Fuentes,NET-5003,1,68.00,,In-Store,Completed,S. Guerra,pos_export_2025Q1.csv
+864,SO-10553,2024-09-24,Valeria Urbina, acc-4006 ,4,66.98,,Marketplace,Completed,M. Rangel,pos_export_2024Q3.csv
+865,SO-10553,2024-09-24,Valeria Urbina,NET-5004,8,$80.37,20%,Marketplace,Completed,M. Rangel,pos_export_2024Q3.csv
+866,SO-10554,2024-01-17 ,Daniela Medina, acc-4003 ,1,$118.73,,Online,Completed,M. Rangel,pos_export_2024Q1.csv
+867,SO-10554,2024-01-17,Daniela Medina,NET-5005,1,34.80,10%,Online,Completed,M. Rangel,pos_export_2024Q1.csv
+868,SO-10555,2024-10-30,Eduardo Esquivel,LAP-1005,2,501.66,15%,Online,Completed,J. Contreras,pos_export_2024Q4.csv
+869,SO-10555,2024-10-30,Eduardo Esquivel,NET-5003,1,69.81,10%,Online,Completed,J. Contreras,pos_export_2024Q4.csv
+870,SO-10556,2024-04-12,William Fuentes,ACC-4005,4,$15.19,,Marketplace,Completed,S. Guerra,pos_export_2024Q2.csv
+871,SO-10557,2024-01-17,Ignacio Trujillo,ACC-4002,6,$50.45,5%,Online,Completed,M. Rangel,pos_export_2024Q1.csv
+872,SO-10557,2024-01-17 ,Ignacio Trujillo, net-5001 ,1 ,181.90,,Online,Completed,M. Rangel,pos_export_2024Q1.csv
+873,so-10558,2024-06-03,Tatiana Herrera,ACC-4004,2,44.04,10%,In-Store,Completed,A. Molina,pos_export_2024Q2.csv
+874,SO-10559,2024-12-31,Julia Cordero,ACC-4004,5,43.90,,In-Store,Completed,L. Bastidas,pos_export_2024Q4.csv
+875,SO-10560,2024-09-24,Marcos Duarte,MON-2002,1,,10%,Online,Completed,R. Perdomo,pos_export_2024Q3.csv
+876,SO-10561,2025-04-21,William Cordero,ACC-4001,3,99.34,10%, online,Completed,A. Molina,pos_export_2025Q2.csv
+877,SO-10561,2025-04-21,  Amara Okonkwo   ,NET-5001,1,$182.47,10%,Online,Completed,A. Molina,pos_export_2025Q2.csv
+878,SO-10562,2025-01-26,Daniela Jimenez,LAP-1004,2,2047.66,,Online,Completed,L. Bastidas,pos_export_2025Q1.csv
+879,SO-10562,2025-01-26,Daniela Jimenez,NET-5002,6,$97.78,,Online,Completed,L. Bastidas,pos_export_2025Q1.csv
+880,SO-10562,2025-01-26,DANIELA JIMENEZ,ACC-4005,4,15.43,15%,Online,Completed,L. Bastidas,pos_export_2025Q1.csv
+881,so-10563,2024-06-15,eduardo esquivel,AUD-3002,4,195.45,,Online,Completed,M. Rangel,pos_export_2024Q2.csv
+882,so-10564,2024-10-12,Oscar Castillo,NET-5005,2,35.37,15%,Partner,Completed,L. Bastidas,pos_export_2024Q4.csv
+883,SO-10565,2025-03-25,Ignacio Escobar,ACC-4001,2,96.32,5%,Marketplace, Completed ,L. Bastidas,pos_export_2025Q1.csv
+884,SO-10566,2024-07-16,  Lorena Jimenez   , mon-2004 ,6,709.85,15%,Online,Completed,R. Perdomo,pos_export_2024Q3.csv
+885,SO-10566,2024-07-16,Lorena Jimenez,NET-5001,1,179.96,,Online,Completed,R. Perdomo,pos_export_2024Q3.csv
+886,SO-10566,2024-07-16,Lorena Jimenez,AUD-3003,4,$129.50,,Online,Completed,R. Perdomo,pos_export_2024Q3.csv
+887,SO-10567,2025-05-07,Diego Bermudez, lap-1004 ,3,2016.70,,Online,Completed,M. Rangel,pos_export_2025Q2.csv
+888,SO-10568,2024-02-01,Valeria Vargas,ACC-4006,8,68.91,10%,In-Store,Completed,M. Rangel,pos_export_2024Q1.csv
+889,SO-10569,2024-12-29 ,Ignacio Vargas,NET-5001,1,182.18,15%,Partner,Completed,J. Contreras,pos_export_2024Q4.csv
+890,SO-10570,2024-04-08,Tatiana Herrera,LAP-1001,3,1267.39,,Online,Completed,J. Contreras,pos_export_2024Q2.csv
+891,SO-10570,2024-04-08,Tatiana Herrera,NET-5005,1,34.26,5%,Online,Completed,J. Contreras,pos_export_2024Q2.csv
+892,so-10570,2024-04-08,Tatiana Herrera,AUD-3002,3,193.77,10%,Online,Completed,J. Contreras,pos_export_2024Q2.csv
+893,SO-10571,2024-09-24,Patricia Navarro,MON-2003,1,542.13,10%,In-Store,Completed,J. Contreras,pos_export_2024Q3.csv
+894,SO-10572,2024-12-23,Yolanda Zambrano,MON-2003,2,522.98,5%,Online,Completed,M. Rangel,pos_export_2024Q4.csv
+895,SO-10572,2024-12-23,Yolanda Zambrano,NET-5005,3,35.00,15%,Online,Completed,M. Rangel,pos_export_2024Q4.csv
+896,SO-10573,2024-02-27,Rebeca Alvarez,LAP-1005,1,485.78,,online,Completed,S. Guerra,pos_export_2024Q1.csv
+897,SO-10574,2024-11-09,Valeria Urbina,ACC-4002,1,47.87,,Partner,Completed,A. Molina,pos_export_2024Q4.csv
+898,SO-10574,2024-11-09,Valeria Urbina,NET-5002,2,96.65,,Partner,Completed,A. Molina,pos_export_2024Q4.csv
+899,SO-10575,2025-04-30,Carlos Bermudez,AUD-3004,5 ,149.14,,In-Store,Completed,A. Molina,pos_export_2025Q2.csv
+900,SO-10576,2024-08-06,Ximena Lozano,MON-2004,1,688.63,,Marketplace,Completed,L. Bastidas,pos_export_2024Q3.csv
+901,so-10170,2024-11-18,Natalia Ibarra,ACC-4003,1,119.48,5%,marketplace,Returned,L. Bastidas,pos_export_2024Q4_rerun.csv
+902,SO-10408,2024-03-14,Carlos Duarte, lap-1004 ,5,1973.30,15%,Web,Completed,M. Rangel,pos_export_2024Q1_rerun.csv
+903,SO-10217,2025-06-15,  Rebeca Alvarez   ,ACC-4006,3,67.68,15%,In-Store,Completed,L. Bastidas,pos_export_2025Q2_rerun.csv
+904,SO-10145,2024-01-15,Patricia Fuentes,NET-5004,2,$80.35,,Online,Completed,M. Rangel,pos_export_2024Q1_rerun.csv
+905,SO-10355,2025-06-30,Carlos Bermudez,MON-2003,1,517.17,10%,In-Store,Completed,M. Rangel,pos_export_2025Q2_rerun.csv
+906,SO-10041,2024-12-23,Julia Cordero,NET-5003,4,69.66,,IN-STORE,Completed,R. Perdomo,pos_export_2024Q4_rerun.csv
+907,SO-10038,2025-03-10,Daniela Jimenez,NET-5001,5,176.49,10%,Marketplace,Completed,L. Bastidas,pos_export_2025Q1_rerun.csv
+908,SO-10133,2024-10-16,Daniela Jimenez,ACC-4005,2,15.21,5%,Online,Cancelled,L. Bastidas,pos_export_2024Q4_rerun.csv
+909,SO-10022,2024-07-14,Carlos Lozano,ACC-4005,2 ,14.75,,Web,Completed,J. Contreras,pos_export_2024Q3_rerun.csv
+910,so-10443,2024-09-17,Quentin Acosta,LAP-1002,1,1791.02,,In-Store,Completed,S. Guerra,pos_export_2024Q3_rerun.csv
+911,SO-10335,2024-10-18,Beatriz Herrera,NET-5004,2,80.93,5%,instore,Completed,L. Bastidas,pos_export_2024Q4_rerun.csv
+912,SO-10014,2024-10-16,Kevin Benitez,ACC-4001,6,99.18,10%,Online,Completed,A. Molina,pos_export_2024Q4_rerun.csv

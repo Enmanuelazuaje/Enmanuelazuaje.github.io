@@ -1,0 +1,58 @@
+name: Django CI
+
+# Every push and pull request installs the service, runs migrations, runs the
+# full test suite, and verifies the admin site is reachable. A change that
+# breaks a business rule fails the check before it can be merged.
+
+on:
+  push:
+    branches: [main]
+    paths: ['recruiting-analytics/7_Django_Recruiting_Service/**', '.github/workflows/django_ci.yml']
+  pull_request:
+    paths: ['recruiting-analytics/7_Django_Recruiting_Service/**', '.github/workflows/django_ci.yml']
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: recruiting-analytics/7_Django_Recruiting_Service
+
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ['3.11', '3.12']
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Django system check
+        run: python manage.py check
+
+      - name: Check for missing migrations
+        run: python manage.py makemigrations --check --dry-run
+
+      - name: Run test suite
+        run: pytest -v
+
+      - name: Verify migrations apply cleanly and the admin site loads
+        run: |
+          python manage.py migrate
+          python -c "
+          import django, os
+          os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'config.settings')
+          django.setup()
+          from django.test import Client
+          r = Client().get('/admin/login/')
+          assert r.status_code == 200
+          print('Admin site OK')
+          "

@@ -1,0 +1,16 @@
+category,product_id,product_name,net_revenue,units_sold,rank_in_category,pct_of_category
+Books,P232,Books item 32,6050.39,214,1,10.4
+Books,P210,Books item 10,5431.77,223,2,9.4
+Books,P207,Books item 07,4865.93,225,3,8.4
+Clothing,P233,Clothing item 33,17486.89,218,1,21.8
+Clothing,P209,Clothing item 09,15990.97,240,2,20.0
+Clothing,P216,Clothing item 16,13948.05,255,3,17.4
+Electronics,P217,Electronics item 17,132432.02,213,1,17.6
+Electronics,P204,Electronics item 04,129629.78,239,2,17.2
+Electronics,P235,Electronics item 35,95114.31,187,3,12.6
+Home,P201,Home item 01,23665.48,199,1,24.2
+Home,P234,Home item 34,20732.66,209,2,21.2
+Home,P237,Home item 37,19550.29,229,3,20.0
+Sports,P214,Sports item 14,37641.25,278,1,16.0
+Sports,P212,Sports item 12,34471.91,236,2,14.6
+Sports,P211,Sports item 11,32899.11,239,3,13.9

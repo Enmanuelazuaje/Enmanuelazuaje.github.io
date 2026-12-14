@@ -1,0 +1,15 @@
+# Apps de uso personal — solo en esta PC, no publicar
+pulso.html
+pulso-manifest.json
+pulso-sw.js
+icons/
+
+# Documentos personales — nunca subir a un repo público
+Hojas de Vida/
+
+# Configuración local de Claude Code
+.claude/
+
+# Python cache
+__pycache__/
+*.pyc
