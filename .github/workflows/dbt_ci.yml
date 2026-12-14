@@ -40,7 +40,7 @@ jobs:
 
       - name: Publish run artifacts
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: dbt-target
           path: recruiting-analytics/5_dbt_Analytics_Engineering/target/
