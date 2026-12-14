@@ -39,6 +39,21 @@ A self-contained portfolio plus **thirteen** interactive builds — **no framewo
 | [`recruiting-analytics/6_FastAPI_Recruiting_Service`](recruiting-analytics/6_FastAPI_Recruiting_Service/) | FastAPI, pytest | REST service with tests and CI |
 | [`recruiting-analytics/7_Django_Recruiting_Service`](recruiting-analytics/7_Django_Recruiting_Service/) | Django REST, pytest | Same domain as a Django service, with migrations check and CI |
 
+## 🧰 Engineering projects — 8 languages, all tested in CI
+
+[![Engineering projects CI](https://github.com/Enmanuelazuaje/Enmanuelazuaje.github.io/actions/workflows/polyglot_ci.yml/badge.svg)](https://github.com/Enmanuelazuaje/Enmanuelazuaje.github.io/actions/workflows/polyglot_ci.yml)
+
+| Folder | Language | What it does |
+|--------|----------|--------------|
+| [`java-data-quality-validator`](engineering-projects/java-data-quality-validator/) | Java | Rule-based CSV data-quality checks with a pass-rate report |
+| [`typescript-kpi-toolkit`](engineering-projects/typescript-kpi-toolkit/) | TypeScript | Typed KPI functions for dashboards (growth, CAGR, margins, percentiles, GROUP BY) |
+| [`go-log-aggregator`](engineering-projects/go-log-aggregator/) | Go | Concurrent access-log analysis: p95 latency, error rate, top endpoints |
+| [`cpp-anomaly-detector`](engineering-projects/cpp-anomaly-detector/) | C++ | Spike/drop detection on business time series with O(1) rolling stats |
+| [`csharp-financial-kpis`](engineering-projects/csharp-financial-kpis/) | C# | P&L, EBITDA, budget variance, cash runway, NPV and IRR |
+| [`r-sales-statistics`](engineering-projects/r-sales-statistics/) | R | Marketing ROI regression, t-test, ANOVA, prediction intervals |
+| [`kotlin-demand-forecast`](engineering-projects/kotlin-demand-forecast/) | Kotlin | Holt forecasting with auto-tuning and hold-out backtest |
+| [`automation-scripts`](engineering-projects/automation-scripts/) | Bash · PowerShell | One-command test runner and a cross-platform CSV profiler |
+
 ## 🛠 Tech
 
 - Plain **HTML / CSS / JavaScript** — zero libraries.

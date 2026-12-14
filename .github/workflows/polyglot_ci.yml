@@ -1,0 +1,128 @@
+name: Engineering projects CI
+
+on:
+  push:
+    branches: [main]
+    paths: ['engineering-projects/**', '.github/workflows/polyglot_ci.yml']
+  pull_request:
+    paths: ['engineering-projects/**', '.github/workflows/polyglot_ci.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  java:
+    name: Java · data-quality-validator
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: engineering-projects/java-data-quality-validator
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: '17' }
+      - run: javac -Xlint:all -d out src/*.java
+      - run: java -cp out DataQualityValidatorTest
+      - run: java -cp out DataQualityValidator data/customers.csv
+
+  typescript:
+    name: TypeScript · kpi-toolkit
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: engineering-projects/typescript-kpi-toolkit
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - run: npm ci
+      - run: npm test
+
+  go:
+    name: Go · log-aggregator
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: engineering-projects/go-log-aggregator
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with: { go-version: '1.22', cache: false }
+      - run: go vet ./...
+      - run: go test -race -v ./...
+      - run: go run . -file data/access.log
+
+  cpp:
+    name: C++ · anomaly-detector
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: engineering-projects/cpp-anomaly-detector
+    steps:
+      - uses: actions/checkout@v4
+      - run: cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
+      - run: cmake --build build
+      - run: ctest --test-dir build --output-on-failure
+      - run: ./build/anomaly_detector data/daily_orders.csv
+
+  csharp:
+    name: C# · financial-kpis
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: engineering-projects/csharp-financial-kpis
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with: { dotnet-version: '8.0.x' }
+      - run: dotnet test tests/FinancialKpis.Tests --logger "console;verbosity=normal"
+
+  r:
+    name: R · sales-statistics
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: engineering-projects/r-sales-statistics
+    steps:
+      - uses: actions/checkout@v4
+      - uses: r-lib/actions/setup-r@v2
+      - run: Rscript tests/test_stats_functions.R
+      - run: Rscript analysis.R
+
+  kotlin:
+    name: Kotlin · demand-forecast
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: engineering-projects/kotlin-demand-forecast
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: '17' }
+      - name: Install Kotlin compiler
+        run: |
+          curl -fsSL -o /tmp/kotlinc.zip https://github.com/JetBrains/kotlin/releases/download/v2.0.21/kotlin-compiler-2.0.21.zip
+          unzip -q /tmp/kotlinc.zip -d /tmp
+          echo "/tmp/kotlinc/bin" >> "$GITHUB_PATH"
+      - run: kotlinc src/Forecast.kt -include-runtime -d forecast.jar
+      - run: java -jar forecast.jar --test
+      - run: java -jar forecast.jar data/monthly_demand.csv
+
+  scripts:
+    name: Bash & PowerShell · automation-scripts
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: engineering-projects/automation-scripts
+    steps:
+      - uses: actions/checkout@v4
+      - name: ShellCheck
+        run: shellcheck -S warning run_all_tests.sh
+      - name: PowerShell tests
+        shell: pwsh
+        run: ./tests/Test-DataProfile.ps1

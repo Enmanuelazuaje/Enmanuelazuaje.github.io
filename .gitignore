@@ -13,3 +13,14 @@ Hojas de Vida/
 # Python cache
 __pycache__/
 *.pyc
+
+# Build outputs of engineering-projects
+node_modules/
+dist/
+out/
+build/
+bin/
+obj/
+*.jar
+engineering-projects/cpp-anomaly-detector/test_anomaly*
+engineering-projects/r-sales-statistics/outputs/

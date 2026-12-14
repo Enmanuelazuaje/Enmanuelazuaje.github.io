@@ -1,0 +1,15 @@
+{
+  "name": "typescript-kpi-toolkit",
+  "version": "1.0.0",
+  "description": "Typed, dependency-free KPI functions for dashboards: growth, CAGR, margins, moving averages, percentiles and GROUP BY.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "tsc",
+    "test": "tsc && node --test \"dist/**/*.test.js\""
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0"
+  }
+}

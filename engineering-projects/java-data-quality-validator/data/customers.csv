@@ -1,0 +1,13 @@
+customer_id,email,age,signup_date,lifetime_value
+C001,ana.gomez@mail.com,34,2024-01-10,1250.50
+C002,luis.perez@mail.com,41,2024-01-15,880.00
+C003,maria.rojas@mail,29,2024-02-02,430.75
+C004,carlos.diaz@mail.com,16,2024-02-11,120.00
+C005,sofia.lopez@mail.com,37,2024-02-30,2100.00
+C002,duplicate.id@mail.com,45,2024-03-01,99.90
+,no.id@mail.com,52,2024-03-05,640.00
+C008,,33,2024-03-09,310.20
+C009,"valentina, v@mail.com",27,2024-03-12,75.00
+C010,jorge.mora@mail.com,61,2024-03-20,-40.00
+C011,paula.ruiz@mail.com,38,2024-04-01,1520.00
+C012,andres.silva@mail.com,abc,2024-04-07,980.00
