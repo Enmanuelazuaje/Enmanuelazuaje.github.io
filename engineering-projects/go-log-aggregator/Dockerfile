@@ -2,7 +2,7 @@
 # Multi-stage build: compile with the full Go toolchain, ship only a static binary.
 # Final image is ~7 MB, has no shell or package manager, and runs as a non-root user.
 
-FROM golang:1.22-alpine AS build
+FROM golang:1.27-alpine AS build
 WORKDIR /src
 COPY go.mod ./
 RUN go mod download
