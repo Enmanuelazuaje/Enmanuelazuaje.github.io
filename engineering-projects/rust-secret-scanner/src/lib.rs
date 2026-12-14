@@ -52,7 +52,7 @@ pub fn redact(s: &str) -> String {
 }
 
 fn is_token_char(c: char) -> bool {
-    c.is_ascii_alphanumeric() || matches!(c, '_' | '-' | '/' | '+' | '=' | '.')
+    c.is_ascii_alphanumeric() || matches!(c, '_' | '-' | '/' | '+' | '.')
 }
 
 fn tokens(line: &str) -> impl Iterator<Item = &str> {
