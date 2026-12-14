@@ -48,7 +48,7 @@ pub fn redact(s: &str) -> String {
         return "*".repeat(n);
     }
     let head: String = s.chars().take(4).collect();
-    format!("{}{}", head, "*".repeat(n - 4))
+    format!("{head}{}", "*".repeat(n - 4))
 }
 
 fn is_token_char(c: char) -> bool {
@@ -240,7 +240,7 @@ mod tests {
 
     #[test]
     fn ignore_marker_suppresses_a_line() {
-        let line = format!("{} # {}", fake_aws(), IGNORE_MARKER);
+        let line = format!("{} # {IGNORE_MARKER}", fake_aws());
         assert!(rules(&line).is_empty());
     }
 

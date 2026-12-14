@@ -82,11 +82,12 @@ jobs:
       - uses: actions/checkout@v4
       - uses: dtolnay/rust-toolchain@stable
         with: { components: clippy }
-      - name: clippy and tests
+      - name: clippy
         working-directory: engineering-projects/rust-secret-scanner
-        run: |
-          cargo clippy --all-targets -- -D warnings
-          cargo test
+        run: cargo clippy --all-targets -- -D warnings
+      - name: tests
+        working-directory: engineering-projects/rust-secret-scanner
+        run: cargo test
       - name: Scan this repository for leaked secrets
         run: cargo run --release --manifest-path engineering-projects/rust-secret-scanner/Cargo.toml -- .
 
