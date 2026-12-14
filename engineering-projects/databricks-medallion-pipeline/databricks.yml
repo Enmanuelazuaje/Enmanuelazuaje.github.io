@@ -1,0 +1,42 @@
+# Databricks Asset Bundle: deploys the notebook as a scheduled job.
+#   databricks bundle validate
+#   databricks bundle deploy -t dev
+#   databricks bundle run orders_medallion -t dev
+bundle:
+  name: orders-medallion
+
+resources:
+  jobs:
+    orders_medallion:
+      name: orders-medallion-${bundle.target}
+      schedule:
+        quartz_cron_expression: "0 0 6 * * ?"   # every day at 06:00
+        timezone_id: America/Bogota
+      email_notifications:
+        on_failure: []
+      tasks:
+        - task_key: medallion
+          notebook_task:
+            notebook_path: ./notebooks/medallion_job.py
+            base_parameters:
+              catalog: ${var.catalog}
+              schema: retail
+          environment_key: default
+      environments:
+        - environment_key: default
+          spec:
+            client: "1"
+
+variables:
+  catalog:
+    description: Unity Catalog catalog to write to
+    default: main
+
+targets:
+  dev:
+    mode: development
+    default: true
+  prod:
+    mode: production
+    variables:
+      catalog: prod

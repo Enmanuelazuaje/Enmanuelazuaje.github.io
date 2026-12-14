@@ -24,3 +24,10 @@ obj/
 *.jar
 engineering-projects/cpp-anomaly-detector/test_anomaly*
 engineering-projects/r-sales-statistics/outputs/
+
+# Rust / Terraform build output
+target/
+.terraform/
+.terraform.lock.hcl
+engineering-projects/gcp-serverless-etl/terraform/build/
+*.db

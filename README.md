@@ -39,20 +39,27 @@ A self-contained portfolio plus **thirteen** interactive builds — **no framewo
 | [`recruiting-analytics/6_FastAPI_Recruiting_Service`](recruiting-analytics/6_FastAPI_Recruiting_Service/) | FastAPI, pytest | REST service with tests and CI |
 | [`recruiting-analytics/7_Django_Recruiting_Service`](recruiting-analytics/7_Django_Recruiting_Service/) | Django REST, pytest | Same domain as a Django service, with migrations check and CI |
 
-## 🧰 Engineering projects — 8 languages, all tested in CI
+## 🧰 Engineering projects — 9 languages, cloud, AI & security, tested in CI
 
-[![Engineering projects CI](https://github.com/Enmanuelazuaje/Enmanuelazuaje.github.io/actions/workflows/polyglot_ci.yml/badge.svg)](https://github.com/Enmanuelazuaje/Enmanuelazuaje.github.io/actions/workflows/polyglot_ci.yml)
+[![Engineering projects CI](https://github.com/Enmanuelazuaje/Enmanuelazuaje.github.io/actions/workflows/polyglot_ci.yml/badge.svg)](https://github.com/Enmanuelazuaje/Enmanuelazuaje.github.io/actions/workflows/polyglot_ci.yml) [![Data, Cloud, AI & Security CI](https://github.com/Enmanuelazuaje/Enmanuelazuaje.github.io/actions/workflows/platform_ci.yml/badge.svg)](https://github.com/Enmanuelazuaje/Enmanuelazuaje.github.io/actions/workflows/platform_ci.yml) [![CodeQL](https://github.com/Enmanuelazuaje/Enmanuelazuaje.github.io/actions/workflows/codeql.yml/badge.svg)](https://github.com/Enmanuelazuaje/Enmanuelazuaje.github.io/actions/workflows/codeql.yml)
 
 | Folder | Language | What it does |
 |--------|----------|--------------|
 | [`java-data-quality-validator`](engineering-projects/java-data-quality-validator/) | Java | Rule-based CSV data-quality checks with a pass-rate report |
 | [`typescript-kpi-toolkit`](engineering-projects/typescript-kpi-toolkit/) | TypeScript | Typed KPI functions for dashboards (growth, CAGR, margins, percentiles, GROUP BY) |
-| [`go-log-aggregator`](engineering-projects/go-log-aggregator/) | Go | Concurrent access-log analysis: p95 latency, error rate, top endpoints |
+| [`go-log-aggregator`](engineering-projects/go-log-aggregator/) | Go · Docker | Concurrent access-log analysis: p95 latency, error rate, top endpoints |
 | [`cpp-anomaly-detector`](engineering-projects/cpp-anomaly-detector/) | C++ | Spike/drop detection on business time series with O(1) rolling stats |
 | [`csharp-financial-kpis`](engineering-projects/csharp-financial-kpis/) | C# | P&L, EBITDA, budget variance, cash runway, NPV and IRR |
 | [`r-sales-statistics`](engineering-projects/r-sales-statistics/) | R | Marketing ROI regression, t-test, ANOVA, prediction intervals |
 | [`kotlin-demand-forecast`](engineering-projects/kotlin-demand-forecast/) | Kotlin | Holt forecasting with auto-tuning and hold-out backtest |
 | [`automation-scripts`](engineering-projects/automation-scripts/) | Bash · PowerShell | One-command test runner and a cross-platform CSV profiler |
+| [`databricks-medallion-pipeline`](engineering-projects/databricks-medallion-pipeline/) | Databricks · PySpark · Delta | Orders pipeline bronze → silver → gold |
+| [`gcp-serverless-etl`](engineering-projects/gcp-serverless-etl/) | GCP · Cloud Functions · BigQuery · Terraform | CSV upload → validated rows in BigQuery |
+| [`power-query-data-cleaning`](engineering-projects/power-query-data-cleaning/) | Power Query (M) | Clean messy Excel / Power BI exports |
+| [`looker-studio-marketing`](engineering-projects/looker-studio-marketing/) | Looker Studio · BigQuery SQL | GA4 marketing dashboard data model |
+| [`ai-text-to-sql`](engineering-projects/ai-text-to-sql/) | Python · Claude API | Ask the database in plain English or Spanish |
+| [`security-threat-detector`](engineering-projects/security-threat-detector/) | Python · Cybersecurity | Detect attacks in auth & firewall logs |
+| [`rust-secret-scanner`](engineering-projects/rust-secret-scanner/) | Rust · Cybersecurity | Catch leaked keys before they go public |
 
 ## 🛠 Tech
 

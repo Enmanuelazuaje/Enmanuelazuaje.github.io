@@ -10,7 +10,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 
 # Fine for a portfolio project run locally / in CI. A real deployment reads
 # this from an environment variable and never commits it.
-SECRET_KEY = "django-insecure-portfolio-demo-only-not-for-production"
+SECRET_KEY = "django-insecure-portfolio-demo-only-not-for-production"  # public demo placeholder, secret-scan:ignore
 
 DEBUG = True
 ALLOWED_HOSTS: list[str] = ["*"]

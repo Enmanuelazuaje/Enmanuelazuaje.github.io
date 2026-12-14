@@ -1,0 +1,18 @@
+[package]
+name = "secret_scanner"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.80"
+description = "Finds leaked credentials (cloud keys, API tokens, private keys, JWTs, high-entropy secrets) in source trees."
+license = "MIT"
+
+[lib]
+path = "src/lib.rs"
+
+[[bin]]
+name = "secret-scanner"
+path = "src/main.rs"
+
+[profile.release]
+lto = true
+strip = true

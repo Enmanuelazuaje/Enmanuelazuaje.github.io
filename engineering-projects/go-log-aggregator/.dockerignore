@@ -1,0 +1,4 @@
+*
+!go.mod
+!*.go
+!data/access.log

@@ -1,0 +1,100 @@
+name: Data, Cloud, AI & Security CI
+
+on:
+  push:
+    branches: [main]
+    paths: ['engineering-projects/**', 'recruiting-analytics/**', '.github/workflows/platform_ci.yml']
+  pull_request:
+    paths: ['engineering-projects/**', 'recruiting-analytics/**', '.github/workflows/platform_ci.yml']
+
+permissions:
+  contents: read
+
+jobs:
+  databricks:
+    name: Databricks · PySpark medallion
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: engineering-projects/databricks-medallion-pipeline
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: '17' }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: pip install -r requirements-dev.txt
+      - run: pytest -v
+
+  gcp:
+    name: GCP · Cloud Function + Terraform
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: engineering-projects/gcp-serverless-etl
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install pytest
+      - run: pytest -v
+        working-directory: engineering-projects/gcp-serverless-etl/function
+      - uses: hashicorp/setup-terraform@v3
+      - run: terraform fmt -check -recursive
+        working-directory: engineering-projects/gcp-serverless-etl/terraform
+      - run: terraform init -backend=false
+        working-directory: engineering-projects/gcp-serverless-etl/terraform
+      - run: terraform validate
+        working-directory: engineering-projects/gcp-serverless-etl/terraform
+
+  ai:
+    name: AI · Claude text-to-SQL
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: engineering-projects/ai-text-to-sql
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install -r requirements.txt pytest
+      - run: python -c "import text_to_sql"      # imports cleanly with the real SDK installed
+      - run: pytest -v                            # offline: fake Claude client, no API key needed
+
+  threat-detector:
+    name: Security · threat detector
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: engineering-projects/security-threat-detector
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install pytest
+      - run: pytest -v
+      - run: python detector.py data/security_events.jsonl
+
+  secret-scanner:
+    name: Security · Rust secret scanner
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with: { components: clippy }
+      - name: clippy and tests
+        working-directory: engineering-projects/rust-secret-scanner
+        run: |
+          cargo clippy --all-targets -- -D warnings
+          cargo test
+      - name: Scan this repository for leaked secrets
+        run: cargo run --release --manifest-path engineering-projects/rust-secret-scanner/Cargo.toml -- .
+
+  docker:
+    name: Docker · Go image
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t log-aggregator engineering-projects/go-log-aggregator
+      - run: docker run --rm log-aggregator
+      - run: docker image ls log-aggregator --format '{{.Repository}} {{.Size}}'

@@ -1,0 +1,866 @@
+{"ts": "2026-05-04T08:00:02Z", "event": "conn", "src_ip": "10.0.3.18", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T08:00:04Z", "event": "conn", "src_ip": "10.0.2.168", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T08:00:19Z", "event": "auth", "src_ip": "10.0.4.210", "user": "maria", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T08:00:27Z", "event": "conn", "src_ip": "10.0.3.187", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T08:01:36Z", "event": "conn", "src_ip": "10.0.2.204", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T08:01:48Z", "event": "conn", "src_ip": "10.0.3.210", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T08:01:58Z", "event": "auth", "src_ip": "10.0.1.200", "user": "maria", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T08:02:35Z", "event": "conn", "src_ip": "10.0.1.199", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T08:02:43Z", "event": "conn", "src_ip": "10.0.3.233", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T08:02:56Z", "event": "conn", "src_ip": "10.0.2.68", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T08:03:48Z", "event": "auth", "src_ip": "10.0.4.205", "user": "paula", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T08:04:49Z", "event": "auth", "src_ip": "10.0.2.218", "user": "paula", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T08:05:08Z", "event": "auth", "src_ip": "10.0.1.183", "user": "jorge", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T08:05:21Z", "event": "conn", "src_ip": "10.0.4.38", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T08:05:51Z", "event": "auth", "src_ip": "10.0.3.248", "user": "andres", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T08:06:17Z", "event": "conn", "src_ip": "10.0.3.57", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T08:08:15Z", "event": "auth", "src_ip": "10.0.4.78", "user": "paula", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T08:08:20Z", "event": "conn", "src_ip": "10.0.4.219", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T08:08:24Z", "event": "conn", "src_ip": "10.0.1.65", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T08:09:21Z", "event": "conn", "src_ip": "10.0.4.175", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T08:10:22Z", "event": "auth", "src_ip": "10.0.3.124", "user": "ana", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T08:12:43Z", "event": "conn", "src_ip": "10.0.1.60", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T08:14:24Z", "event": "conn", "src_ip": "10.0.3.112", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T08:15:12Z", "event": "auth", "src_ip": "10.0.2.224", "user": "ana", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T08:15:45Z", "event": "auth", "src_ip": "10.0.2.195", "user": "sofia", "result": "fail", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T08:16:04Z", "event": "conn", "src_ip": "10.0.1.99", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T08:18:09Z", "event": "conn", "src_ip": "10.0.2.13", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T08:19:47Z", "event": "auth", "src_ip": "10.0.2.230", "user": "maria", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T08:22:38Z", "event": "auth", "src_ip": "10.0.3.175", "user": "maria", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T08:23:12Z", "event": "auth", "src_ip": "10.0.3.66", "user": "andres", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T08:23:15Z", "event": "auth", "src_ip": "10.0.4.40", "user": "sofia", "result": "fail", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T08:23:18Z", "event": "auth", "src_ip": "10.0.3.137", "user": "jorge", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T08:23:43Z", "event": "auth", "src_ip": "10.0.1.227", "user": "sofia", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T08:24:22Z", "event": "conn", "src_ip": "10.0.1.237", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T08:24:29Z", "event": "auth", "src_ip": "10.0.4.116", "user": "sofia", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T08:25:04Z", "event": "auth", "src_ip": "10.0.4.25", "user": "luis", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T08:25:06Z", "event": "conn", "src_ip": "10.0.4.36", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T08:25:15Z", "event": "conn", "src_ip": "10.0.3.124", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T08:25:36Z", "event": "auth", "src_ip": "10.0.3.173", "user": "paula", "result": "fail", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T08:26:12Z", "event": "conn", "src_ip": "10.0.1.53", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T08:26:27Z", "event": "conn", "src_ip": "10.0.1.207", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T08:28:18Z", "event": "conn", "src_ip": "10.0.4.30", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T08:28:43Z", "event": "conn", "src_ip": "10.0.3.28", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T08:30:01Z", "event": "auth", "src_ip": "10.0.2.30", "user": "andres", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T08:30:19Z", "event": "conn", "src_ip": "10.0.4.186", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T08:30:40Z", "event": "conn", "src_ip": "10.0.3.80", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T08:31:18Z", "event": "auth", "src_ip": "10.0.3.157", "user": "maria", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T08:31:32Z", "event": "auth", "src_ip": "10.0.3.80", "user": "maria", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T08:32:07Z", "event": "auth", "src_ip": "10.0.4.97", "user": "maria", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T08:32:42Z", "event": "auth", "src_ip": "10.0.3.208", "user": "maria", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T08:33:05Z", "event": "auth", "src_ip": "10.0.1.6", "user": "ana", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T08:33:52Z", "event": "auth", "src_ip": "10.0.3.123", "user": "maria", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T08:35:52Z", "event": "conn", "src_ip": "10.0.1.63", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T08:36:45Z", "event": "auth", "src_ip": "10.0.4.231", "user": "maria", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T08:37:05Z", "event": "conn", "src_ip": "10.0.1.191", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T08:37:22Z", "event": "auth", "src_ip": "10.0.4.80", "user": "maria", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T08:39:59Z", "event": "conn", "src_ip": "10.0.4.15", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T08:40:40Z", "event": "conn", "src_ip": "10.0.3.95", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T08:41:17Z", "event": "auth", "src_ip": "10.0.4.42", "user": "luis", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T08:42:53Z", "event": "conn", "src_ip": "10.0.3.53", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T08:45:59Z", "event": "conn", "src_ip": "10.0.4.131", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T08:46:21Z", "event": "conn", "src_ip": "10.0.3.82", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T08:46:32Z", "event": "auth", "src_ip": "10.0.1.124", "user": "andres", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T08:46:33Z", "event": "auth", "src_ip": "10.0.4.70", "user": "luis", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T08:46:38Z", "event": "auth", "src_ip": "10.0.4.21", "user": "sofia", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T08:46:43Z", "event": "auth", "src_ip": "10.0.1.89", "user": "sofia", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T08:48:04Z", "event": "auth", "src_ip": "10.0.1.111", "user": "maria", "result": "fail", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T08:48:21Z", "event": "auth", "src_ip": "10.0.2.101", "user": "ana", "result": "fail", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T08:49:05Z", "event": "conn", "src_ip": "10.0.4.185", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T08:50:45Z", "event": "auth", "src_ip": "10.0.4.59", "user": "sofia", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T08:50:53Z", "event": "auth", "src_ip": "10.0.1.45", "user": "luis", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T08:51:44Z", "event": "conn", "src_ip": "10.0.1.50", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T08:51:58Z", "event": "auth", "src_ip": "10.0.3.118", "user": "maria", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T08:52:37Z", "event": "auth", "src_ip": "10.0.4.121", "user": "paula", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T08:53:04Z", "event": "conn", "src_ip": "10.0.4.63", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T08:53:19Z", "event": "auth", "src_ip": "10.0.2.241", "user": "luis", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T08:53:54Z", "event": "auth", "src_ip": "10.0.1.125", "user": "paula", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T08:53:57Z", "event": "conn", "src_ip": "10.0.4.11", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T08:54:53Z", "event": "conn", "src_ip": "10.0.1.54", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T08:55:03Z", "event": "conn", "src_ip": "10.0.3.17", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T08:55:27Z", "event": "auth", "src_ip": "10.0.1.183", "user": "andres", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T08:55:59Z", "event": "auth", "src_ip": "10.0.1.117", "user": "sofia", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T08:56:06Z", "event": "conn", "src_ip": "10.0.4.118", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T08:57:07Z", "event": "auth", "src_ip": "10.0.4.130", "user": "jorge", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T08:59:45Z", "event": "auth", "src_ip": "10.0.4.137", "user": "jorge", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T09:00:00Z", "event": "auth", "src_ip": "203.0.113.77", "user": "root", "result": "fail", "country": null, "lat": null, "lon": null}
+{"ts": "2026-05-04T09:00:14Z", "event": "auth", "src_ip": "203.0.113.77", "user": "root", "result": "fail", "country": null, "lat": null, "lon": null}
+{"ts": "2026-05-04T09:00:20Z", "event": "conn", "src_ip": "10.0.2.144", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T09:00:27Z", "event": "conn", "src_ip": "10.0.4.228", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T09:00:28Z", "event": "auth", "src_ip": "203.0.113.77", "user": "root", "result": "fail", "country": null, "lat": null, "lon": null}
+{"ts": "2026-05-04T09:00:42Z", "event": "auth", "src_ip": "203.0.113.77", "user": "root", "result": "fail", "country": null, "lat": null, "lon": null}
+{"ts": "2026-05-04T09:00:56Z", "event": "auth", "src_ip": "203.0.113.77", "user": "root", "result": "fail", "country": null, "lat": null, "lon": null}
+{"ts": "2026-05-04T09:01:10Z", "event": "auth", "src_ip": "203.0.113.77", "user": "root", "result": "fail", "country": null, "lat": null, "lon": null}
+{"ts": "2026-05-04T09:01:24Z", "event": "conn", "src_ip": "10.0.4.69", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T09:01:24Z", "event": "auth", "src_ip": "203.0.113.77", "user": "root", "result": "fail", "country": null, "lat": null, "lon": null}
+{"ts": "2026-05-04T09:01:38Z", "event": "auth", "src_ip": "203.0.113.77", "user": "root", "result": "fail", "country": null, "lat": null, "lon": null}
+{"ts": "2026-05-04T09:01:52Z", "event": "auth", "src_ip": "203.0.113.77", "user": "root", "result": "fail", "country": null, "lat": null, "lon": null}
+{"ts": "2026-05-04T09:02:11Z", "event": "conn", "src_ip": "10.0.4.159", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T09:03:26Z", "event": "conn", "src_ip": "10.0.2.38", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T09:06:00Z", "event": "auth", "src_ip": "10.0.4.121", "user": "jorge", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T09:06:09Z", "event": "conn", "src_ip": "10.0.2.161", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T09:06:46Z", "event": "auth", "src_ip": "10.0.3.224", "user": "paula", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T09:08:15Z", "event": "auth", "src_ip": "10.0.3.62", "user": "sofia", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T09:08:39Z", "event": "conn", "src_ip": "10.0.1.7", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T09:09:33Z", "event": "auth", "src_ip": "10.0.2.74", "user": "maria", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T09:09:56Z", "event": "conn", "src_ip": "10.0.2.196", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T09:12:14Z", "event": "auth", "src_ip": "10.0.2.28", "user": "jorge", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T09:12:45Z", "event": "auth", "src_ip": "10.0.4.231", "user": "sofia", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T09:13:04Z", "event": "auth", "src_ip": "10.0.3.189", "user": "luis", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T09:13:11Z", "event": "conn", "src_ip": "10.0.2.65", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T09:13:41Z", "event": "conn", "src_ip": "10.0.3.202", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T09:14:03Z", "event": "auth", "src_ip": "10.0.3.174", "user": "ana", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T09:14:15Z", "event": "auth", "src_ip": "10.0.4.55", "user": "andres", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T09:14:55Z", "event": "auth", "src_ip": "10.0.1.185", "user": "andres", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T09:16:54Z", "event": "conn", "src_ip": "10.0.4.67", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T09:17:15Z", "event": "conn", "src_ip": "10.0.2.101", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T09:18:07Z", "event": "auth", "src_ip": "10.0.3.110", "user": "jorge", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T09:18:23Z", "event": "conn", "src_ip": "10.0.3.100", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T09:19:30Z", "event": "conn", "src_ip": "10.0.4.202", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T09:20:28Z", "event": "conn", "src_ip": "10.0.2.153", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T09:20:31Z", "event": "auth", "src_ip": "10.0.1.65", "user": "ana", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T09:20:36Z", "event": "auth", "src_ip": "10.0.4.111", "user": "luis", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T09:21:38Z", "event": "auth", "src_ip": "10.0.2.192", "user": "maria", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T09:22:15Z", "event": "auth", "src_ip": "10.0.1.39", "user": "ana", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T09:23:33Z", "event": "auth", "src_ip": "10.0.4.9", "user": "ana", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T09:24:03Z", "event": "conn", "src_ip": "10.0.2.3", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T09:24:04Z", "event": "conn", "src_ip": "10.0.1.155", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T09:24:21Z", "event": "conn", "src_ip": "10.0.3.90", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T09:24:28Z", "event": "conn", "src_ip": "10.0.2.48", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T09:24:41Z", "event": "auth", "src_ip": "10.0.1.32", "user": "jorge", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T09:26:25Z", "event": "auth", "src_ip": "10.0.1.213", "user": "paula", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T09:27:10Z", "event": "auth", "src_ip": "10.0.4.158", "user": "ana", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T09:27:17Z", "event": "conn", "src_ip": "10.0.2.26", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T09:28:21Z", "event": "auth", "src_ip": "10.0.4.61", "user": "jorge", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T09:29:04Z", "event": "auth", "src_ip": "10.0.2.84", "user": "luis", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T09:29:05Z", "event": "auth", "src_ip": "10.0.1.111", "user": "ana", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T09:30:26Z", "event": "auth", "src_ip": "10.0.4.183", "user": "andres", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T09:30:54Z", "event": "auth", "src_ip": "10.0.3.9", "user": "maria", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T09:31:05Z", "event": "auth", "src_ip": "10.0.2.119", "user": "sofia", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T09:31:15Z", "event": "conn", "src_ip": "10.0.1.115", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T09:31:57Z", "event": "conn", "src_ip": "10.0.3.57", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T09:33:39Z", "event": "conn", "src_ip": "10.0.2.229", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T09:34:04Z", "event": "auth", "src_ip": "10.0.4.82", "user": "ana", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T09:36:18Z", "event": "conn", "src_ip": "10.0.2.186", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T09:36:37Z", "event": "conn", "src_ip": "10.0.1.166", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T09:36:44Z", "event": "auth", "src_ip": "10.0.4.248", "user": "maria", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T09:36:55Z", "event": "conn", "src_ip": "10.0.1.8", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T09:36:58Z", "event": "auth", "src_ip": "10.0.1.198", "user": "sofia", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T09:37:48Z", "event": "auth", "src_ip": "10.0.1.54", "user": "ana", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T09:39:21Z", "event": "conn", "src_ip": "10.0.1.32", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T09:39:27Z", "event": "conn", "src_ip": "10.0.1.53", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T09:40:24Z", "event": "conn", "src_ip": "10.0.3.144", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T09:42:46Z", "event": "conn", "src_ip": "10.0.4.164", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T09:42:51Z", "event": "conn", "src_ip": "10.0.3.166", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T09:43:26Z", "event": "auth", "src_ip": "10.0.3.223", "user": "andres", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T09:44:01Z", "event": "conn", "src_ip": "10.0.4.192", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T09:46:02Z", "event": "conn", "src_ip": "10.0.3.62", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T09:46:47Z", "event": "conn", "src_ip": "10.0.1.149", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T09:48:27Z", "event": "conn", "src_ip": "10.0.4.47", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T09:48:50Z", "event": "conn", "src_ip": "10.0.1.146", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T09:49:36Z", "event": "conn", "src_ip": "10.0.3.3", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T09:50:57Z", "event": "conn", "src_ip": "10.0.1.100", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T09:52:05Z", "event": "conn", "src_ip": "10.0.2.118", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T09:53:20Z", "event": "auth", "src_ip": "10.0.4.124", "user": "andres", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T09:53:50Z", "event": "auth", "src_ip": "10.0.4.39", "user": "maria", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T09:55:44Z", "event": "auth", "src_ip": "10.0.2.225", "user": "andres", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T09:56:46Z", "event": "conn", "src_ip": "10.0.1.157", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T09:56:51Z", "event": "conn", "src_ip": "10.0.1.224", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T09:56:56Z", "event": "auth", "src_ip": "10.0.4.101", "user": "jorge", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T09:58:53Z", "event": "conn", "src_ip": "10.0.4.196", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T09:58:53Z", "event": "conn", "src_ip": "10.0.3.153", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T09:59:06Z", "event": "auth", "src_ip": "10.0.4.104", "user": "ana", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T10:00:17Z", "event": "conn", "src_ip": "10.0.4.22", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T10:01:24Z", "event": "auth", "src_ip": "10.0.1.170", "user": "andres", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T10:04:04Z", "event": "conn", "src_ip": "10.0.3.34", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T10:04:09Z", "event": "conn", "src_ip": "10.0.2.62", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T10:04:18Z", "event": "auth", "src_ip": "10.0.3.157", "user": "ana", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T10:05:14Z", "event": "conn", "src_ip": "10.0.2.76", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T10:05:26Z", "event": "conn", "src_ip": "10.0.3.214", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T10:06:34Z", "event": "conn", "src_ip": "10.0.1.28", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T10:06:40Z", "event": "conn", "src_ip": "10.0.4.82", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T10:08:56Z", "event": "conn", "src_ip": "10.0.4.228", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T10:09:53Z", "event": "auth", "src_ip": "10.0.1.156", "user": "sofia", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T10:10:08Z", "event": "conn", "src_ip": "10.0.1.143", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T10:10:12Z", "event": "auth", "src_ip": "10.0.2.63", "user": "paula", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T10:10:46Z", "event": "auth", "src_ip": "10.0.4.217", "user": "jorge", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T10:11:13Z", "event": "conn", "src_ip": "10.0.1.24", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T10:12:28Z", "event": "auth", "src_ip": "10.0.1.218", "user": "maria", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T10:13:29Z", "event": "auth", "src_ip": "10.0.1.46", "user": "paula", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T10:14:30Z", "event": "conn", "src_ip": "10.0.4.172", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T10:15:05Z", "event": "conn", "src_ip": "10.0.3.213", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T10:15:38Z", "event": "conn", "src_ip": "10.0.3.147", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T10:16:07Z", "event": "conn", "src_ip": "10.0.1.19", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T10:20:19Z", "event": "conn", "src_ip": "10.0.2.222", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T10:20:20Z", "event": "conn", "src_ip": "10.0.1.126", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T10:21:12Z", "event": "auth", "src_ip": "10.0.2.144", "user": "luis", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T10:22:41Z", "event": "auth", "src_ip": "10.0.4.143", "user": "sofia", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T10:23:32Z", "event": "auth", "src_ip": "10.0.3.130", "user": "paula", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T10:23:36Z", "event": "auth", "src_ip": "10.0.2.139", "user": "ana", "result": "fail", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T10:25:09Z", "event": "auth", "src_ip": "10.0.3.160", "user": "maria", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T10:25:13Z", "event": "conn", "src_ip": "10.0.3.2", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T10:25:17Z", "event": "conn", "src_ip": "10.0.3.232", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T10:25:33Z", "event": "conn", "src_ip": "10.0.1.164", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T10:26:45Z", "event": "auth", "src_ip": "10.0.1.221", "user": "andres", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T10:29:35Z", "event": "auth", "src_ip": "10.0.1.126", "user": "sofia", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T10:30:00Z", "event": "auth", "src_ip": "198.51.100.23", "user": "svc_backup", "result": "fail", "country": "RU", "lat": 55.75, "lon": 37.62}
+{"ts": "2026-05-04T10:30:20Z", "event": "auth", "src_ip": "198.51.100.23", "user": "svc_backup", "result": "fail", "country": "RU", "lat": 55.75, "lon": 37.62}
+{"ts": "2026-05-04T10:30:36Z", "event": "auth", "src_ip": "10.0.4.200", "user": "sofia", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T10:30:40Z", "event": "auth", "src_ip": "198.51.100.23", "user": "svc_backup", "result": "fail", "country": "RU", "lat": 55.75, "lon": 37.62}
+{"ts": "2026-05-04T10:31:00Z", "event": "auth", "src_ip": "198.51.100.23", "user": "svc_backup", "result": "fail", "country": "RU", "lat": 55.75, "lon": 37.62}
+{"ts": "2026-05-04T10:31:20Z", "event": "auth", "src_ip": "198.51.100.23", "user": "svc_backup", "result": "fail", "country": "RU", "lat": 55.75, "lon": 37.62}
+{"ts": "2026-05-04T10:31:40Z", "event": "auth", "src_ip": "198.51.100.23", "user": "svc_backup", "result": "fail", "country": "RU", "lat": 55.75, "lon": 37.62}
+{"ts": "2026-05-04T10:32:00Z", "event": "auth", "src_ip": "198.51.100.23", "user": "svc_backup", "result": "fail", "country": "RU", "lat": 55.75, "lon": 37.62}
+{"ts": "2026-05-04T10:32:22Z", "event": "auth", "src_ip": "10.0.4.64", "user": "andres", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T10:35:00Z", "event": "auth", "src_ip": "198.51.100.23", "user": "svc_backup", "result": "success", "country": "RU", "lat": 55.75, "lon": 37.62}
+{"ts": "2026-05-04T10:35:34Z", "event": "auth", "src_ip": "10.0.2.95", "user": "andres", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T10:36:08Z", "event": "conn", "src_ip": "10.0.1.115", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T10:36:51Z", "event": "conn", "src_ip": "10.0.4.180", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T10:38:35Z", "event": "conn", "src_ip": "10.0.2.57", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T10:38:39Z", "event": "auth", "src_ip": "10.0.3.34", "user": "ana", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T10:38:39Z", "event": "conn", "src_ip": "10.0.3.235", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T10:41:39Z", "event": "conn", "src_ip": "10.0.4.134", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T10:42:52Z", "event": "auth", "src_ip": "10.0.4.215", "user": "jorge", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T10:43:13Z", "event": "conn", "src_ip": "10.0.1.141", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T10:44:35Z", "event": "conn", "src_ip": "10.0.3.130", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T10:45:26Z", "event": "auth", "src_ip": "10.0.3.136", "user": "andres", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T10:45:36Z", "event": "auth", "src_ip": "10.0.4.191", "user": "luis", "result": "fail", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T10:46:34Z", "event": "conn", "src_ip": "10.0.4.195", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T10:47:44Z", "event": "conn", "src_ip": "10.0.2.62", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T10:50:23Z", "event": "conn", "src_ip": "10.0.2.3", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T10:50:25Z", "event": "auth", "src_ip": "10.0.3.54", "user": "maria", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T10:50:35Z", "event": "conn", "src_ip": "10.0.2.89", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T10:53:26Z", "event": "auth", "src_ip": "10.0.2.60", "user": "maria", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T10:53:43Z", "event": "auth", "src_ip": "10.0.2.95", "user": "maria", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T10:55:04Z", "event": "auth", "src_ip": "10.0.2.171", "user": "sofia", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T10:55:26Z", "event": "conn", "src_ip": "10.0.4.178", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T10:55:39Z", "event": "conn", "src_ip": "10.0.4.129", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T10:56:01Z", "event": "auth", "src_ip": "10.0.3.37", "user": "andres", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T10:56:23Z", "event": "conn", "src_ip": "10.0.1.51", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T10:57:38Z", "event": "conn", "src_ip": "10.0.4.164", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T10:58:08Z", "event": "conn", "src_ip": "10.0.3.248", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T10:59:30Z", "event": "conn", "src_ip": "10.0.3.20", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T10:59:33Z", "event": "auth", "src_ip": "10.0.2.220", "user": "jorge", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T11:00:10Z", "event": "auth", "src_ip": "10.0.3.114", "user": "sofia", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T11:00:52Z", "event": "conn", "src_ip": "10.0.2.246", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T11:03:32Z", "event": "conn", "src_ip": "10.0.2.40", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T11:03:56Z", "event": "conn", "src_ip": "10.0.4.2", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T11:04:30Z", "event": "conn", "src_ip": "10.0.3.21", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T11:05:22Z", "event": "auth", "src_ip": "10.0.1.82", "user": "maria", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T11:05:56Z", "event": "auth", "src_ip": "10.0.3.218", "user": "sofia", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T11:06:31Z", "event": "conn", "src_ip": "10.0.4.130", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T11:06:33Z", "event": "conn", "src_ip": "10.0.3.150", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T11:06:42Z", "event": "auth", "src_ip": "10.0.1.181", "user": "luis", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T11:07:33Z", "event": "auth", "src_ip": "10.0.3.97", "user": "maria", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T11:07:40Z", "event": "conn", "src_ip": "10.0.3.63", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T11:08:08Z", "event": "auth", "src_ip": "10.0.3.63", "user": "luis", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T11:08:20Z", "event": "auth", "src_ip": "10.0.4.97", "user": "luis", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T11:09:04Z", "event": "auth", "src_ip": "10.0.4.52", "user": "jorge", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T11:09:24Z", "event": "auth", "src_ip": "10.0.2.144", "user": "ana", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T11:09:25Z", "event": "auth", "src_ip": "10.0.2.190", "user": "andres", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T11:09:41Z", "event": "auth", "src_ip": "10.0.1.112", "user": "ana", "result": "fail", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T11:10:01Z", "event": "auth", "src_ip": "10.0.3.45", "user": "jorge", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T11:11:59Z", "event": "conn", "src_ip": "10.0.2.84", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T11:12:06Z", "event": "conn", "src_ip": "10.0.4.160", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T11:12:44Z", "event": "auth", "src_ip": "10.0.3.135", "user": "paula", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T11:12:50Z", "event": "conn", "src_ip": "10.0.3.59", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T11:12:54Z", "event": "auth", "src_ip": "10.0.3.30", "user": "luis", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T11:14:09Z", "event": "auth", "src_ip": "10.0.1.193", "user": "sofia", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T11:14:44Z", "event": "auth", "src_ip": "10.0.2.156", "user": "maria", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T11:15:01Z", "event": "conn", "src_ip": "10.0.1.97", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T11:15:12Z", "event": "auth", "src_ip": "10.0.4.23", "user": "ana", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T11:15:30Z", "event": "conn", "src_ip": "10.0.4.175", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T11:16:35Z", "event": "conn", "src_ip": "10.0.2.212", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T11:18:13Z", "event": "conn", "src_ip": "10.0.2.77", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T11:18:46Z", "event": "auth", "src_ip": "10.0.2.47", "user": "andres", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T11:19:11Z", "event": "auth", "src_ip": "10.0.1.156", "user": "maria", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T11:19:49Z", "event": "auth", "src_ip": "10.0.1.177", "user": "maria", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T11:20:31Z", "event": "conn", "src_ip": "10.0.3.89", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T11:20:36Z", "event": "auth", "src_ip": "10.0.4.72", "user": "sofia", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T11:20:38Z", "event": "auth", "src_ip": "10.0.4.234", "user": "maria", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T11:23:40Z", "event": "conn", "src_ip": "10.0.1.85", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T11:25:01Z", "event": "conn", "src_ip": "10.0.2.7", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T11:26:37Z", "event": "auth", "src_ip": "10.0.4.173", "user": "luis", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T11:27:05Z", "event": "auth", "src_ip": "10.0.2.225", "user": "maria", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T11:28:14Z", "event": "auth", "src_ip": "10.0.2.87", "user": "jorge", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T11:29:31Z", "event": "auth", "src_ip": "10.0.1.57", "user": "sofia", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T11:29:34Z", "event": "auth", "src_ip": "10.0.3.24", "user": "sofia", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T11:31:24Z", "event": "conn", "src_ip": "10.0.1.232", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T11:31:30Z", "event": "auth", "src_ip": "10.0.2.147", "user": "sofia", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T11:32:47Z", "event": "conn", "src_ip": "10.0.3.150", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T11:33:36Z", "event": "conn", "src_ip": "10.0.1.246", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T11:34:19Z", "event": "auth", "src_ip": "10.0.4.143", "user": "jorge", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T11:34:35Z", "event": "conn", "src_ip": "10.0.4.147", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T11:34:49Z", "event": "conn", "src_ip": "10.0.1.166", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T11:35:01Z", "event": "conn", "src_ip": "10.0.1.9", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T11:35:13Z", "event": "conn", "src_ip": "10.0.2.115", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T11:35:41Z", "event": "auth", "src_ip": "10.0.2.100", "user": "jorge", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T11:37:58Z", "event": "conn", "src_ip": "10.0.1.42", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T11:38:25Z", "event": "auth", "src_ip": "10.0.1.118", "user": "luis", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T11:40:08Z", "event": "auth", "src_ip": "10.0.2.131", "user": "andres", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T11:41:29Z", "event": "conn", "src_ip": "10.0.2.24", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T11:42:26Z", "event": "conn", "src_ip": "10.0.4.152", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T11:42:29Z", "event": "conn", "src_ip": "10.0.3.41", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T11:43:17Z", "event": "auth", "src_ip": "10.0.3.150", "user": "sofia", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T11:44:00Z", "event": "auth", "src_ip": "10.0.1.222", "user": "sofia", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T11:44:44Z", "event": "auth", "src_ip": "10.0.4.150", "user": "andres", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T11:46:01Z", "event": "auth", "src_ip": "10.0.2.225", "user": "luis", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T11:46:34Z", "event": "auth", "src_ip": "10.0.3.67", "user": "paula", "result": "fail", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T11:47:32Z", "event": "conn", "src_ip": "10.0.4.50", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T11:50:36Z", "event": "auth", "src_ip": "10.0.3.74", "user": "andres", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T11:50:42Z", "event": "auth", "src_ip": "10.0.1.95", "user": "jorge", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T11:52:10Z", "event": "auth", "src_ip": "10.0.2.145", "user": "ana", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T11:52:32Z", "event": "auth", "src_ip": "10.0.1.124", "user": "sofia", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T11:52:40Z", "event": "conn", "src_ip": "10.0.4.88", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T11:52:48Z", "event": "conn", "src_ip": "10.0.4.173", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T11:53:20Z", "event": "auth", "src_ip": "192.0.2.140", "user": "ana", "result": "fail", "country": "NG", "lat": 6.52, "lon": 3.37}
+{"ts": "2026-05-04T11:53:59Z", "event": "conn", "src_ip": "10.0.1.243", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T11:54:05Z", "event": "auth", "src_ip": "10.0.3.182", "user": "paula", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T11:54:05Z", "event": "auth", "src_ip": "192.0.2.140", "user": "luis", "result": "fail", "country": "NG", "lat": 6.52, "lon": 3.37}
+{"ts": "2026-05-04T11:54:50Z", "event": "auth", "src_ip": "192.0.2.140", "user": "maria", "result": "fail", "country": "NG", "lat": 6.52, "lon": 3.37}
+{"ts": "2026-05-04T11:55:26Z", "event": "conn", "src_ip": "10.0.1.108", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T11:55:35Z", "event": "auth", "src_ip": "192.0.2.140", "user": "jorge", "result": "fail", "country": "NG", "lat": 6.52, "lon": 3.37}
+{"ts": "2026-05-04T11:55:44Z", "event": "auth", "src_ip": "10.0.2.145", "user": "sofia", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T11:56:00Z", "event": "conn", "src_ip": "10.0.2.212", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T11:56:20Z", "event": "auth", "src_ip": "192.0.2.140", "user": "paula", "result": "fail", "country": "NG", "lat": 6.52, "lon": 3.37}
+{"ts": "2026-05-04T11:56:23Z", "event": "conn", "src_ip": "10.0.3.226", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T11:56:34Z", "event": "auth", "src_ip": "10.0.1.131", "user": "andres", "result": "fail", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T11:57:00Z", "event": "conn", "src_ip": "10.0.3.249", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T11:57:05Z", "event": "auth", "src_ip": "192.0.2.140", "user": "andres", "result": "fail", "country": "NG", "lat": 6.52, "lon": 3.37}
+{"ts": "2026-05-04T11:58:15Z", "event": "conn", "src_ip": "10.0.3.31", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T11:58:41Z", "event": "conn", "src_ip": "10.0.3.118", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T11:59:06Z", "event": "conn", "src_ip": "10.0.2.26", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T12:00:23Z", "event": "auth", "src_ip": "10.0.4.131", "user": "luis", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T12:01:16Z", "event": "conn", "src_ip": "10.0.4.82", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T12:01:18Z", "event": "conn", "src_ip": "10.0.2.68", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T12:01:29Z", "event": "auth", "src_ip": "10.0.4.120", "user": "luis", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T12:02:00Z", "event": "auth", "src_ip": "10.0.1.46", "user": "ana", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T12:02:01Z", "event": "auth", "src_ip": "10.0.3.60", "user": "luis", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T12:02:34Z", "event": "conn", "src_ip": "10.0.1.192", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T12:05:18Z", "event": "auth", "src_ip": "10.0.4.117", "user": "andres", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T12:06:03Z", "event": "conn", "src_ip": "10.0.1.53", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T12:06:51Z", "event": "auth", "src_ip": "10.0.3.53", "user": "paula", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T12:08:27Z", "event": "conn", "src_ip": "10.0.1.221", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T12:09:57Z", "event": "conn", "src_ip": "10.0.3.38", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T12:09:57Z", "event": "auth", "src_ip": "10.0.4.104", "user": "andres", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T12:10:21Z", "event": "conn", "src_ip": "10.0.3.22", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T12:10:57Z", "event": "auth", "src_ip": "10.0.2.190", "user": "jorge", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T12:11:46Z", "event": "conn", "src_ip": "10.0.4.240", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T12:13:45Z", "event": "auth", "src_ip": "10.0.2.177", "user": "paula", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T12:14:30Z", "event": "conn", "src_ip": "10.0.4.35", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T12:14:53Z", "event": "auth", "src_ip": "10.0.3.224", "user": "paula", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T12:14:57Z", "event": "auth", "src_ip": "10.0.1.129", "user": "paula", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T12:15:35Z", "event": "conn", "src_ip": "10.0.1.75", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T12:16:08Z", "event": "conn", "src_ip": "10.0.4.223", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T12:16:26Z", "event": "conn", "src_ip": "10.0.1.247", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T12:16:46Z", "event": "auth", "src_ip": "10.0.3.96", "user": "ana", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T12:18:22Z", "event": "conn", "src_ip": "10.0.1.126", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T12:18:39Z", "event": "auth", "src_ip": "10.0.1.172", "user": "sofia", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T12:19:02Z", "event": "conn", "src_ip": "10.0.2.130", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T12:19:33Z", "event": "auth", "src_ip": "10.0.3.113", "user": "jorge", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T12:19:44Z", "event": "auth", "src_ip": "10.0.4.174", "user": "luis", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T12:19:52Z", "event": "conn", "src_ip": "10.0.3.193", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T12:21:14Z", "event": "auth", "src_ip": "10.0.2.235", "user": "luis", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T12:21:46Z", "event": "auth", "src_ip": "10.0.4.54", "user": "luis", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T12:22:48Z", "event": "auth", "src_ip": "10.0.1.53", "user": "maria", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T12:23:09Z", "event": "auth", "src_ip": "10.0.1.128", "user": "jorge", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T12:23:23Z", "event": "conn", "src_ip": "10.0.3.82", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T12:23:41Z", "event": "conn", "src_ip": "10.0.3.76", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T12:24:55Z", "event": "conn", "src_ip": "10.0.1.159", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T12:27:05Z", "event": "auth", "src_ip": "10.0.1.10", "user": "ana", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T12:29:52Z", "event": "conn", "src_ip": "10.0.3.82", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T12:30:02Z", "event": "conn", "src_ip": "10.0.4.109", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T12:30:38Z", "event": "conn", "src_ip": "10.0.3.223", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T12:31:42Z", "event": "conn", "src_ip": "10.0.2.212", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T12:32:06Z", "event": "auth", "src_ip": "10.0.3.222", "user": "paula", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T12:33:13Z", "event": "conn", "src_ip": "10.0.3.202", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T12:33:18Z", "event": "conn", "src_ip": "10.0.4.232", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T12:35:00Z", "event": "conn", "src_ip": "10.0.4.138", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T12:36:24Z", "event": "auth", "src_ip": "10.0.4.199", "user": "ana", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T12:37:24Z", "event": "conn", "src_ip": "10.0.1.153", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T12:37:37Z", "event": "auth", "src_ip": "10.0.2.229", "user": "sofia", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T12:38:25Z", "event": "auth", "src_ip": "10.0.2.197", "user": "jorge", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T12:39:01Z", "event": "conn", "src_ip": "10.0.2.233", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T12:41:32Z", "event": "conn", "src_ip": "10.0.2.207", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T12:41:43Z", "event": "auth", "src_ip": "10.0.4.128", "user": "jorge", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T12:41:56Z", "event": "conn", "src_ip": "10.0.4.193", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T12:42:12Z", "event": "auth", "src_ip": "10.0.3.189", "user": "luis", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T12:42:29Z", "event": "conn", "src_ip": "10.0.2.49", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T12:42:56Z", "event": "conn", "src_ip": "10.0.1.8", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T12:43:12Z", "event": "conn", "src_ip": "10.0.4.21", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T12:44:33Z", "event": "conn", "src_ip": "10.0.3.22", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T12:44:55Z", "event": "auth", "src_ip": "10.0.1.56", "user": "luis", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T12:47:20Z", "event": "auth", "src_ip": "10.0.2.37", "user": "jorge", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T12:49:31Z", "event": "conn", "src_ip": "10.0.1.221", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T12:50:05Z", "event": "conn", "src_ip": "10.0.1.195", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T12:50:25Z", "event": "auth", "src_ip": "10.0.2.35", "user": "maria", "result": "fail", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T12:52:01Z", "event": "auth", "src_ip": "10.0.2.39", "user": "luis", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T12:52:20Z", "event": "conn", "src_ip": "10.0.1.113", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T12:53:59Z", "event": "conn", "src_ip": "10.0.1.138", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T12:54:13Z", "event": "conn", "src_ip": "10.0.2.85", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T12:54:19Z", "event": "auth", "src_ip": "10.0.2.131", "user": "maria", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T12:55:00Z", "event": "auth", "src_ip": "10.0.1.207", "user": "paula", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T12:55:34Z", "event": "conn", "src_ip": "10.0.2.203", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T12:55:49Z", "event": "auth", "src_ip": "10.0.4.15", "user": "maria", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T12:56:06Z", "event": "auth", "src_ip": "10.0.2.144", "user": "luis", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T12:56:11Z", "event": "conn", "src_ip": "10.0.4.90", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T12:56:26Z", "event": "auth", "src_ip": "10.0.2.70", "user": "ana", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T12:59:01Z", "event": "auth", "src_ip": "10.0.4.59", "user": "ana", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T13:00:02Z", "event": "auth", "src_ip": "10.0.3.106", "user": "jorge", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T13:00:06Z", "event": "auth", "src_ip": "10.0.1.172", "user": "ana", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T13:01:26Z", "event": "conn", "src_ip": "10.0.4.112", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T13:02:34Z", "event": "conn", "src_ip": "10.0.2.242", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T13:03:28Z", "event": "auth", "src_ip": "10.0.1.204", "user": "luis", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T13:03:43Z", "event": "conn", "src_ip": "10.0.4.218", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T13:03:53Z", "event": "auth", "src_ip": "10.0.2.51", "user": "paula", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T13:04:49Z", "event": "auth", "src_ip": "10.0.2.11", "user": "paula", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T13:04:55Z", "event": "conn", "src_ip": "10.0.4.86", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T13:05:41Z", "event": "auth", "src_ip": "10.0.3.15", "user": "paula", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T13:07:30Z", "event": "auth", "src_ip": "10.0.4.45", "user": "ana", "result": "fail", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T13:09:09Z", "event": "conn", "src_ip": "10.0.2.149", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T13:09:22Z", "event": "auth", "src_ip": "10.0.3.207", "user": "sofia", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T13:09:23Z", "event": "auth", "src_ip": "10.0.2.36", "user": "ana", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T13:10:12Z", "event": "auth", "src_ip": "10.0.2.215", "user": "sofia", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T13:10:32Z", "event": "auth", "src_ip": "10.0.3.117", "user": "sofia", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T13:10:34Z", "event": "conn", "src_ip": "10.0.4.208", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T13:13:16Z", "event": "auth", "src_ip": "10.0.3.189", "user": "luis", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T13:13:24Z", "event": "auth", "src_ip": "10.0.1.165", "user": "jorge", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T13:16:06Z", "event": "auth", "src_ip": "10.0.1.46", "user": "maria", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T13:16:22Z", "event": "conn", "src_ip": "10.0.3.170", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T13:17:02Z", "event": "conn", "src_ip": "10.0.3.169", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T13:17:20Z", "event": "conn", "src_ip": "10.0.2.41", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T13:17:38Z", "event": "auth", "src_ip": "10.0.3.203", "user": "sofia", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T13:18:04Z", "event": "conn", "src_ip": "10.0.1.62", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T13:18:41Z", "event": "auth", "src_ip": "10.0.1.93", "user": "maria", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T13:20:03Z", "event": "auth", "src_ip": "10.0.1.58", "user": "sofia", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T13:21:00Z", "event": "conn", "src_ip": "10.0.4.198", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T13:21:02Z", "event": "conn", "src_ip": "10.0.4.127", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T13:21:04Z", "event": "auth", "src_ip": "10.0.2.38", "user": "luis", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T13:21:47Z", "event": "auth", "src_ip": "10.0.1.114", "user": "ana", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T13:21:54Z", "event": "conn", "src_ip": "10.0.4.227", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T13:22:18Z", "event": "conn", "src_ip": "10.0.1.20", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T13:22:29Z", "event": "conn", "src_ip": "10.0.1.20", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T13:22:35Z", "event": "conn", "src_ip": "10.0.3.151", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T13:22:51Z", "event": "conn", "src_ip": "10.0.2.78", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T13:23:19Z", "event": "auth", "src_ip": "10.0.3.127", "user": "jorge", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T13:23:40Z", "event": "auth", "src_ip": "10.0.3.211", "user": "andres", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T13:24:45Z", "event": "conn", "src_ip": "10.0.2.132", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T13:24:50Z", "event": "conn", "src_ip": "10.0.2.240", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T13:24:56Z", "event": "auth", "src_ip": "10.0.1.67", "user": "andres", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T13:25:25Z", "event": "conn", "src_ip": "10.0.4.163", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T13:26:11Z", "event": "conn", "src_ip": "10.0.3.47", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T13:26:38Z", "event": "auth", "src_ip": "10.0.1.178", "user": "paula", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T13:27:01Z", "event": "auth", "src_ip": "10.0.4.9", "user": "paula", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T13:28:07Z", "event": "conn", "src_ip": "10.0.4.28", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T13:28:10Z", "event": "conn", "src_ip": "10.0.3.207", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T13:28:16Z", "event": "conn", "src_ip": "10.0.4.65", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T13:28:42Z", "event": "conn", "src_ip": "10.0.1.128", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T13:28:48Z", "event": "auth", "src_ip": "10.0.4.131", "user": "sofia", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T13:29:00Z", "event": "auth", "src_ip": "10.0.3.164", "user": "sofia", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T13:29:27Z", "event": "conn", "src_ip": "10.0.4.155", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T13:29:31Z", "event": "auth", "src_ip": "10.0.4.138", "user": "paula", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T13:29:39Z", "event": "auth", "src_ip": "10.0.4.97", "user": "andres", "result": "fail", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T13:29:45Z", "event": "conn", "src_ip": "10.0.3.73", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T13:30:40Z", "event": "auth", "src_ip": "10.0.3.140", "user": "andres", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T13:30:56Z", "event": "conn", "src_ip": "10.0.3.21", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T13:31:27Z", "event": "conn", "src_ip": "10.0.1.184", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T13:31:34Z", "event": "conn", "src_ip": "10.0.4.133", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T13:31:40Z", "event": "conn", "src_ip": "10.0.4.61", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T13:31:46Z", "event": "conn", "src_ip": "10.0.3.180", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T13:31:49Z", "event": "auth", "src_ip": "10.0.2.117", "user": "maria", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T13:31:51Z", "event": "auth", "src_ip": "10.0.4.13", "user": "paula", "result": "fail", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T13:32:10Z", "event": "auth", "src_ip": "10.0.3.69", "user": "paula", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T13:32:45Z", "event": "conn", "src_ip": "10.0.1.120", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T13:33:03Z", "event": "conn", "src_ip": "10.0.2.61", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T13:33:20Z", "event": "auth", "src_ip": "181.53.20.4", "user": "maria", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T13:33:44Z", "event": "auth", "src_ip": "10.0.3.33", "user": "jorge", "result": "fail", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T13:33:57Z", "event": "conn", "src_ip": "10.0.2.98", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T13:34:29Z", "event": "auth", "src_ip": "10.0.1.159", "user": "jorge", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T13:34:35Z", "event": "conn", "src_ip": "10.0.3.89", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T13:34:57Z", "event": "conn", "src_ip": "10.0.3.143", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T13:36:52Z", "event": "conn", "src_ip": "10.0.1.47", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T13:39:51Z", "event": "conn", "src_ip": "10.0.3.172", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T13:41:17Z", "event": "auth", "src_ip": "10.0.1.5", "user": "paula", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T13:41:31Z", "event": "auth", "src_ip": "10.0.3.218", "user": "luis", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T13:43:19Z", "event": "auth", "src_ip": "10.0.4.154", "user": "maria", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T13:43:53Z", "event": "conn", "src_ip": "10.0.2.219", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T13:43:54Z", "event": "conn", "src_ip": "10.0.2.116", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T13:44:00Z", "event": "auth", "src_ip": "10.0.4.245", "user": "sofia", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T13:44:12Z", "event": "auth", "src_ip": "10.0.3.154", "user": "luis", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T13:44:47Z", "event": "auth", "src_ip": "10.0.4.133", "user": "jorge", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T13:45:05Z", "event": "conn", "src_ip": "10.0.3.164", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T13:45:33Z", "event": "auth", "src_ip": "10.0.3.205", "user": "jorge", "result": "fail", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T13:45:34Z", "event": "conn", "src_ip": "10.0.2.144", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T13:45:42Z", "event": "auth", "src_ip": "10.0.1.126", "user": "ana", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T13:45:50Z", "event": "auth", "src_ip": "10.0.1.59", "user": "luis", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T13:47:28Z", "event": "auth", "src_ip": "10.0.3.181", "user": "andres", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T13:47:46Z", "event": "auth", "src_ip": "10.0.1.209", "user": "andres", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T13:48:04Z", "event": "conn", "src_ip": "10.0.1.199", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T13:48:16Z", "event": "auth", "src_ip": "10.0.3.47", "user": "sofia", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T13:48:20Z", "event": "conn", "src_ip": "10.0.2.121", "dst_port": 80, "action": "allow"}
+### truncated line after log rotation ###
+{"ts": "2026-05-04T13:48:39Z", "event": "auth", "src_ip": "10.0.1.169", "user": "luis", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T13:49:10Z", "event": "conn", "src_ip": "10.0.4.46", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T13:50:48Z", "event": "conn", "src_ip": "10.0.3.55", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T13:50:59Z", "event": "auth", "src_ip": "10.0.1.91", "user": "paula", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T13:52:11Z", "event": "auth", "src_ip": "10.0.3.91", "user": "paula", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T13:53:42Z", "event": "auth", "src_ip": "10.0.2.99", "user": "sofia", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T13:59:06Z", "event": "conn", "src_ip": "10.0.4.33", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T14:03:27Z", "event": "conn", "src_ip": "10.0.4.113", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T14:04:30Z", "event": "conn", "src_ip": "10.0.3.2", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T14:04:32Z", "event": "conn", "src_ip": "10.0.2.114", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T14:05:00Z", "event": "conn", "src_ip": "10.0.4.46", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T14:07:25Z", "event": "conn", "src_ip": "10.0.2.122", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T14:07:38Z", "event": "conn", "src_ip": "10.0.3.215", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T14:07:42Z", "event": "conn", "src_ip": "10.0.1.9", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T14:07:46Z", "event": "auth", "src_ip": "10.0.2.228", "user": "ana", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T14:08:00Z", "event": "auth", "src_ip": "10.0.1.171", "user": "andres", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T14:08:03Z", "event": "auth", "src_ip": "10.0.3.83", "user": "ana", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T14:08:20Z", "event": "auth", "src_ip": "81.2.69.160", "user": "maria", "result": "success", "country": "ES", "lat": 40.41, "lon": -3.7}
+{"ts": "2026-05-04T14:08:43Z", "event": "conn", "src_ip": "10.0.1.91", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T14:08:52Z", "event": "auth", "src_ip": "10.0.2.219", "user": "luis", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T14:10:58Z", "event": "conn", "src_ip": "10.0.3.86", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T14:11:33Z", "event": "auth", "src_ip": "10.0.4.112", "user": "jorge", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T14:11:35Z", "event": "conn", "src_ip": "10.0.1.55", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T14:12:03Z", "event": "conn", "src_ip": "10.0.1.123", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T14:12:28Z", "event": "conn", "src_ip": "10.0.2.74", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T14:15:28Z", "event": "conn", "src_ip": "10.0.2.59", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T14:15:45Z", "event": "conn", "src_ip": "10.0.3.75", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T14:17:08Z", "event": "auth", "src_ip": "10.0.2.109", "user": "sofia", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T14:17:31Z", "event": "auth", "src_ip": "10.0.3.15", "user": "maria", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T14:18:18Z", "event": "conn", "src_ip": "10.0.1.154", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T14:19:21Z", "event": "conn", "src_ip": "10.0.2.161", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T14:21:16Z", "event": "conn", "src_ip": "10.0.4.40", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T14:22:36Z", "event": "conn", "src_ip": "10.0.4.249", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T14:22:43Z", "event": "auth", "src_ip": "10.0.1.228", "user": "ana", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T14:23:01Z", "event": "auth", "src_ip": "10.0.4.124", "user": "jorge", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T14:23:17Z", "event": "conn", "src_ip": "10.0.4.151", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T14:23:40Z", "event": "conn", "src_ip": "10.0.4.3", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T14:24:18Z", "event": "conn", "src_ip": "10.0.2.52", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T14:24:39Z", "event": "conn", "src_ip": "10.0.1.185", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T14:24:48Z", "event": "conn", "src_ip": "10.0.3.162", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T14:25:28Z", "event": "auth", "src_ip": "10.0.3.157", "user": "jorge", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T14:26:36Z", "event": "conn", "src_ip": "10.0.2.97", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T14:26:53Z", "event": "auth", "src_ip": "10.0.1.165", "user": "sofia", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T14:28:07Z", "event": "conn", "src_ip": "10.0.2.97", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T14:29:06Z", "event": "conn", "src_ip": "10.0.1.86", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T14:29:22Z", "event": "auth", "src_ip": "10.0.2.193", "user": "andres", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T14:29:39Z", "event": "auth", "src_ip": "10.0.2.192", "user": "maria", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T14:30:36Z", "event": "auth", "src_ip": "10.0.1.168", "user": "luis", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T14:30:54Z", "event": "conn", "src_ip": "10.0.3.241", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T14:31:07Z", "event": "conn", "src_ip": "10.0.2.32", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T14:31:33Z", "event": "auth", "src_ip": "10.0.2.165", "user": "jorge", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T14:31:49Z", "event": "conn", "src_ip": "10.0.3.144", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T14:31:53Z", "event": "auth", "src_ip": "10.0.3.11", "user": "ana", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T14:32:14Z", "event": "auth", "src_ip": "10.0.2.79", "user": "sofia", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T14:32:22Z", "event": "auth", "src_ip": "10.0.2.94", "user": "sofia", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T14:32:26Z", "event": "auth", "src_ip": "10.0.1.193", "user": "jorge", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T14:32:26Z", "event": "conn", "src_ip": "10.0.2.91", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T14:33:45Z", "event": "conn", "src_ip": "10.0.4.227", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T14:35:23Z", "event": "conn", "src_ip": "10.0.4.174", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T14:35:28Z", "event": "conn", "src_ip": "10.0.3.68", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T14:36:17Z", "event": "auth", "src_ip": "10.0.1.127", "user": "maria", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T14:36:40Z", "event": "auth", "src_ip": "10.0.1.168", "user": "maria", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T14:37:01Z", "event": "conn", "src_ip": "10.0.1.90", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T14:38:10Z", "event": "conn", "src_ip": "10.0.4.95", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T14:39:14Z", "event": "auth", "src_ip": "10.0.1.11", "user": "luis", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T14:39:24Z", "event": "auth", "src_ip": "10.0.3.234", "user": "andres", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T14:39:44Z", "event": "conn", "src_ip": "10.0.1.241", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T14:40:43Z", "event": "conn", "src_ip": "10.0.1.123", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T14:42:25Z", "event": "auth", "src_ip": "10.0.4.77", "user": "andres", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T14:42:56Z", "event": "auth", "src_ip": "10.0.2.7", "user": "sofia", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T14:43:14Z", "event": "conn", "src_ip": "10.0.4.115", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T14:43:23Z", "event": "auth", "src_ip": "10.0.2.69", "user": "maria", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T14:44:36Z", "event": "conn", "src_ip": "10.0.3.139", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T14:47:43Z", "event": "conn", "src_ip": "10.0.2.232", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T14:48:07Z", "event": "conn", "src_ip": "10.0.4.67", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T14:48:45Z", "event": "auth", "src_ip": "10.0.3.33", "user": "maria", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T14:51:25Z", "event": "auth", "src_ip": "10.0.3.74", "user": "ana", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T14:52:15Z", "event": "conn", "src_ip": "10.0.4.185", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T14:52:38Z", "event": "auth", "src_ip": "10.0.4.119", "user": "luis", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T14:53:07Z", "event": "auth", "src_ip": "10.0.4.41", "user": "sofia", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T14:53:08Z", "event": "auth", "src_ip": "10.0.2.123", "user": "paula", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T14:53:39Z", "event": "auth", "src_ip": "10.0.1.227", "user": "luis", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T14:54:05Z", "event": "auth", "src_ip": "10.0.2.101", "user": "paula", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T14:54:21Z", "event": "conn", "src_ip": "10.0.4.56", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T14:56:28Z", "event": "auth", "src_ip": "10.0.2.135", "user": "andres", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T14:58:35Z", "event": "conn", "src_ip": "10.0.3.179", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T14:58:40Z", "event": "auth", "src_ip": "10.0.4.82", "user": "luis", "result": "fail", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T14:59:47Z", "event": "auth", "src_ip": "10.0.1.62", "user": "luis", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T15:00:18Z", "event": "auth", "src_ip": "10.0.3.136", "user": "sofia", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T15:01:03Z", "event": "auth", "src_ip": "10.0.2.33", "user": "maria", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T15:01:05Z", "event": "auth", "src_ip": "10.0.1.84", "user": "paula", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T15:01:49Z", "event": "conn", "src_ip": "10.0.1.160", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T15:02:15Z", "event": "conn", "src_ip": "10.0.3.154", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T15:02:29Z", "event": "conn", "src_ip": "10.0.4.12", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T15:03:22Z", "event": "conn", "src_ip": "10.0.4.103", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T15:03:54Z", "event": "auth", "src_ip": "10.0.1.195", "user": "paula", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T15:04:26Z", "event": "conn", "src_ip": "10.0.4.222", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T15:04:32Z", "event": "auth", "src_ip": "10.0.1.136", "user": "sofia", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T15:05:06Z", "event": "conn", "src_ip": "10.0.2.47", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T15:05:31Z", "event": "auth", "src_ip": "10.0.3.5", "user": "jorge", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T15:07:36Z", "event": "auth", "src_ip": "10.0.2.163", "user": "luis", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T15:07:56Z", "event": "conn", "src_ip": "10.0.1.48", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T15:08:13Z", "event": "conn", "src_ip": "10.0.1.54", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T15:08:45Z", "event": "auth", "src_ip": "10.0.3.11", "user": "maria", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T15:10:03Z", "event": "auth", "src_ip": "10.0.3.96", "user": "jorge", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T15:10:36Z", "event": "conn", "src_ip": "10.0.4.155", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T15:10:44Z", "event": "conn", "src_ip": "10.0.1.244", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T15:11:27Z", "event": "auth", "src_ip": "10.0.1.167", "user": "jorge", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T15:11:34Z", "event": "auth", "src_ip": "10.0.1.12", "user": "luis", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T15:13:12Z", "event": "auth", "src_ip": "10.0.4.8", "user": "ana", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T15:13:20Z", "event": "conn", "src_ip": "45.33.32.156", "dst_port": 926, "action": "deny"}
+{"ts": "2026-05-04T15:13:21Z", "event": "conn", "src_ip": "45.33.32.156", "dst_port": 622, "action": "deny"}
+{"ts": "2026-05-04T15:13:22Z", "event": "conn", "src_ip": "45.33.32.156", "dst_port": 611, "action": "deny"}
+{"ts": "2026-05-04T15:13:23Z", "event": "conn", "src_ip": "45.33.32.156", "dst_port": 117, "action": "deny"}
+{"ts": "2026-05-04T15:13:24Z", "event": "conn", "src_ip": "45.33.32.156", "dst_port": 874, "action": "deny"}
+{"ts": "2026-05-04T15:13:25Z", "event": "conn", "src_ip": "45.33.32.156", "dst_port": 812, "action": "deny"}
+{"ts": "2026-05-04T15:13:26Z", "event": "conn", "src_ip": "45.33.32.156", "dst_port": 252, "action": "deny"}
+{"ts": "2026-05-04T15:13:27Z", "event": "conn", "src_ip": "45.33.32.156", "dst_port": 676, "action": "deny"}
+{"ts": "2026-05-04T15:13:28Z", "event": "conn", "src_ip": "10.0.4.71", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T15:13:28Z", "event": "conn", "src_ip": "45.33.32.156", "dst_port": 699, "action": "deny"}
+{"ts": "2026-05-04T15:13:29Z", "event": "conn", "src_ip": "45.33.32.156", "dst_port": 415, "action": "deny"}
+{"ts": "2026-05-04T15:13:30Z", "event": "conn", "src_ip": "45.33.32.156", "dst_port": 687, "action": "deny"}
+{"ts": "2026-05-04T15:13:31Z", "event": "conn", "src_ip": "45.33.32.156", "dst_port": 51, "action": "deny"}
+{"ts": "2026-05-04T15:13:32Z", "event": "conn", "src_ip": "45.33.32.156", "dst_port": 807, "action": "deny"}
+{"ts": "2026-05-04T15:13:33Z", "event": "conn", "src_ip": "45.33.32.156", "dst_port": 184, "action": "deny"}
+{"ts": "2026-05-04T15:13:34Z", "event": "conn", "src_ip": "45.33.32.156", "dst_port": 707, "action": "deny"}
+{"ts": "2026-05-04T15:13:35Z", "event": "conn", "src_ip": "45.33.32.156", "dst_port": 412, "action": "deny"}
+{"ts": "2026-05-04T15:13:36Z", "event": "conn", "src_ip": "45.33.32.156", "dst_port": 659, "action": "deny"}
+{"ts": "2026-05-04T15:13:37Z", "event": "conn", "src_ip": "45.33.32.156", "dst_port": 943, "action": "deny"}
+{"ts": "2026-05-04T15:13:38Z", "event": "conn", "src_ip": "45.33.32.156", "dst_port": 91, "action": "deny"}
+{"ts": "2026-05-04T15:13:39Z", "event": "conn", "src_ip": "45.33.32.156", "dst_port": 483, "action": "deny"}
+{"ts": "2026-05-04T15:13:40Z", "event": "conn", "src_ip": "45.33.32.156", "dst_port": 515, "action": "deny"}
+{"ts": "2026-05-04T15:13:41Z", "event": "conn", "src_ip": "45.33.32.156", "dst_port": 887, "action": "deny"}
+{"ts": "2026-05-04T15:13:42Z", "event": "conn", "src_ip": "45.33.32.156", "dst_port": 52, "action": "deny"}
+{"ts": "2026-05-04T15:13:43Z", "event": "conn", "src_ip": "45.33.32.156", "dst_port": 192, "action": "deny"}
+{"ts": "2026-05-04T15:13:44Z", "event": "conn", "src_ip": "45.33.32.156", "dst_port": 757, "action": "deny"}
+{"ts": "2026-05-04T15:13:45Z", "event": "conn", "src_ip": "45.33.32.156", "dst_port": 260, "action": "deny"}
+{"ts": "2026-05-04T15:13:46Z", "event": "conn", "src_ip": "45.33.32.156", "dst_port": 273, "action": "deny"}
+{"ts": "2026-05-04T15:13:47Z", "event": "conn", "src_ip": "45.33.32.156", "dst_port": 243, "action": "deny"}
+{"ts": "2026-05-04T15:13:48Z", "event": "conn", "src_ip": "45.33.32.156", "dst_port": 692, "action": "deny"}
+{"ts": "2026-05-04T15:13:49Z", "event": "conn", "src_ip": "45.33.32.156", "dst_port": 295, "action": "deny"}
+{"ts": "2026-05-04T15:13:50Z", "event": "conn", "src_ip": "45.33.32.156", "dst_port": 1013, "action": "deny"}
+{"ts": "2026-05-04T15:13:51Z", "event": "conn", "src_ip": "45.33.32.156", "dst_port": 815, "action": "deny"}
+{"ts": "2026-05-04T15:13:52Z", "event": "conn", "src_ip": "45.33.32.156", "dst_port": 485, "action": "deny"}
+{"ts": "2026-05-04T15:13:53Z", "event": "conn", "src_ip": "45.33.32.156", "dst_port": 378, "action": "deny"}
+{"ts": "2026-05-04T15:13:54Z", "event": "conn", "src_ip": "45.33.32.156", "dst_port": 604, "action": "deny"}
+{"ts": "2026-05-04T15:13:55Z", "event": "conn", "src_ip": "45.33.32.156", "dst_port": 328, "action": "deny"}
+{"ts": "2026-05-04T15:13:56Z", "event": "conn", "src_ip": "45.33.32.156", "dst_port": 820, "action": "deny"}
+{"ts": "2026-05-04T15:13:57Z", "event": "conn", "src_ip": "45.33.32.156", "dst_port": 698, "action": "deny"}
+{"ts": "2026-05-04T15:13:58Z", "event": "conn", "src_ip": "45.33.32.156", "dst_port": 703, "action": "deny"}
+{"ts": "2026-05-04T15:13:59Z", "event": "conn", "src_ip": "45.33.32.156", "dst_port": 458, "action": "deny"}
+{"ts": "2026-05-04T15:15:01Z", "event": "conn", "src_ip": "10.0.2.168", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T15:15:35Z", "event": "conn", "src_ip": "10.0.3.91", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T15:16:10Z", "event": "auth", "src_ip": "10.0.1.88", "user": "luis", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T15:16:59Z", "event": "conn", "src_ip": "10.0.1.64", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T15:17:11Z", "event": "auth", "src_ip": "10.0.1.121", "user": "sofia", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T15:17:40Z", "event": "conn", "src_ip": "10.0.1.192", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T15:17:51Z", "event": "conn", "src_ip": "10.0.1.120", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T15:18:03Z", "event": "auth", "src_ip": "10.0.2.43", "user": "luis", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T15:18:29Z", "event": "auth", "src_ip": "10.0.4.48", "user": "sofia", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T15:20:33Z", "event": "conn", "src_ip": "10.0.4.140", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T15:20:37Z", "event": "conn", "src_ip": "10.0.3.136", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T15:21:11Z", "event": "conn", "src_ip": "10.0.1.46", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T15:21:40Z", "event": "auth", "src_ip": "10.0.3.86", "user": "luis", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T15:22:04Z", "event": "auth", "src_ip": "10.0.3.99", "user": "sofia", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T15:22:23Z", "event": "auth", "src_ip": "10.0.1.120", "user": "jorge", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T15:23:32Z", "event": "auth", "src_ip": "10.0.1.152", "user": "ana", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T15:23:37Z", "event": "auth", "src_ip": "10.0.4.196", "user": "maria", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T15:24:27Z", "event": "conn", "src_ip": "10.0.3.144", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T15:24:31Z", "event": "conn", "src_ip": "10.0.4.152", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T15:25:34Z", "event": "auth", "src_ip": "10.0.3.158", "user": "luis", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T15:25:59Z", "event": "auth", "src_ip": "10.0.1.156", "user": "jorge", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T15:27:02Z", "event": "auth", "src_ip": "10.0.4.230", "user": "paula", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T15:27:03Z", "event": "auth", "src_ip": "10.0.4.63", "user": "jorge", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T15:28:00Z", "event": "conn", "src_ip": "10.0.3.238", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T15:29:00Z", "event": "conn", "src_ip": "10.0.4.28", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T15:30:28Z", "event": "auth", "src_ip": "10.0.3.143", "user": "andres", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T15:31:09Z", "event": "conn", "src_ip": "10.0.1.246", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T15:31:10Z", "event": "auth", "src_ip": "10.0.1.131", "user": "luis", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T15:31:19Z", "event": "auth", "src_ip": "10.0.3.229", "user": "andres", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T15:31:19Z", "event": "conn", "src_ip": "10.0.1.239", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T15:32:24Z", "event": "conn", "src_ip": "10.0.1.4", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T15:32:33Z", "event": "conn", "src_ip": "10.0.4.192", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T15:33:12Z", "event": "conn", "src_ip": "10.0.2.29", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T15:33:31Z", "event": "auth", "src_ip": "10.0.3.7", "user": "ana", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T15:34:14Z", "event": "auth", "src_ip": "10.0.4.26", "user": "luis", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T15:34:34Z", "event": "auth", "src_ip": "10.0.3.95", "user": "sofia", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T15:35:57Z", "event": "auth", "src_ip": "10.0.4.142", "user": "ana", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T15:37:51Z", "event": "conn", "src_ip": "10.0.3.223", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T15:38:30Z", "event": "auth", "src_ip": "10.0.4.11", "user": "maria", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T15:38:54Z", "event": "auth", "src_ip": "10.0.3.167", "user": "maria", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T15:39:17Z", "event": "conn", "src_ip": "10.0.4.77", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T15:39:23Z", "event": "auth", "src_ip": "10.0.4.181", "user": "ana", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T15:40:11Z", "event": "conn", "src_ip": "10.0.4.14", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T15:40:44Z", "event": "auth", "src_ip": "10.0.4.185", "user": "ana", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T15:41:12Z", "event": "conn", "src_ip": "10.0.4.141", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T15:42:20Z", "event": "auth", "src_ip": "10.0.2.177", "user": "jorge", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T15:44:16Z", "event": "conn", "src_ip": "10.0.3.236", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T15:44:52Z", "event": "auth", "src_ip": "10.0.3.171", "user": "paula", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T15:45:08Z", "event": "conn", "src_ip": "10.0.2.227", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T15:46:42Z", "event": "conn", "src_ip": "10.0.1.131", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T15:47:38Z", "event": "auth", "src_ip": "10.0.4.207", "user": "andres", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T15:47:51Z", "event": "conn", "src_ip": "10.0.1.102", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T15:51:02Z", "event": "conn", "src_ip": "10.0.3.125", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T15:51:05Z", "event": "auth", "src_ip": "10.0.3.242", "user": "luis", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T15:51:24Z", "event": "conn", "src_ip": "10.0.1.97", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T15:52:32Z", "event": "auth", "src_ip": "10.0.1.35", "user": "sofia", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T15:52:45Z", "event": "auth", "src_ip": "10.0.3.163", "user": "andres", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T15:54:20Z", "event": "conn", "src_ip": "10.0.1.244", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T15:55:10Z", "event": "conn", "src_ip": "10.0.2.181", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T15:55:23Z", "event": "auth", "src_ip": "10.0.1.28", "user": "andres", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T15:55:33Z", "event": "conn", "src_ip": "10.0.1.153", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T15:56:28Z", "event": "auth", "src_ip": "10.0.4.126", "user": "maria", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T15:57:32Z", "event": "auth", "src_ip": "10.0.4.82", "user": "maria", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T15:57:44Z", "event": "conn", "src_ip": "10.0.4.248", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T15:58:52Z", "event": "conn", "src_ip": "10.0.3.26", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T15:58:54Z", "event": "conn", "src_ip": "10.0.2.115", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T15:59:31Z", "event": "auth", "src_ip": "10.0.1.47", "user": "maria", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T15:59:37Z", "event": "auth", "src_ip": "10.0.3.131", "user": "andres", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T16:01:55Z", "event": "auth", "src_ip": "10.0.1.221", "user": "maria", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T16:02:58Z", "event": "auth", "src_ip": "10.0.2.146", "user": "maria", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T16:03:15Z", "event": "conn", "src_ip": "10.0.4.120", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T16:03:32Z", "event": "conn", "src_ip": "10.0.3.47", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T16:03:35Z", "event": "conn", "src_ip": "10.0.4.49", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T16:04:38Z", "event": "conn", "src_ip": "10.0.4.54", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T16:04:47Z", "event": "auth", "src_ip": "10.0.1.54", "user": "jorge", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T16:05:27Z", "event": "auth", "src_ip": "10.0.3.214", "user": "paula", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T16:05:52Z", "event": "auth", "src_ip": "10.0.4.245", "user": "ana", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T16:06:39Z", "event": "conn", "src_ip": "10.0.4.167", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T16:06:42Z", "event": "auth", "src_ip": "10.0.1.76", "user": "jorge", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T16:07:51Z", "event": "auth", "src_ip": "10.0.3.128", "user": "sofia", "result": "fail", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T16:07:54Z", "event": "auth", "src_ip": "10.0.3.184", "user": "luis", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T16:09:09Z", "event": "conn", "src_ip": "10.0.2.81", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T16:10:10Z", "event": "conn", "src_ip": "10.0.2.168", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T16:10:25Z", "event": "conn", "src_ip": "10.0.1.249", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T16:12:07Z", "event": "auth", "src_ip": "10.0.3.140", "user": "paula", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T16:12:37Z", "event": "conn", "src_ip": "10.0.1.82", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T16:13:41Z", "event": "auth", "src_ip": "10.0.2.172", "user": "maria", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T16:13:53Z", "event": "conn", "src_ip": "10.0.4.93", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T16:14:41Z", "event": "auth", "src_ip": "10.0.2.124", "user": "maria", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T16:16:08Z", "event": "conn", "src_ip": "10.0.1.29", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T16:16:51Z", "event": "auth", "src_ip": "10.0.3.207", "user": "jorge", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T16:18:02Z", "event": "conn", "src_ip": "10.0.2.53", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T16:20:42Z", "event": "conn", "src_ip": "10.0.4.198", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T16:21:31Z", "event": "auth", "src_ip": "10.0.3.21", "user": "jorge", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T16:22:11Z", "event": "conn", "src_ip": "10.0.4.79", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T16:22:25Z", "event": "auth", "src_ip": "10.0.2.42", "user": "luis", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T16:23:10Z", "event": "auth", "src_ip": "10.0.1.192", "user": "maria", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T16:23:19Z", "event": "auth", "src_ip": "10.0.4.123", "user": "sofia", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T16:23:21Z", "event": "conn", "src_ip": "10.0.1.64", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T16:23:25Z", "event": "conn", "src_ip": "10.0.2.32", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T16:26:10Z", "event": "auth", "src_ip": "10.0.4.85", "user": "ana", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T16:26:20Z", "event": "conn", "src_ip": "10.0.4.96", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T16:26:44Z", "event": "conn", "src_ip": "10.0.3.130", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T16:27:12Z", "event": "conn", "src_ip": "10.0.3.26", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T16:27:42Z", "event": "conn", "src_ip": "10.0.1.30", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T16:30:27Z", "event": "auth", "src_ip": "10.0.4.167", "user": "andres", "result": "fail", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T16:31:23Z", "event": "auth", "src_ip": "10.0.2.193", "user": "maria", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T16:32:31Z", "event": "auth", "src_ip": "10.0.3.143", "user": "sofia", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T16:33:07Z", "event": "auth", "src_ip": "10.0.1.220", "user": "andres", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T16:33:36Z", "event": "auth", "src_ip": "10.0.3.132", "user": "sofia", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T16:33:39Z", "event": "conn", "src_ip": "10.0.4.103", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T16:35:39Z", "event": "auth", "src_ip": "10.0.1.51", "user": "andres", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T16:35:40Z", "event": "conn", "src_ip": "10.0.2.12", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T16:36:07Z", "event": "conn", "src_ip": "10.0.4.87", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T16:37:47Z", "event": "conn", "src_ip": "10.0.1.157", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T16:37:54Z", "event": "conn", "src_ip": "10.0.4.228", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T16:39:09Z", "event": "auth", "src_ip": "10.0.1.124", "user": "paula", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T16:40:43Z", "event": "conn", "src_ip": "10.0.3.113", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T16:40:52Z", "event": "conn", "src_ip": "10.0.3.207", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T16:42:31Z", "event": "auth", "src_ip": "10.0.2.18", "user": "luis", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T16:43:04Z", "event": "conn", "src_ip": "10.0.4.124", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T16:43:44Z", "event": "conn", "src_ip": "10.0.3.177", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T16:43:54Z", "event": "auth", "src_ip": "10.0.2.191", "user": "ana", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T16:44:20Z", "event": "conn", "src_ip": "10.0.1.14", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T16:44:34Z", "event": "conn", "src_ip": "10.0.1.51", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T16:46:23Z", "event": "conn", "src_ip": "10.0.3.150", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T16:46:28Z", "event": "conn", "src_ip": "10.0.4.24", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T16:46:38Z", "event": "conn", "src_ip": "10.0.3.185", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T16:46:52Z", "event": "conn", "src_ip": "10.0.3.202", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T16:47:32Z", "event": "conn", "src_ip": "10.0.2.57", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T16:48:01Z", "event": "auth", "src_ip": "10.0.2.224", "user": "jorge", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T16:48:06Z", "event": "conn", "src_ip": "10.0.4.152", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T16:49:41Z", "event": "auth", "src_ip": "10.0.3.105", "user": "andres", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T16:49:49Z", "event": "conn", "src_ip": "10.0.1.182", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T16:51:23Z", "event": "auth", "src_ip": "10.0.4.201", "user": "ana", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T16:52:48Z", "event": "auth", "src_ip": "10.0.1.144", "user": "ana", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T16:54:40Z", "event": "conn", "src_ip": "10.0.1.152", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T16:55:11Z", "event": "conn", "src_ip": "10.0.4.34", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T17:00:33Z", "event": "conn", "src_ip": "10.0.2.101", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T17:00:48Z", "event": "conn", "src_ip": "10.0.4.17", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T17:01:31Z", "event": "auth", "src_ip": "10.0.4.4", "user": "jorge", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T17:02:14Z", "event": "conn", "src_ip": "10.0.3.221", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T17:03:34Z", "event": "auth", "src_ip": "10.0.2.88", "user": "paula", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T17:03:55Z", "event": "auth", "src_ip": "10.0.4.177", "user": "andres", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T17:03:57Z", "event": "auth", "src_ip": "10.0.1.40", "user": "maria", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T17:05:05Z", "event": "auth", "src_ip": "10.0.3.183", "user": "luis", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T17:05:53Z", "event": "auth", "src_ip": "10.0.1.109", "user": "maria", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T17:06:28Z", "event": "auth", "src_ip": "10.0.2.239", "user": "jorge", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T17:07:40Z", "event": "conn", "src_ip": "10.0.4.67", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T17:08:18Z", "event": "auth", "src_ip": "10.0.4.91", "user": "ana", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T17:09:14Z", "event": "conn", "src_ip": "10.0.4.158", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T17:09:45Z", "event": "conn", "src_ip": "10.0.4.7", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T17:10:16Z", "event": "auth", "src_ip": "10.0.2.36", "user": "paula", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T17:11:42Z", "event": "conn", "src_ip": "10.0.3.133", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T17:11:57Z", "event": "conn", "src_ip": "10.0.3.104", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T17:12:06Z", "event": "conn", "src_ip": "10.0.4.238", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T17:12:37Z", "event": "auth", "src_ip": "10.0.4.63", "user": "sofia", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T17:15:16Z", "event": "auth", "src_ip": "10.0.1.122", "user": "jorge", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T17:15:47Z", "event": "auth", "src_ip": "10.0.1.4", "user": "jorge", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T17:16:45Z", "event": "auth", "src_ip": "10.0.3.53", "user": "andres", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T17:17:12Z", "event": "auth", "src_ip": "10.0.4.145", "user": "sofia", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T17:17:18Z", "event": "auth", "src_ip": "10.0.4.212", "user": "jorge", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T17:17:52Z", "event": "conn", "src_ip": "10.0.2.172", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T17:19:33Z", "event": "conn", "src_ip": "10.0.2.231", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T17:22:12Z", "event": "auth", "src_ip": "10.0.3.226", "user": "luis", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T17:22:46Z", "event": "conn", "src_ip": "10.0.4.96", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T17:23:05Z", "event": "auth", "src_ip": "10.0.3.103", "user": "jorge", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T17:24:27Z", "event": "conn", "src_ip": "10.0.1.75", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T17:24:34Z", "event": "auth", "src_ip": "10.0.1.2", "user": "sofia", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T17:26:54Z", "event": "auth", "src_ip": "10.0.3.141", "user": "sofia", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T17:27:22Z", "event": "auth", "src_ip": "10.0.4.173", "user": "jorge", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T17:27:37Z", "event": "conn", "src_ip": "10.0.4.15", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T17:29:12Z", "event": "conn", "src_ip": "10.0.3.142", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T17:30:03Z", "event": "auth", "src_ip": "10.0.2.59", "user": "maria", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T17:30:09Z", "event": "auth", "src_ip": "10.0.1.107", "user": "luis", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T17:32:02Z", "event": "auth", "src_ip": "10.0.2.148", "user": "paula", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T17:32:23Z", "event": "conn", "src_ip": "10.0.2.138", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T17:34:27Z", "event": "auth", "src_ip": "10.0.2.117", "user": "sofia", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T17:34:28Z", "event": "conn", "src_ip": "10.0.2.94", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T17:34:28Z", "event": "auth", "src_ip": "10.0.2.37", "user": "maria", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T17:34:47Z", "event": "conn", "src_ip": "10.0.3.176", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T17:34:48Z", "event": "conn", "src_ip": "10.0.1.192", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T17:34:50Z", "event": "auth", "src_ip": "10.0.4.20", "user": "paula", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T17:35:15Z", "event": "auth", "src_ip": "10.0.4.140", "user": "sofia", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T17:36:03Z", "event": "conn", "src_ip": "10.0.3.27", "dst_port": 80, "action": "allow"}
+{"ts": "2026-05-04T17:37:08Z", "event": "auth", "src_ip": "10.0.4.30", "user": "sofia", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T17:37:18Z", "event": "auth", "src_ip": "10.0.1.76", "user": "luis", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T17:37:48Z", "event": "conn", "src_ip": "10.0.2.29", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T17:38:10Z", "event": "auth", "src_ip": "10.0.3.154", "user": "jorge", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T17:38:24Z", "event": "conn", "src_ip": "10.0.2.11", "dst_port": 3306, "action": "allow"}
+{"ts": "2026-05-04T17:38:29Z", "event": "auth", "src_ip": "10.0.2.82", "user": "ana", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T17:39:24Z", "event": "auth", "src_ip": "10.0.1.74", "user": "paula", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T17:41:25Z", "event": "auth", "src_ip": "10.0.1.127", "user": "jorge", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T17:42:03Z", "event": "auth", "src_ip": "10.0.3.133", "user": "maria", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T17:42:34Z", "event": "auth", "src_ip": "10.0.1.45", "user": "luis", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T17:45:01Z", "event": "conn", "src_ip": "10.0.4.241", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T17:45:38Z", "event": "auth", "src_ip": "10.0.1.172", "user": "andres", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T17:45:48Z", "event": "conn", "src_ip": "10.0.4.127", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T17:45:57Z", "event": "auth", "src_ip": "10.0.4.170", "user": "jorge", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T17:46:30Z", "event": "auth", "src_ip": "10.0.1.150", "user": "jorge", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T17:46:32Z", "event": "auth", "src_ip": "10.0.4.15", "user": "paula", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T17:48:47Z", "event": "auth", "src_ip": "10.0.4.74", "user": "sofia", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T17:49:51Z", "event": "auth", "src_ip": "10.0.3.73", "user": "paula", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T17:50:53Z", "event": "auth", "src_ip": "10.0.4.209", "user": "sofia", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T17:51:16Z", "event": "auth", "src_ip": "10.0.4.164", "user": "paula", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T17:51:31Z", "event": "auth", "src_ip": "10.0.1.45", "user": "jorge", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T17:53:14Z", "event": "conn", "src_ip": "10.0.4.93", "dst_port": 443, "action": "allow"}
+{"ts": "2026-05-04T17:54:26Z", "event": "auth", "src_ip": "10.0.2.96", "user": "luis", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T17:54:47Z", "event": "auth", "src_ip": "10.0.1.21", "user": "sofia", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T17:56:14Z", "event": "auth", "src_ip": "10.0.3.152", "user": "andres", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T17:56:43Z", "event": "auth", "src_ip": "10.0.1.27", "user": "paula", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T17:57:32Z", "event": "conn", "src_ip": "10.0.1.106", "dst_port": 22, "action": "allow"}
+{"ts": "2026-05-04T17:59:05Z", "event": "auth", "src_ip": "10.0.1.29", "user": "andres", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
+{"ts": "2026-05-04T17:59:58Z", "event": "auth", "src_ip": "10.0.2.234", "user": "maria", "result": "success", "country": "CO", "lat": 10.96, "lon": -74.78}
