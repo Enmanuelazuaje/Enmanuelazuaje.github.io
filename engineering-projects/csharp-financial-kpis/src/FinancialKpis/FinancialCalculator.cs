@@ -60,7 +60,7 @@ public static class FinancialCalculator
     }
 
     /// <summary>Internal rate of return by bisection — robust where Newton's method can diverge.</summary>
-    public static double Irr(IReadOnlyList<double> cashFlows, double low = -0.99, double high = 10.0, double tol = 1e-7)
+    public static double Irr(IReadOnlyList<double> cashFlows, double low = -0.99, double high = 10.0, double tol = 1e-12)
     {
         double fLow = Npv(low, cashFlows), fHigh = Npv(high, cashFlows);
         if (fLow * fHigh > 0) throw new ArgumentException("IRR is not bracketed: cash flows need a sign change");
