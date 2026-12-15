@@ -3,9 +3,9 @@ name: Data, Cloud, AI & Security CI
 on:
   push:
     branches: [main]
-    paths: ['engineering-projects/**', 'recruiting-analytics/**', '.github/workflows/platform_ci.yml']
+    paths: ['engineering-projects/**', 'recruiting-analytics/**', 'business-analysis/**', '.github/workflows/platform_ci.yml']
   pull_request:
-    paths: ['engineering-projects/**', 'recruiting-analytics/**', '.github/workflows/platform_ci.yml']
+    paths: ['engineering-projects/**', 'recruiting-analytics/**', 'business-analysis/**', '.github/workflows/platform_ci.yml']
 
 permissions:
   contents: read
@@ -99,3 +99,17 @@ jobs:
       - run: docker build -t log-aggregator engineering-projects/go-log-aggregator
       - run: docker run --rm log-aggregator
       - run: docker image ls log-aggregator --format '{{.Repository}} {{.Size}}'
+
+  case-engine:
+    name: Business analysis · D365 case routing & SLA engine
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: business-analysis/case-routing-sla-engine
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install pytest
+      - run: pytest -v
+      - run: python simulate.py

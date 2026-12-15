@@ -24,6 +24,14 @@ A self-contained portfolio plus **thirteen** interactive builds — **no framewo
 | **`insight.html`** | *Insight* — an interactive k-means clustering visualizer. Add points, step through the algorithm or run to convergence, and watch the centroids settle. |
 | **`axiom.html`** | *Axiom* — a data & math lab: parses raw SQL dumps / CSV / JSON into live tables, queries them with a hand-written SQL engine, solves equations (exact linear/quadratic roots, numeric roots, Gaussian-eliminated linear systems) and auto-profiles any dataset with correlations, distributions and plain-English insights. |
 
+## 🧭 Business Analysis: Dynamics 365 Customer Service
+
+| Folder | What it shows |
+|--------|---------------|
+| [`d365-case-management-blueprint`](business-analysis/d365-case-management-blueprint/) | BRD, functional spec (record creation rules, BPF, queues & routing rules, SLAs, entitlements, knowledge, Copilot), Dataverse data model, operational manual |
+| [`case-routing-sla-engine`](business-analysis/case-routing-sla-engine/) | Routing / SLA (business hours, pause) / entitlement rules as a tested model: 17 acceptance tests in CI + SLA-impact simulation for workshops |
+| [`cs-agile-delivery-kit`](business-analysis/cs-agile-delivery-kit/) | Workshop kit, backlog with Gherkin + traceability to tests, sprint plan, DoR/DoD, AI-assisted BA workflow |
+
 ## 📈 Data & Analytics Engineering projects
 
 | Folder | Stack | What it shows |

@@ -1,0 +1,75 @@
+{
+  "business_hours": {
+    "name": "Colombia Service Calendar",
+    "start": "08:00",
+    "end": "18:00",
+    "workdays": [0, 1, 2, 3, 4],
+    "holidays": ["2026-12-08", "2026-12-25", "2027-01-01", "2027-01-11"]
+  },
+  "status_reasons": {
+    "In Progress": "Active",
+    "On Hold": "Active",
+    "Waiting for Details": "Active",
+    "Researching": "Active",
+    "Problem Solved": "Resolved",
+    "Information Provided": "Resolved",
+    "Canceled": "Cancelled"
+  },
+  "status_transitions": {
+    "In Progress": ["On Hold", "Waiting for Details", "Researching", "Problem Solved", "Information Provided", "Canceled"],
+    "On Hold": ["In Progress", "Canceled"],
+    "Waiting for Details": ["In Progress", "Canceled"],
+    "Researching": ["In Progress", "On Hold", "Problem Solved", "Information Provided"],
+    "Problem Solved": [],
+    "Information Provided": [],
+    "Canceled": []
+  },
+  "record_creation_rules": {
+    "Email": {"defaults": {"priority": "Normal", "category": "General Inquiry"}, "escalate_keywords": ["urgent", "urgente", "outage", "caido"]},
+    "Phone": {"defaults": {"priority": "Normal", "category": "General Inquiry"}, "escalate_keywords": []},
+    "Web": {"defaults": {"priority": "Low", "category": "General Inquiry"}, "escalate_keywords": ["outage"]},
+    "Chat": {"defaults": {"priority": "Normal", "category": "General Inquiry"}, "escalate_keywords": ["outage"]}
+  },
+  "queues": [
+    {"name": "VIP Support", "type": "Private", "owner_team": "Premier Desk"},
+    {"name": "Billing", "type": "Public", "owner_team": "Billing Specialists"},
+    {"name": "Technical Tier 2", "type": "Private", "owner_team": "Network Engineers"},
+    {"name": "Complaints", "type": "Private", "owner_team": "Customer Relations"},
+    {"name": "General Tier 1", "type": "Public", "owner_team": "Front Line"}
+  ],
+  "default_queue": "General Tier 1",
+  "routing_rules": [
+    {"order": 10, "name": "Premier customers", "queue": "VIP Support",
+     "conditions": [{"field": "customer_tier", "op": "eq", "value": "Premier"}]},
+    {"order": 20, "name": "Complaints by keyword", "queue": "Complaints",
+     "conditions": [{"field": "title", "op": "contains_any", "value": ["complaint", "queja", "reclamo"]}]},
+    {"order": 30, "name": "Billing questions", "queue": "Billing",
+     "conditions": [{"field": "category", "op": "eq", "value": "Billing"}]},
+    {"order": 40, "name": "High-priority technical", "queue": "Technical Tier 2",
+     "conditions": [{"field": "category", "op": "eq", "value": "Technical"},
+                    {"field": "priority", "op": "in", "value": ["High", "Critical"]}]}
+  ],
+  "sla": {
+    "warning_pct": 75,
+    "pause_reasons": ["On Hold", "Waiting for Details"],
+    "profiles": {
+      "Standard": {
+        "Critical": {"first_response": 60, "resolve": 480},
+        "High": {"first_response": 120, "resolve": 960},
+        "Normal": {"first_response": 240, "resolve": 2400},
+        "Low": {"first_response": 480, "resolve": 4800}
+      },
+      "Premier": {
+        "Critical": {"first_response": 15, "resolve": 240},
+        "High": {"first_response": 30, "resolve": 480},
+        "Normal": {"first_response": 60, "resolve": 1200},
+        "Low": {"first_response": 120, "resolve": 2400}
+      }
+    }
+  },
+  "entitlements": [
+    {"name": "ACME Premier 2026", "account": "ACME Corp", "sla_profile": "Premier", "remaining": 50, "restrict_case_creation": true},
+    {"name": "Globex Basic", "account": "Globex", "sla_profile": "Standard", "remaining": 2, "restrict_case_creation": true},
+    {"name": "Initech Flex", "account": "Initech", "sla_profile": "Standard", "remaining": 0, "restrict_case_creation": false}
+  ]
+}
