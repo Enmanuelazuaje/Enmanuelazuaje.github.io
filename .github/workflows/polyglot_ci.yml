@@ -78,7 +78,7 @@ jobs:
         working-directory: engineering-projects/csharp-financial-kpis
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-dotnet@v4
+      - uses: actions/setup-dotnet@v6
         with: { dotnet-version: '8.0.x' }
       - run: dotnet test tests/FinancialKpis.Tests --logger "console;verbosity=normal"
 
